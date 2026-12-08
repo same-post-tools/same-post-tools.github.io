@@ -59,6 +59,8 @@ The home page and each tool carry a version number, and each tool shows the date
 
 ## License
 
+Copyright © 2026 Scott DeGaro.
+
 The code in this repository is free to use for noncommercial purposes under the same-post-tools Noncommercial License (`LICENSE`), which is the PolyForm Noncommercial License 1.0.0 with three added terms. In plain terms:
 
 - **Welcome to use the tools:** SAME Posts and other professional and technical societies, their members and volunteers (including people employed by for-profit firms who are doing society work), schools, government agencies, and individuals for personal or noncommercial use.
