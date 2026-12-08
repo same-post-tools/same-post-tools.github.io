@@ -74,6 +74,13 @@ h2{color:var(--navy);font-size:24px;margin:30px 0 12px}
 .tool.soon h3{color:#636d7d}
 .tool h3{margin:0 0 6px;font-size:20px;color:var(--navy)}
 .sec-intro{margin:-6px 0 12px;color:var(--mute)}
+/* Sections (Scott, 2026-12-08): each audience is its own tinted panel with a colored band, so For members and For all Posts read as separate. */
+.zone{border:1px solid var(--rule);border-top:8px solid var(--zc);border-radius:10px;background:var(--zt);padding:4px 22px 22px;margin:32px 0 0}
+.zone h2{display:flex;align-items:center;gap:12px;margin:18px 0 10px}
+.zk{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--zc);color:#fff;font-size:18px;flex:none}
+.z-mem{--zc:#1E407A;--zt:#EEF3FA}.z-post{--zc:#BF0A30;--zt:#FBF0F2}
+.z-post h2{color:#8E0824}
+@media(max-width:520px){.zone{padding:2px 14px 16px}}
 .tool p{margin:0 0 10px}
 .tool.soon .tag{margin-bottom:6px}
 .tag{display:inline-block;font-size:12px;font-weight:bold;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:10px;background:#e6ebf2;color:var(--mute)}
@@ -89,6 +96,7 @@ footer .band{padding-top:18px;padding-bottom:30px;font-size:14px;color:var(--mut
 :root[data-theme=dark]{color-scheme:dark;--ink:#e6ebf3;--mute:#a9b4c6;--rule:#2b3a55;--navy:#dbe5f7;--bg:#0f1726}
 :root[data-theme=dark] .wm1{color:#8fb2ee}:root[data-theme=dark] .wm2{color:#ef6a83}:root[data-theme=dark] a{color:#9cc0ff}
 :root[data-theme=dark] .promise{background:#161f30;border-color:#2b3a55;border-left-color:#5d6b84}:root[data-theme=dark] .about{background:#172540;border-color:#2f4570;border-left-color:#8fb2ee}:root[data-theme=dark] .tool{background:#141f33}:root[data-theme=dark] .tool.soon{background:#111a2b;color:#7f8aa0}:root[data-theme=dark] .tool.soon h3{color:#8b96ab}:root[data-theme=dark] .tool .banner{background:#BF0A30}
+:root[data-theme=dark] .z-mem{--zc:#4a78c8;--zt:#132036}:root[data-theme=dark] .z-post{--zc:#d23a58;--zt:#2a1820}:root[data-theme=dark] .z-post h2{color:#f2a3b3}
 :root[data-theme=dark] .tag{background:#24324a;color:#c9d3e3}:root[data-theme=dark] .go{background:#2a56a3;color:#fff}
 /* Options menu */
 .topbtns{margin-left:auto;display:flex;gap:8px;align-items:center}
@@ -134,20 +142,24 @@ dialog.panel h2{margin-top:18px}dialog.panel ul{margin:0 0 10px;padding-left:22p
     <p><strong>Built with AI assistance, not AI tools.</strong> The code was written with help from an AI coding assistant, then reviewed and tested before release. The tools themselves contain no AI: nothing you open or enter is sent to, seen by, or processed by any AI service. The public events list is compiled with AI help from Post websites and event pages, using public information only.</p>
   </div>
 
-  <h2>For members</h2>
+  <section class="zone z-mem" aria-labelledby="h-mem">
+  <h2 id="h-mem">For members</h2>
   <p class="sec-intro">Tools any SAME member can use.</p>
   <div class="tools">
     <div class="tool">
       <span class="banner">Available now</span>
       <h3>SAME Events Near You</h3>
-      <p>Industry days, conferences, Post meetings, and golf events across SAME, by month or on a calendar for all Posts or one Region, or by driving distance from a Post. Save any view as a PDF, a newsletter block, or an Excel spreadsheet.</p>
-      <p class="ver">Version 0.13.3 &middot; Data: Industry Days list of November 30, 2026</p>
+      <p>Industry days, conferences, Post meetings, and golf events across SAME, by month or on a calendar for all Posts or one Region, or by driving distance from a Post or any city around a date. Works on your phone, too. Save any view as a PDF, a newsletter block, or an Excel spreadsheet.</p>
+      <p class="ver">Version 0.14.0 &middot; Data: Industry Days list of November 30, 2026</p>
       <a class="go" href="events/">Open the events finder</a>
       <p><a href="events/#organizers">For Post event organizers: getting your events found</a></p>
     </div>
   </div>
 
-  <h2>For all Posts</h2>
+  </section>
+
+  <section class="zone z-post" aria-labelledby="h-post">
+  <h2 id="h-post">For all Posts</h2>
   <p class="sec-intro">Tools for Post leaders, whatever systems your Post uses.</p>
   <div class="tools">
     <div class="tool">
@@ -170,13 +182,14 @@ dialog.panel h2{margin-top:18px}dialog.panel ul{margin:0 0 10px;padding-left:22p
     <div class="tool soon"><span class="tag">Planned</span><h3>Event attendance report</h3><p>Open registration or sign-in exports from any platform (StarChapter, Eventbrite, Constant Contact, or your own sign-in sheet) with your Post's roster and see attendance by event, member and non-member counts, and where attendees came from. Counts only; contact details never leave your computer.</p></div>
     <div class="tool soon"><span class="tag">Planned</span><h3>QR code maker</h3><p>Make a QR code for an event, registration page, or newsletter, with your Post's name and colors, and your Post's own logo if you add it from your computer. No SAME logo is built in.</p></div>
   </div>
+  </section>
 
   <section class="about">
   <h2>About</h2>
   <p>SAME Post Tools grew out of the Industry Days list that <strong>Bobbi Jo Lang</strong>, past Chair of the SAME Membership Community of Interest, builds by hand, on her own time, every week, so Posts can plan their events around each other and members can plan their attendance. Her list is the foundation of this site.</p>
   <p>The tools grew from an idea of <strong>Scott DeGaro</strong>'s: group events that fall in the same week and region into one trip, first tried as a Gulf Coast trip in December 2026. Scott, a member of the SAME Membership Community of Interest, built them with the help of AI tools. The other tools formalize work Scott was already doing for his own Post, so any Post can use them.</p>
   <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScYdwRseh5rTPF0kljTpPXaNCszXTMybdXyBZqntq3vd8BylQ/viewform">Send feedback</a> or <a href="https://docs.google.com/forms/d/e/1FAIpQLSeKe6ADycw1KQlhaF2xdB63aE2GuGtt-yxdSYvzb32ss5bXMA/viewform">get email updates</a>. Questions, suggestions, or problems: <a href="mailto:same.post.tools@gmail.com">same.post.tools@gmail.com</a></p>
-  <section class="changelog" aria-labelledby="chl-hub"><h2 id="chl-hub">What&rsquo;s changed</h2><h3 class="chv">Version 0.8.23 <span style="font-weight:normal">(December 8, 2026)</span></h3><ul><li>The footer now carries the copyright line, © 2026 Scott DeGaro, beside the license. Nothing else changed.</li></ul><h3 class="chv">Version 0.8.22 <span style="font-weight:normal">(November 28, 2026)</span></h3><ul><li>Links to other websites now open in a new tab.</li><li>A page opened inside an app&#x27;s preview now says to save the file and open it in a browser, instead of showing a link that goes nowhere.</li><li>Each tool&#x27;s About section, and this page, now has a What&#x27;s changed list.</li></ul><h3 class="chv">Versions 0.8.20 to 0.8.21 <span style="font-weight:normal">(November 28, 2026)</span></h3><ul><li>Tool cards show Membership Numbers 0.8.0, then 0.8.1.</li></ul><details><summary>Earlier versions</summary><h3 class="chv">Version 0.8.19 <span style="font-weight:normal">(November 27, 2026)</span></h3><ul><li>The Member Roster Report card now says the tool carries public location facts but no member data.</li></ul><h3 class="chv">Versions 0.8.17 to 0.8.18 <span style="font-weight:normal">(November 26, 2026)</span></h3><ul><li>Added a statement that the tools are built with AI coding help, but no AI model ever sees what you open in them.</li><li>Updated the credit for the Industry Days list.</li></ul><h3 class="chv">Versions 0.8.10 to 0.8.16 <span style="font-weight:normal">(November 25, 2026)</span></h3><ul><li>Tool cards kept current with each release.</li><li>Added a link to SAME Post Tools on GitHub in the footer.</li><li>Every page hardened: scripts are fingerprinted so nothing added to a page can run, and a page shown inside another website, or copied to another address, warns you.</li></ul><h3 class="chv">Versions 0.6.0 to 0.8.9 <span style="font-weight:normal">(November 24, 2026)</span></h3><ul><li>Added the Member Roster Report.</li><li>Added the Send feedback and Get updates forms.</li><li>Added the QR code maker as a planned tool.</li><li>The license is now the SAME Post Tools Noncommercial License.</li></ul><h3 class="chv">Version 0.5.0 <span style="font-weight:normal">(November 24, 2026)</span></h3><ul><li>First public release: SAME Events Near You and SAME Post Membership Numbers.</li><li>Options menu for theme, font, and text size, shared by every page.</li></ul></details></section>
+  <section class="changelog" aria-labelledby="chl-hub"><h2 id="chl-hub">What&rsquo;s changed</h2><h3 class="chv">Version 0.8.24 <span style="font-weight:normal">(December 8, 2026)</span></h3><ul><li>The Events Near You card mentions the new Near a city view and that the page works on your phone.</li><li>For members and For all Posts are now separate panels, each with its own color band (blue for members, red for Posts), so the two groups of tools are easy to tell apart.</li></ul><h3 class="chv">Version 0.8.23 <span style="font-weight:normal">(December 8, 2026)</span></h3><ul><li>The footer now carries the copyright line, © 2026 Scott DeGaro, beside the license. Nothing else changed.</li></ul><h3 class="chv">Version 0.8.22 <span style="font-weight:normal">(November 28, 2026)</span></h3><ul><li>Links to other websites now open in a new tab.</li><li>A page opened inside an app&#x27;s preview now says to save the file and open it in a browser, instead of showing a link that goes nowhere.</li><li>Each tool&#x27;s About section, and this page, now has a What&#x27;s changed list.</li></ul><details><summary>Earlier versions</summary><h3 class="chv">Versions 0.8.20 to 0.8.21 <span style="font-weight:normal">(November 28, 2026)</span></h3><ul><li>Tool cards show Membership Numbers 0.8.0, then 0.8.1.</li></ul><h3 class="chv">Version 0.8.19 <span style="font-weight:normal">(November 27, 2026)</span></h3><ul><li>The Member Roster Report card now says the tool carries public location facts but no member data.</li></ul><h3 class="chv">Versions 0.8.17 to 0.8.18 <span style="font-weight:normal">(November 26, 2026)</span></h3><ul><li>Added a statement that the tools are built with AI coding help, but no AI model ever sees what you open in them.</li><li>Updated the credit for the Industry Days list.</li></ul><h3 class="chv">Versions 0.8.10 to 0.8.16 <span style="font-weight:normal">(November 25, 2026)</span></h3><ul><li>Tool cards kept current with each release.</li><li>Added a link to SAME Post Tools on GitHub in the footer.</li><li>Every page hardened: scripts are fingerprinted so nothing added to a page can run, and a page shown inside another website, or copied to another address, warns you.</li></ul><h3 class="chv">Versions 0.6.0 to 0.8.9 <span style="font-weight:normal">(November 24, 2026)</span></h3><ul><li>Added the Member Roster Report.</li><li>Added the Send feedback and Get updates forms.</li><li>Added the QR code maker as a planned tool.</li><li>The license is now the SAME Post Tools Noncommercial License.</li></ul><h3 class="chv">Version 0.5.0 <span style="font-weight:normal">(November 24, 2026)</span></h3><ul><li>First public release: SAME Events Near You and SAME Post Membership Numbers.</li><li>Options menu for theme, font, and text size, shared by every page.</li></ul></details></section>
   </section>
 </div></main>
 <dialog class="panel" id="dlg-help" aria-labelledby="h-help"><button class="x" type="button" data-close aria-label="Close">&times;</button>
@@ -201,7 +214,7 @@ dialog.panel h2{margin-top:18px}dialog.panel ul{margin:0 0 10px;padding-left:22p
   <p>Questions: <a href="mailto:same.post.tools@gmail.com">same.post.tools@gmail.com</a></p>
 </dialog>
 <footer><div class="band">
-  <p style="margin:0 0 6px">SAME Post Tools site version 0.8.23.</p>
+  <p style="margin:0 0 6px">SAME Post Tools site version 0.8.24.</p>
   <p style="margin:0 0 6px"><a href="https://github.com/same-post-tools/same-post-tools.github.io">SAME Post Tools on GitHub</a>: every page's code, problem and idea forms, and the license.</p>
   SAME Post Tools is a volunteer-built member resource, not an official SAME National site. SAME Post Tools is not endorsed, licensed, sponsored, or approved by SAME National or any SAME Post. The only official address is <a href="https://same-post-tools.github.io/">same-post-tools.github.io</a>. A copy anywhere else may have been changed: do not open member files in it. The SAME name and colors belong to the Society of American Military Engineers. Code &copy; 2026 Scott DeGaro, free for noncommercial use under the same-post-tools Noncommercial License; see the <a href="https://github.com/same-post-tools/same-post-tools.github.io">source code and license notices</a>.
 </div></footer>
