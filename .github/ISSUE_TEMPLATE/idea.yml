@@ -22,6 +22,7 @@ body:
       options:
         - SAME Events Near You
         - SAME Post Membership Numbers
+        - SAME Post Snapshot
         - A new tool
         - Other
     validations:

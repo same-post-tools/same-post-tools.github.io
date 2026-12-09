@@ -1,5 +1,5 @@
 {
-  "hub": "0.8.24",
+  "hub": "0.8.25",
   "events": {
     "version": "0.14.0",
     "data": "November 30, 2026"
@@ -11,5 +11,9 @@
   "roster": {
     "version": "0.9.1",
     "data": "no member data built in; location facts as of 2026-11-27"
+  },
+  "snapshot": {
+    "version": "0.1.0",
+    "data": "public federal sources; contracts fiscal years 2024 to 2026"
   }
 }
