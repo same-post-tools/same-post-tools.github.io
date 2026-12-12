@@ -17,6 +17,7 @@ Each page carries a Content Security Policy that blocks outside connections. The
 | For members | SAME Events Near You | [/events/](https://same-post-tools.github.io/events/) | Available |
 | For all Posts | SAME Post Membership Numbers | [/membership/](https://same-post-tools.github.io/membership/) | Available |
 | For all Posts | SAME Post Member Roster Report | [/roster/](https://same-post-tools.github.io/roster/) | Available |
+| For all Posts | SAME Post Snapshot | [/snapshot/](https://same-post-tools.github.io/snapshot/) | Available |
 | For all Posts | Word to web page | | Planned |
 | For all Posts | Newsletter block builder | | Planned |
 | For all Posts | PDH certificates | | Planned |
@@ -29,6 +30,7 @@ Each page carries a Content Security Policy that blocks outside connections. The
 - `events/index.html`: the events finder. One self-contained file; it also works when saved and opened offline.
 - `membership/index.html`: membership numbers. One self-contained file with every Post's counts from SAME National's public monthly Post Membership Stats reports (January 1, 2024 on), and Mozilla PDF.js to read a newer report you open. Works offline.
 - `roster/index.html`: member roster report for Post officers. Reads the Post's own roster export (.csv) in the browser; keeps no contact details; nothing built in, nothing saved.
+- `snapshot/index.html`: Post Snapshot. Pick any Post and see neighboring Posts, USACE, NAVFAC, and AFCEC offices, military installations, and colleges and technical schools within 2, 4, or 6 hours, with federal design and construction contract dollars by agency, office, and NAICS code. Public federal data only; no member data. One self-contained file.
 - `events/data.json`: the current event list, updated weekly. Event facts and links come from public listings and from the Industry Days list Bobbi Jo Lang compiles by hand each week.
 - `licenses/`: license texts for the third-party parts shipped inside the pages.
 - `THIRD-PARTY-NOTICES.md`: what those parts are.
