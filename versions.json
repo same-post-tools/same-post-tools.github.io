@@ -1,7 +1,7 @@
 {
-  "hub": "0.8.27",
+  "hub": "0.8.28",
   "events": {
-    "version": "0.16.1",
+    "version": "0.16.2",
     "data": "November 30, 2026"
   },
   "membership": {
