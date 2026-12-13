@@ -41,7 +41,7 @@
 })();
 </script>
 <title>SAME Post Tools</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3CclipPath id='c'%3E%3Crect width='64' height='64' rx='12'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23c)'%3E%3Crect width='64' height='64' fill='%231E407A'/%3E%3Crect y='52' width='64' height='12' fill='%23BF0A30'/%3E%3Cpolygon points='32.0,10.0 36.5,22.9 50.1,23.1 39.2,31.3 43.2,44.4 32.0,36.6 20.8,44.4 24.8,31.3 13.9,23.1 27.5,22.9' fill='%23fff'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22 width=%2232%22 height=%2232%22%3E%3Crect x=%220.5%22 y=%220.5%22 width=%2231%22 height=%2231%22 rx=%226.5%22 fill=%22%23FFFFFF%22 stroke=%22%2310234A%22/%3E%3Cpath d=%22M16 13.5L6.6 29.5H10.4L16 19.4L21.6 29.5H25.4Z%22 fill=%22%231E407A%22/%3E%0A%3Crect x=%227.5%22 y=%2221.4%22 width=%2217%22 height=%222.6%22 rx=%221.3%22 fill=%22%2310234A%22/%3E%0A%3Cpath d=%22M16 15C12 10.6 10.6 8.7 10.6 6.6A5.4 5.4 0 1 1 21.4 6.6C21.4 8.7 20 10.6 16 15Z%22 fill=%22%23BF0A30%22/%3E%0A%3Ccircle cx=%2216%22 cy=%226.6%22 r=%222.1%22 fill=%22%23FFFFFF%22/%3E%3C/svg%3E">
 <meta name="description" content="Free browser tools for SAME Post leaders. Files you open are processed in your browser and never uploaded. Volunteer-built; not an official SAME National site.">
 <style>
 @font-face{font-family:"Atkinson Hyperlegible";font-weight:400;font-display:swap;src:url(assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2")}
@@ -120,10 +120,57 @@ dialog.panel h2{margin-top:18px}dialog.panel ul{margin:0 0 10px;padding-left:22p
 header{position:sticky;top:0;z-index:40;background:var(--bg)}header.stuck{box-shadow:0 2px 6px rgba(0,0,0,.15)}html{scroll-padding-top:var(--hh,0px)}
 @media(max-width:520px){header.stuck .wordmark,header.stuck .hide-stuck{display:none}header.stuck .topbtns{padding:8px 0}}
 @media print{header{position:static;box-shadow:none}}
+/*SPTMARK*/.wordmark{flex-direction:row;align-items:center;gap:10px}.wm-text{display:flex;flex-direction:column;line-height:1.05}.spt-mark{width:60px;height:60px;flex:none;display:block}.spt-mark.dk{display:none}:root[data-theme=dark] .spt-mark.lt{display:none}:root[data-theme=dark] .spt-mark.dk{display:block}@media(max-width:520px){.spt-mark{width:44px;height:44px}}/*/SPTMARK*/
 </style>
 </head>
 <body>
-<header><div class="band"><span class="wordmark"><span class="unofficial">Unofficial</span><span class="wm1">SAME</span><span class="wm2">Post Tools</span></span>
+<header><div class="band"><span class="wordmark"><!--SPTMARK--><svg class="spt-mark lt" viewBox="0 0 240 240" aria-hidden="true" focusable="false"><g stroke="#10234A" stroke-width="2.5" stroke-linecap="round" fill="none">
+<path d="M120 8v10M120 222v10M28 120h10M202 120h10M86 36h8M146 36h8"/></g>
+<g stroke="#10234A" stroke-width="3" stroke-linejoin="round" fill="#EAF0F8">
+<polygon points="44,68 94,56 94,174 44,186"/><polygon points="94,56 146,68 146,186 94,174"/><polygon points="146,68 196,56 196,174 146,186"/></g>
+<g fill="none" stroke="#55627A" stroke-width="1.5" stroke-linecap="round">
+<path d="M52 92Q72 82 88 96T138 94T188 82"/><path d="M50 116Q74 128 94 114T146 122T190 110"/><path d="M52 144Q76 134 94 148T146 142T188 152"/><path d="M154 88C166 78 182 86 184 98C186 110 166 114 156 104Z"/></g>
+<g transform="translate(42 72)" stroke="#10234A" stroke-linejoin="round">
+<rect y="6" width="46" height="44" rx="5" fill="#FFFFFF" stroke-width="3"/>
+<path d="M0 11A5 5 0 0 1 5 6H41A5 5 0 0 1 46 11V19H0Z" fill="#BF0A30" stroke-width="2.5"/>
+<rect x="9" y="1" width="5" height="10" rx="2.5" fill="#FFFFFF" stroke-width="2.5"/><rect x="32" y="1" width="5" height="10" rx="2.5" fill="#FFFFFF" stroke-width="2.5"/>
+<g stroke="none" fill="#10234A"><path d="M7 25h5v4h-5zM16 25h5v4h-5zM25 25h5v4h-5zM7 33h5v4h-5zM16 33h5v4h-5zM25 33h5v4h-5zM7 41h5v4h-5zM16 41h5v4h-5zM25 41h5v4h-5z"/></g>
+<g stroke="none" fill="#BF0A30"><path d="M34 25h5v4h-5zM34 33h5v4h-5z"/></g></g>
+<g transform="translate(82 144)" stroke="#10234A" stroke-width="2.5">
+<rect x="8" y="34" width="10" height="20" fill="#D9E0EA"/><rect x="21" y="20" width="10" height="34" fill="#BF0A30"/><rect x="34" y="26" width="10" height="28" fill="#1E407A"/><rect x="47" y="12" width="10" height="42" fill="#BF0A30"/><rect x="60" y="28" width="10" height="26" fill="#D9E0EA"/>
+<path d="M2 54h74" stroke-width="3.5" stroke-linecap="round"/></g>
+<g stroke="#10234A" stroke-width="3" stroke-linejoin="round">
+<polygon points="113,92 123,97 82,190 71,185" fill="#1E407A"/><polygon points="127,92 117,97 158,190 169,185" fill="#1E407A"/>
+<polygon points="72,186 78,189 67,208" fill="#10234A" stroke="none"/><polygon points="168,186 162,189 173,208" fill="#10234A" stroke="none"/>
+<rect x="76" y="135" width="88" height="6" rx="3" fill="#3B6CB7"/><rect x="117" y="128" width="6" height="20" rx="3" fill="#3B6CB7"/>
+<circle cx="163" cy="172" r="7" fill="#FFFFFF"/>
+<circle cx="120" cy="92" r="14" fill="#1E407A"/><circle cx="120" cy="92" r="6" fill="#10234A"/><circle cx="120" cy="92" r="2.5" fill="#FFFFFF" stroke="none"/></g>
+<g transform="translate(120 42)" stroke="#10234A" stroke-linejoin="round">
+<path d="M0 34C-14 16-20 8-20-4A20 20 0 1 1 20-4C20 8 14 16 0 34Z" fill="#BF0A30" stroke-width="3.5"/>
+<circle cy="-4" r="8" fill="#FFFFFF" stroke-width="3"/></g></svg><svg class="spt-mark dk" viewBox="0 0 240 240" aria-hidden="true" focusable="false"><g stroke="#A9B4C6" stroke-width="2.5" stroke-linecap="round" fill="none">
+<path d="M120 8v10M120 222v10M28 120h10M202 120h10M86 36h8M146 36h8"/></g>
+<g stroke="#DBE5F7" stroke-width="3" stroke-linejoin="round" fill="#1B2A45">
+<polygon points="44,68 94,56 94,174 44,186"/><polygon points="94,56 146,68 146,186 94,174"/><polygon points="146,68 196,56 196,174 146,186"/></g>
+<g fill="none" stroke="#7F93B5" stroke-width="1.5" stroke-linecap="round">
+<path d="M52 92Q72 82 88 96T138 94T188 82"/><path d="M50 116Q74 128 94 114T146 122T190 110"/><path d="M52 144Q76 134 94 148T146 142T188 152"/><path d="M154 88C166 78 182 86 184 98C186 110 166 114 156 104Z"/></g>
+<g transform="translate(42 72)" stroke="#DBE5F7" stroke-linejoin="round">
+<rect y="6" width="46" height="44" rx="5" fill="#F4F7FB" stroke-width="3"/>
+<path d="M0 11A5 5 0 0 1 5 6H41A5 5 0 0 1 46 11V19H0Z" fill="#EF4F6A" stroke-width="2.5"/>
+<rect x="9" y="1" width="5" height="10" rx="2.5" fill="#F4F7FB" stroke-width="2.5"/><rect x="32" y="1" width="5" height="10" rx="2.5" fill="#F4F7FB" stroke-width="2.5"/>
+<g stroke="none" fill="#10234A"><path d="M7 25h5v4h-5zM16 25h5v4h-5zM25 25h5v4h-5zM7 33h5v4h-5zM16 33h5v4h-5zM25 33h5v4h-5zM7 41h5v4h-5zM16 41h5v4h-5zM25 41h5v4h-5z"/></g>
+<g stroke="none" fill="#BF0A30"><path d="M34 25h5v4h-5zM34 33h5v4h-5z"/></g></g>
+<g transform="translate(82 144)" stroke="#DBE5F7" stroke-width="2.5">
+<rect x="8" y="34" width="10" height="20" fill="#3A4B6C"/><rect x="21" y="20" width="10" height="34" fill="#EF4F6A"/><rect x="34" y="26" width="10" height="28" fill="#4F7CC1"/><rect x="47" y="12" width="10" height="42" fill="#EF4F6A"/><rect x="60" y="28" width="10" height="26" fill="#3A4B6C"/>
+<path d="M2 54h74" stroke-width="3.5" stroke-linecap="round"/></g>
+<g stroke="#DBE5F7" stroke-width="3" stroke-linejoin="round">
+<polygon points="113,92 123,97 82,190 71,185" fill="#4F7CC1"/><polygon points="127,92 117,97 158,190 169,185" fill="#4F7CC1"/>
+<polygon points="72,186 78,189 67,208" fill="#DBE5F7" stroke="none"/><polygon points="168,186 162,189 173,208" fill="#DBE5F7" stroke="none"/>
+<rect x="76" y="135" width="88" height="6" rx="3" fill="#8FB2EE"/><rect x="117" y="128" width="6" height="20" rx="3" fill="#8FB2EE"/>
+<circle cx="163" cy="172" r="7" fill="#FFFFFF"/>
+<circle cx="120" cy="92" r="14" fill="#4F7CC1"/><circle cx="120" cy="92" r="6" fill="#0F1726"/><circle cx="120" cy="92" r="2.5" fill="#FFFFFF" stroke="none"/></g>
+<g transform="translate(120 42)" stroke="#DBE5F7" stroke-linejoin="round">
+<path d="M0 34C-14 16-20 8-20-4A20 20 0 1 1 20-4C20 8 14 16 0 34Z" fill="#EF4F6A" stroke-width="3.5"/>
+<circle cy="-4" r="8" fill="#FFFFFF" stroke-width="3"/></g></svg><!--/SPTMARK--><span class="wm-text"><span class="unofficial">Unofficial</span><span class="wm1">SAME</span><span class="wm2">Post Tools</span></span></span>
   <nav class="topbtns"><button type="button" class="topbtn" data-open="dlg-about" title="Who started SAME Post Tools, how to reach us, and what has changed on this site">About</button><a class="topbtn hide-stuck" href="https://docs.google.com/forms/d/e/1FAIpQLSeKe6ADycw1KQlhaF2xdB63aE2GuGtt-yxdSYvzb32ss5bXMA/viewform">Get updates</a><button type="button" class="topbtn hide-stuck" data-open="dlg-help">Help build</button><button type="button" class="topbtn hide-stuck" data-open="dlg-security">Security</button>
   <details class="opts" id="opts"><summary title="Theme, font, and text size">Options</summary>
     <div class="opts-panel">
@@ -154,7 +201,7 @@ header{position:sticky;top:0;z-index:40;background:var(--bg)}header.stuck{box-sh
       <span class="banner">Available now</span>
       <h3>SAME Events Near You</h3>
       <p>Industry days, conferences, Post meetings, and golf events across SAME, by month or on a calendar for all Posts or one Region, or by driving distance from a Post or any city around a date. Works on your phone, too. Save any view as a PDF, a newsletter block, or an Excel spreadsheet.</p>
-      <p class="ver">Version 0.17.0 &middot; Data: Industry Days list of November 30, 2026</p>
+      <p class="ver">Version 0.17.1 &middot; Data: Industry Days list of November 30, 2026</p>
       <a class="go" href="events/">Open the events finder</a>
       <p><a href="events/#organizers">For Post event organizers: getting your events found</a></p>
     </div>
@@ -170,21 +217,21 @@ header{position:sticky;top:0;z-index:40;background:var(--bg)}header.stuck{box-sh
       <span class="banner">Available now</span>
       <h3>SAME Post Membership Numbers</h3>
       <p>Every Post's individual and organization member counts from SAME National's monthly reports since January 2024: changes this month and this year, trends, and a one-page report for your Post. Open National's newest PDF to add it.</p>
-      <p class="ver">Version 0.10.2 &middot; Data: National report of December 1, 2026</p>
+      <p class="ver">Version 0.10.3 &middot; Data: National report of December 1, 2026</p>
       <a class="go" href="membership/">Open membership numbers</a>
     </div>
     <div class="tool">
       <span class="banner">Available now</span>
       <h3>SAME Post Member Roster Report</h3>
       <p>For Post officers: open your Post's roster export from National and see members by type, renewals coming due, who joined or lapsed since an earlier export, and a member map of where your members are. Contact details are dropped as the file is read and never leave your computer.</p>
-      <p class="ver">Version 0.15.2 &middot; Data: no member data built in; reads only the roster files you open</p>
+      <p class="ver">Version 0.15.3 &middot; Data: no member data built in; reads only the roster files you open</p>
       <a class="go" href="roster/">Open the roster report</a>
     </div>
     <div class="tool">
       <span class="banner">Available now</span>
       <h3>SAME Post Snapshot</h3>
       <p>Pick any Post and see what is around it: neighboring Posts, USACE, NAVFAC, and AFCEC offices, military installations, and colleges and technical schools with engineering, architecture, planning, construction, geology, surveying, and drafting programs, on a map you can set to 2, 4, or 6 hours. Federal design and construction contract dollars in reach, by agency, contracting office, and NAICS code.</p>
-      <p class="ver">Version 0.6.1 &middot; Data: public federal sources, fiscal years 2024 to 2026</p>
+      <p class="ver">Version 0.6.2 &middot; Data: public federal sources, fiscal years 2024 to 2026</p>
       <a class="go" href="snapshot/">Open Post Snapshot</a>
     </div>
     <div class="tool soon"><span class="tag">Planned</span><h3>Word to web page</h3><p>Turn a Word file into clean text for your Post's web page (same.org or StarChapter) or an email newsletter, including Constant Contact.</p></div>
@@ -201,7 +248,7 @@ header{position:sticky;top:0;z-index:40;background:var(--bg)}header.stuck{box-sh
   <p>SAME Post Tools grew out of the Industry Days list that <strong>Bobbi Jo Lang</strong>, past Chair of the SAME Membership Community of Interest, builds by hand, on her own time, every week, so Posts can plan their events around each other and members can plan their attendance. Her list is the foundation of this site.</p>
   <p>The tools grew from an idea of <strong>Scott DeGaro</strong>'s: group events that fall in the same week and region into one trip, first tried as the Coastal Corridor trip in November 2026: three Posts' events in two days. Scott, a member of the SAME Membership Community of Interest, built them with the help of AI tools. The other tools formalize work Scott was already doing for his own Post, so any Post can use them.</p>
   <p><a href="https://docs.google.com/forms/d/e/1FAIpQLScYdwRseh5rTPF0kljTpPXaNCszXTMybdXyBZqntq3vd8BylQ/viewform">Send feedback</a> or <a href="https://docs.google.com/forms/d/e/1FAIpQLSeKe6ADycw1KQlhaF2xdB63aE2GuGtt-yxdSYvzb32ss5bXMA/viewform">get email updates</a>. Questions, suggestions, or problems: <a href="mailto:same.post.tools@gmail.com">same.post.tools@gmail.com</a></p>
-  <section class="changelog" aria-labelledby="chl-hub"><h2 id="chl-hub">What&rsquo;s changed</h2><h3 class="chv">Version 0.8.30 <span style="font-weight:normal">(December 13, 2026)</span></h3><ul><li>The top bar now stays in place as you scroll, as it does on the tools. On a phone it shrinks to About and Options once you scroll down.</li></ul><h3 class="chv">Version 0.8.29 <span style="font-weight:normal">(December 13, 2026)</span></h3><ul><li>About is now a button at the top of the page, beside Get updates, Help build, and Security. It opens the same About text and What&#x27;s changed. A link ending in #about opens it directly.</li></ul><h3 class="chv">Version 0.8.28 <span style="font-weight:normal">(December 12, 2026)</span></h3><ul><li>About: the trip idea was first tried as the Coastal Corridor trip in November 2026 (it said a Gulf Coast trip in December).</li></ul><details><summary>Earlier versions</summary><h3 class="chv">Version 0.8.27 <span style="font-weight:normal">(December 9, 2026)</span></h3><ul><li>The Post Snapshot card shows version 0.3.0 and mentions technical schools.</li></ul><h3 class="chv">Version 0.8.26 <span style="font-weight:normal">(December 9, 2026)</span></h3><ul><li>The Post Snapshot card shows version 0.2.0.</li></ul><h3 class="chv">Version 0.8.25 <span style="font-weight:normal">(December 9, 2026)</span></h3><ul><li>New tool in For all Posts: SAME Post Snapshot.</li></ul><h3 class="chv">Version 0.8.24 <span style="font-weight:normal">(December 8, 2026)</span></h3><ul><li>The Events Near You card mentions the new Near a city view and that the page works on your phone.</li><li>For members and For all Posts are now separate panels, each with its own color band (blue for members, red for Posts), so the two groups of tools are easy to tell apart.</li></ul><h3 class="chv">Version 0.8.23 <span style="font-weight:normal">(December 8, 2026)</span></h3><ul><li>The footer now carries the copyright line, © 2026 Scott DeGaro, beside the license. Nothing else changed.</li></ul><h3 class="chv">Version 0.8.22 <span style="font-weight:normal">(November 28, 2026)</span></h3><ul><li>Links to other websites now open in a new tab.</li><li>A page opened inside an app&#x27;s preview now says to save the file and open it in a browser, instead of showing a link that goes nowhere.</li><li>Each tool&#x27;s About section, and this page, now has a What&#x27;s changed list.</li></ul><h3 class="chv">Versions 0.8.20 to 0.8.21 <span style="font-weight:normal">(November 28, 2026)</span></h3><ul><li>Tool cards show Membership Numbers 0.8.0, then 0.8.1.</li></ul><h3 class="chv">Version 0.8.19 <span style="font-weight:normal">(November 27, 2026)</span></h3><ul><li>The Member Roster Report card now says the tool carries public location facts but no member data.</li></ul><h3 class="chv">Versions 0.8.17 to 0.8.18 <span style="font-weight:normal">(November 26, 2026)</span></h3><ul><li>Added a statement that the tools are built with AI coding help, but no AI model ever sees what you open in them.</li><li>Updated the credit for the Industry Days list.</li></ul><h3 class="chv">Versions 0.8.10 to 0.8.16 <span style="font-weight:normal">(November 25, 2026)</span></h3><ul><li>Tool cards kept current with each release.</li><li>Added a link to SAME Post Tools on GitHub in the footer.</li><li>Every page hardened: scripts are fingerprinted so nothing added to a page can run, and a page shown inside another website, or copied to another address, warns you.</li></ul><h3 class="chv">Versions 0.6.0 to 0.8.9 <span style="font-weight:normal">(November 24, 2026)</span></h3><ul><li>Added the Member Roster Report.</li><li>Added the Send feedback and Get updates forms.</li><li>Added the QR code maker as a planned tool.</li><li>The license is now the SAME Post Tools Noncommercial License.</li></ul><h3 class="chv">Version 0.5.0 <span style="font-weight:normal">(November 24, 2026)</span></h3><ul><li>First public release: SAME Events Near You and SAME Post Membership Numbers.</li><li>Options menu for theme, font, and text size, shared by every page.</li></ul></details></section>
+  <section class="changelog" aria-labelledby="chl-hub"><h2 id="chl-hub">What&rsquo;s changed</h2><h3 class="chv">Version 0.8.31 <span style="font-weight:normal">(December 13, 2026)</span></h3><ul><li>New SAME Post Tools mark: a drafting compass over a folded map, with a map pin, calendar, and bar chart for the four tools. It appears beside the name at the top of every page and as the browser tab icon, with a version for the dark theme.</li></ul><h3 class="chv">Version 0.8.30 <span style="font-weight:normal">(December 13, 2026)</span></h3><ul><li>The top bar now stays in place as you scroll, as it does on the tools. On a phone it shrinks to About and Options once you scroll down.</li></ul><h3 class="chv">Version 0.8.29 <span style="font-weight:normal">(December 13, 2026)</span></h3><ul><li>About is now a button at the top of the page, beside Get updates, Help build, and Security. It opens the same About text and What&#x27;s changed. A link ending in #about opens it directly.</li></ul><details><summary>Earlier versions</summary><h3 class="chv">Version 0.8.28 <span style="font-weight:normal">(December 12, 2026)</span></h3><ul><li>About: the trip idea was first tried as the Coastal Corridor trip in November 2026 (it said a Gulf Coast trip in December).</li></ul><h3 class="chv">Version 0.8.27 <span style="font-weight:normal">(December 9, 2026)</span></h3><ul><li>The Post Snapshot card shows version 0.3.0 and mentions technical schools.</li></ul><h3 class="chv">Version 0.8.26 <span style="font-weight:normal">(December 9, 2026)</span></h3><ul><li>The Post Snapshot card shows version 0.2.0.</li></ul><h3 class="chv">Version 0.8.25 <span style="font-weight:normal">(December 9, 2026)</span></h3><ul><li>New tool in For all Posts: SAME Post Snapshot.</li></ul><h3 class="chv">Version 0.8.24 <span style="font-weight:normal">(December 8, 2026)</span></h3><ul><li>The Events Near You card mentions the new Near a city view and that the page works on your phone.</li><li>For members and For all Posts are now separate panels, each with its own color band (blue for members, red for Posts), so the two groups of tools are easy to tell apart.</li></ul><h3 class="chv">Version 0.8.23 <span style="font-weight:normal">(December 8, 2026)</span></h3><ul><li>The footer now carries the copyright line, © 2026 Scott DeGaro, beside the license. Nothing else changed.</li></ul><h3 class="chv">Version 0.8.22 <span style="font-weight:normal">(November 28, 2026)</span></h3><ul><li>Links to other websites now open in a new tab.</li><li>A page opened inside an app&#x27;s preview now says to save the file and open it in a browser, instead of showing a link that goes nowhere.</li><li>Each tool&#x27;s About section, and this page, now has a What&#x27;s changed list.</li></ul><h3 class="chv">Versions 0.8.20 to 0.8.21 <span style="font-weight:normal">(November 28, 2026)</span></h3><ul><li>Tool cards show Membership Numbers 0.8.0, then 0.8.1.</li></ul><h3 class="chv">Version 0.8.19 <span style="font-weight:normal">(November 27, 2026)</span></h3><ul><li>The Member Roster Report card now says the tool carries public location facts but no member data.</li></ul><h3 class="chv">Versions 0.8.17 to 0.8.18 <span style="font-weight:normal">(November 26, 2026)</span></h3><ul><li>Added a statement that the tools are built with AI coding help, but no AI model ever sees what you open in them.</li><li>Updated the credit for the Industry Days list.</li></ul><h3 class="chv">Versions 0.8.10 to 0.8.16 <span style="font-weight:normal">(November 25, 2026)</span></h3><ul><li>Tool cards kept current with each release.</li><li>Added a link to SAME Post Tools on GitHub in the footer.</li><li>Every page hardened: scripts are fingerprinted so nothing added to a page can run, and a page shown inside another website, or copied to another address, warns you.</li></ul><h3 class="chv">Versions 0.6.0 to 0.8.9 <span style="font-weight:normal">(November 24, 2026)</span></h3><ul><li>Added the Member Roster Report.</li><li>Added the Send feedback and Get updates forms.</li><li>Added the QR code maker as a planned tool.</li><li>The license is now the SAME Post Tools Noncommercial License.</li></ul><h3 class="chv">Version 0.5.0 <span style="font-weight:normal">(November 24, 2026)</span></h3><ul><li>First public release: SAME Events Near You and SAME Post Membership Numbers.</li><li>Options menu for theme, font, and text size, shared by every page.</li></ul></details></section>
 </dialog>
 <dialog class="panel" id="dlg-help" aria-labelledby="h-help"><button class="x" type="button" data-close aria-label="Close">&times;</button>
 <h2 id="h-help">Help build SAME Post Tools</h2>
@@ -225,7 +272,7 @@ header{position:sticky;top:0;z-index:40;background:var(--bg)}header.stuck{box-sh
   <p>Questions: <a href="mailto:same.post.tools@gmail.com">same.post.tools@gmail.com</a></p>
 </dialog>
 <footer><div class="band">
-  <p style="margin:0 0 6px">SAME Post Tools site version 0.8.30.</p>
+  <p style="margin:0 0 6px">SAME Post Tools site version 0.8.31.</p>
   <p style="margin:0 0 6px"><a href="https://github.com/same-post-tools/same-post-tools.github.io">SAME Post Tools on GitHub</a>: every page's code, problem and idea forms, and the license.</p>
   SAME Post Tools is a volunteer-built member resource, not an official SAME National site. SAME Post Tools is not endorsed, licensed, sponsored, or approved by SAME National or any SAME Post. The only official address is <a href="https://same-post-tools.github.io/">same-post-tools.github.io</a>. A copy anywhere else may have been changed: do not open member files in it. The SAME name and colors belong to the Society of American Military Engineers. Code &copy; 2026 Scott DeGaro, free for noncommercial use under the same-post-tools Noncommercial License; see the <a href="https://github.com/same-post-tools/same-post-tools.github.io">source code and license notices</a>.
 </div></footer>
