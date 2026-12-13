@@ -9,11 +9,11 @@
     "data": "2026-12-01"
   },
   "roster": {
-    "version": "0.13.1",
+    "version": "0.15.0",
     "data": "no member data built in; location facts as of 2026-11-27"
   },
   "snapshot": {
-    "version": "0.5.1",
+    "version": "0.6.0",
     "data": "public federal sources; contracts fiscal years 2024 to 2026"
   }
 }
