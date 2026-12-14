@@ -14,15 +14,15 @@ Each page carries a Content Security Policy that blocks outside connections. The
 
 | Section | Tool | Address | Status |
 |---|---|---|---|
-| For members | SAME Events Near You | [/events/](https://same-post-tools.github.io/events/) | Available |
-| For all Posts | SAME Post Membership Numbers | [/membership/](https://same-post-tools.github.io/membership/) | Available |
-| For all Posts | SAME Post Member Roster Report | [/roster/](https://same-post-tools.github.io/roster/) | Available |
-| For all Posts | SAME Post Snapshot | [/snapshot/](https://same-post-tools.github.io/snapshot/) | Available |
-| For all Posts | Word to web page | | Planned |
-| For all Posts | Newsletter block builder | | Planned |
-| For all Posts | PDH certificates | | Planned |
-| For all Posts | Event attendance report (any platform's export, by column mapping) | | Planned |
-| For all Posts | QR code maker | | Planned |
+| For members (and Posts) | SAME Events Near You | [/events/](https://same-post-tools.github.io/events/) | Available |
+| For Posts | SAME Post Membership Numbers | [/membership/](https://same-post-tools.github.io/membership/) | Available |
+| For Posts | SAME Post Member Roster Report | [/roster/](https://same-post-tools.github.io/roster/) | Available |
+| For Posts | SAME Post Snapshot | [/snapshot/](https://same-post-tools.github.io/snapshot/) | Available |
+| Under construction | Word to web page | | Planned |
+| Under construction | Newsletter block builder | | Planned |
+| Under construction | PDH certificates | | Planned |
+| Under construction | Event attendance report (any platform's export, by column mapping) | | Planned |
+| Under construction | QR code maker | | Planned |
 
 ## What is here
 
