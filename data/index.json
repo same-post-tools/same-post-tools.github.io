@@ -1,0 +1,46 @@
+{
+ "about": "Public data files from SAME Post Tools (unofficial). Counts and public facts only; no member personal data.",
+ "files": [
+  {
+   "path": "events/data.json",
+   "what": "Upcoming events (fields: see the home page Data panel)",
+   "updated": "2026-12-15"
+  },
+  {
+   "path": "events/events.csv",
+   "what": "The same events, one row per event",
+   "updated": "2026-12-15"
+  },
+  {
+   "path": "membership/data.json",
+   "what": "Individual and organization member counts per Post per monthly report",
+   "updated": "2026-12-01"
+  },
+  {
+   "path": "membership/data.csv",
+   "what": "The same counts, one row per Post per report date",
+   "updated": "2026-12-01"
+  },
+  {
+   "path": "snapshot/data.json",
+   "what": "Post Snapshot facts: Posts, offices, installations, colleges"
+  },
+  {
+   "path": "snapshot/posts.csv",
+   "what": "One row per Post: area and federal facts"
+  },
+  {
+   "path": "snapshot/offices.csv",
+   "what": "USACE, NAVFAC, and AFCEC design and construction offices"
+  },
+  {
+   "path": "snapshot/installations.csv",
+   "what": "Military installations"
+  },
+  {
+   "path": "snapshot/colleges.csv",
+   "what": "Colleges and technical schools with A/E/C programs"
+  }
+ ],
+ "terms": "Credit SAME Post Tools and the original source; ask before building a paid product on this data. Treat text fields as plain text."
+}

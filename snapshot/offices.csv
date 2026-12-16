@@ -1,0 +1,144 @@
+name,agency,level,city,lat,lon
+USACE Buffalo District,USACE,District,"Buffalo, NY",42.892492,-78.859686
+USACE Chicago District,USACE,District,"Chicago, IL",41.837045,-87.684939
+USACE Detroit District,USACE,District,"Detroit, MI",42.383037,-83.102237
+USACE Huntington District,USACE,District,"Huntington, WV",38.410651,-82.434689
+USACE Louisville District,USACE,District,"Louisville, KY",38.224728,-85.740614
+USACE Nashville District,USACE,District,"Nashville, TN",36.1718,-86.785002
+USACE Pittsburgh District,USACE,District,"Pittsburgh, PA",40.439936,-79.975676
+USACE Vicksburg District,USACE,District,"Vicksburg, MS",32.322004,-90.881557
+USACE Memphis District,USACE,District,"Memphis, TN",35.109164,-89.968511
+USACE New Orleans District,USACE,District,"New Orleans, LA",30.05342,-89.934502
+USACE St. Paul District,USACE,District,"St. Paul, MN",44.948901,-93.104063
+USACE Rock Island District,USACE,District,"Rock Island, IL",41.469444,-90.585307
+USACE St. Louis District,USACE,District,"St. Louis, MO",38.635699,-90.244582
+USACE Baltimore District,USACE,District,"Baltimore, MD",39.300032,-76.610476
+USACE New England District,USACE,District,"Concord, MA",42.462911,-71.364496
+USACE New York District,USACE,District,"New York, NY",40.662712,-73.938677
+USACE Norfolk District,USACE,District,"Norfolk, VA",36.923015,-76.244641
+USACE Philadelphia District,USACE,District,"Philadelphia, PA",40.009376,-75.133346
+USACE Europe District,USACE,District,"Wiesbaden, Germany",50.08601,8.24435
+USACE Kansas City District,USACE,District,"Kansas City, MO",39.125155,-94.550313
+USACE Omaha District,USACE,District,"Omaha, NE",41.262705,-96.053475
+USACE Portland District,USACE,District,"Portland, OR",45.536951,-122.649971
+USACE Seattle District,USACE,District,"Seattle, WA",47.619335,-122.351538
+USACE Walla Walla District,USACE,District,"Walla Walla, WA",46.067006,-118.337033
+USACE Alaska District,USACE,District,"Joint Base Elmendorf-Richardson, AK",61.26978708000007,-149.81120809199996
+USACE Far East District,USACE,District,"Pyeongtaek (Camp Humphreys), Korea",36.99472,127.08889
+USACE Honolulu District,USACE,District,"Fort Shafter, HI",21.345839565000063,-157.88350412099996
+USACE Japan District,USACE,District,"Camp Zama, Japan",35.4879,139.39101
+USACE Caribbean District,USACE,District,"San Juan, PR",18.404559,-66.063746
+USACE Charleston District,USACE,District,"Charleston, SC",32.828017,-79.972896
+USACE Jacksonville District,USACE,District,"Jacksonville, FL",30.336864,-81.661603
+USACE Mobile District,USACE,District,"Mobile, AL",30.668246,-88.107853
+USACE Savannah District,USACE,District,"Savannah, GA",32.018043,-81.196492
+USACE Wilmington District,USACE,District,"Wilmington, NC",34.209225,-77.885767
+USACE Albuquerque District,USACE,District,"Albuquerque, NM",35.10478,-106.646809
+USACE Sacramento District,USACE,District,"Sacramento, CA",38.567694,-121.468161
+USACE Los Angeles District,USACE,District,"Los Angeles, CA",34.019394,-118.410825
+USACE San Francisco District,USACE,District,"San Francisco, CA",37.77493,-122.41942
+USACE Fort Worth District,USACE,District,"Fort Worth, TX",32.781954,-97.348573
+USACE Galveston District,USACE,District,"Galveston, TX",29.186328,-94.965758
+USACE Little Rock District,USACE,District,"Little Rock, AR",34.725393,-92.358556
+USACE Tulsa District,USACE,District,"Tulsa, OK",36.127949,-95.902316
+USACE Middle East District,USACE,District,"Winchester, VA",39.173869,-78.176356
+NAVFAC Mid-Atlantic,NAVFAC,FEC,"Norfolk, VA",36.94207277100003,-76.29871754899995
+NAVFAC Southeast,NAVFAC,FEC,"Jacksonville (NAS Jacksonville), FL",30.219505493000042,-81.68498893599997
+NAVFAC Washington,NAVFAC,FEC,"Washington Navy Yard, DC",38.904247,-77.016517
+NAVFAC Hawaii,NAVFAC,FEC,"Joint Base Pearl Harbor-Hickam, HI",21.338853190000066,-157.94949762799996
+NAVFAC Marianas,NAVFAC,FEC,"Asan, Guam",13.46256,144.69331
+NAVFAC Far East,NAVFAC,FEC,"Yokosuka, Japan",35.28361,139.66722
+NAVFAC Northwest,NAVFAC,FEC,"Silverdale, WA",47.667733,-122.681851
+NAVFAC Southwest,NAVFAC,FEC,"San Diego, CA",32.71571,-117.16472
+NAVFAC Mid-Atlantic PWD Crane,NAVFAC,PWD,"Crane, IN",38.868256952000024,-86.79713376799998
+NAVFAC Mid-Atlantic PWD Earle,NAVFAC,PWD,"Earle, NJ",40.24786525700006,-74.18078223399993
+NAVFAC Mid-Atlantic PWD Great Lakes,NAVFAC,PWD,"Great Lakes, IL",42.313448695000034,-87.83763149699996
+NAVFAC Mid-Atlantic PWD JEB Little Creek-Fort Story,NAVFAC,PWD,"Joint Expeditionary Base Little Creek-Fort Story, VA",36.917414560000054,-76.15996570799996
+NAVFAC Mid-Atlantic PWD New London,NAVFAC,PWD,"New London, CT",41.399470335000046,-72.08630921399998
+NAVFAC Mid-Atlantic PWD Newport,NAVFAC,PWD,"Newport, RI",41.519808340000054,-71.32463329299998
+NAVFAC Mid-Atlantic PWD Norfolk,NAVFAC,PWD,"Norfolk, VA",36.94207277100003,-76.29871754899995
+NAVFAC Mid-Atlantic PWD NSA Hampton Roads,NAVFAC,PWD,"Hampton Roads, VA",36.926413113000024,-76.29922137399996
+NAVFAC Mid-Atlantic PWD Oceana,NAVFAC,PWD,"Oceana, VA",36.813722734000066,-76.03098521799996
+NAVFAC Mid-Atlantic PWD Yorktown,NAVFAC,PWD,"Yorktown, VA",37.24480582000007,-76.58559020999996
+NAVFAC Mid-Atlantic FEAD Cherry Point,NAVFAC,FEAD,"Cherry Point, NC",34.90951832500008,-76.87853281199995
+NAVFAC Mid-Atlantic FEAD Parris Island,NAVFAC,FEAD,"Parris Island, SC",32.355371,-80.700252
+NAVFAC Mid-Atlantic ROICC Camp Lejeune,NAVFAC,ROICC,"Camp Lejeune, NC",34.59583233500007,-77.35407233299998
+NAVFAC Mid-Atlantic PWD Maine,NAVFAC,PWD,"Portsmouth Naval Shipyard (mailing Portsmouth, NH), ME/NH",43.08010526800007,-70.73425397899996
+NAVFAC Mid-Atlantic PWD Pennsylvania,NAVFAC,PWD,"Philadelphia (Philadelphia Navy Yard Annex), PA",39.95238,-75.16362
+NAVFAC Mid-Atlantic PWD Portsmouth,NAVFAC,PWD,"Portsmouth (Norfolk Naval Shipyard), VA",36.81474589100003,-76.30154596099999
+NAVFAC Washington ROICC Joint Base Andrews,NAVFAC,ROICC,"Joint Base Andrews, MD",38.80516811000007,-76.87446929799995
+NAVFAC Washington ROICC Indian Head,NAVFAC,ROICC,"Indian Head, MD",38.58498254800003,-77.18351524899998
+NAVFAC Washington PWD Washington,NAVFAC,PWD,"Washington, DC",38.89511,-77.03637
+NAVFAC Washington PWD Patuxent River,NAVFAC,PWD,"Patuxent River, MD",38.281991205000054,-76.42025572799997
+NAVFAC Washington PWD Bethesda,NAVFAC,PWD,"Bethesda, MD",39.00192007100003,-77.09038641499995
+NAVFAC Washington PWD Annapolis,NAVFAC,PWD,"Annapolis, MD",38.98203729900007,-76.48385406099999
+NAVFAC Washington PWD MCB Quantico,NAVFAC,PWD,"Marine Corps Base Quantico, VA",38.558166361000076,-77.47635478499996
+NAVFAC Washington PWD South Potomac,NAVFAC,PWD,"Dahlgren, VA and Indian Head, MD, VA/MD",38.58498254800003,-77.18351524899998
+NAVFAC Washington PWD Marine Barracks Washington,NAVFAC,PWD,"Washington, DC",38.89511,-77.03637
+NAVFAC Southeast PWD NSA Panama City,NAVFAC,PWD,"Panama City, FL",30.165536614000075,-85.74986775599996
+NAVFAC Southeast PWD NAVSTA Mayport,NAVFAC,PWD,"Jacksonville, FL",30.38441397300005,-81.41638310099995
+NAVFAC Southeast PWD NAS Jacksonville,NAVFAC,PWD,"Jacksonville, FL",30.219505493000042,-81.68498893599997
+NAVFAC Southeast PWD NAVSUBASE Kings Bay,NAVFAC,PWD,"St. Marys, GA",30.790447975000063,-81.53805217499996
+NAVFAC Southeast PWD NSA Orlando,NAVFAC,PWD,"Orlando, FL",28.584091054000055,-81.19679597699997
+NAVFAC Southeast PWD NAVSTA Guantanamo Bay,NAVFAC,PWD,"Guantanamo Bay, Cuba",19.91579,-75.14385
+NAVFAC Southeast PWD NAS Pensacola,NAVFAC,PWD,"Pensacola, FL",30.348201096000025,-87.32864251399997
+NAVFAC Southeast PWD NCBC Gulfport,NAVFAC,PWD,"Gulfport, MS",30.37794810500003,-89.12639930099994
+NAVFAC Southeast PWD NAS Corpus Christi,NAVFAC,PWD,"Corpus Christi, TX",27.69242448800003,-97.27930753099997
+NAVFAC Southeast PWD NAS Kingsville,NAVFAC,PWD,"Kingsville, TX",27.500924806000057,-97.81010270299998
+NAVFAC Southeast PWD NAS Key West,NAVFAC,PWD,"Key West, FL",24.573260190000042,-81.69186659399998
+NAVFAC Southeast PWD NAS JRB Fort Worth,NAVFAC,PWD,"Fort Worth, TX",32.77557940000003,-97.42938007599997
+NAVFAC Southeast PWD NAS Meridian,NAVFAC,PWD,"Meridian, MS",32.55320666400007,-88.56944970999996
+NAVFAC Southeast PWD NAS JRB New Orleans,NAVFAC,PWD,"New Orleans, LA",29.831313283000043,-90.02070162799998
+NAVFAC Southeast PWD NAS Whiting Field,NAVFAC,PWD,"Milton, FL",30.711098393000043,-87.01962241199999
+NAVFAC Southeast PWD NSA Mid-South,NAVFAC,PWD,"Millington, TN",35.333714,-89.899539
+NAVFAC Southeast PWD NSF Beaufort,NAVFAC,PWD,"Beaufort, SC",32.389000872000054,-80.68198745899997
+NAVFAC Southeast ROICC Charleston,NAVFAC,ROICC,"Charleston, SC",32.951968228000055,-79.96442464799998
+NAVFAC Southeast ROICC Space Coast,NAVFAC,ROICC,"Cape Canaveral Space Force Station, FL",28.477357339000037,-80.57027875899996
+NAVFAC Southeast ROICC Barksdale,NAVFAC,ROICC,"Barksdale AFB, LA",32.50028095700003,-93.59994133999999
+NAVFAC Southeast FEAD MCLB Albany,NAVFAC,FEAD,"Albany, GA",31.551015609000046,-84.05599928799995
+NAVFAC EURAFCENT PWD Naples,NAVFAC,PWD,"Naples, Italy",40.85216,14.26811
+NAVFAC EURAFCENT PWD Camp Lemonnier,NAVFAC,PWD,"Camp Lemonnier, Djibouti",11.58901,43.14503
+NAVFAC EURAFCENT PWD Souda Bay,NAVFAC,PWD,"Souda Bay (NSA Souda Bay, Crete), Greece",35.51124,24.02921
+NAVFAC EURAFCENT PWD Bahrain,NAVFAC,PWD,"Manama, Bahrain",26.22787,50.58565
+NAVFAC EURAFCENT PWD Sigonella,NAVFAC,PWD,"Sigonella, Italy",37.28556,14.99737
+NAVFAC EURAFCENT FEAD Sigonella,NAVFAC,FEAD,"Sigonella, Italy",37.28556,14.99737
+NAVFAC EURAFCENT PWD Rota,NAVFAC,PWD,"Rota, Spain",36.62364,-6.35997
+NAVFAC EURAFCENT PWD Deveselu,NAVFAC,PWD,"Deveselu, Romania",44.06667,24.38333
+NAVFAC EURAFCENT PWD Redzikowo,NAVFAC,PWD,"Redzikowo, Poland",54.46405,17.02872
+NAVFAC Far East PWD Yokosuka,NAVFAC,PWD,"Yokosuka, Japan",35.28361,139.66722
+NAVFAC Far East PWD Sasebo,NAVFAC,PWD,"Sasebo, Japan",33.16834,129.72502
+NAVFAC Far East PWD Okinawa,NAVFAC,PWD,"Kadena Town (Kadena Air Base, Mizugama), Japan",26.33583,127.80139
+NAVFAC Far East PWD Misawa,NAVFAC,PWD,"Misawa, Japan",40.68682,141.38969
+NAVFAC Far East PWD Atsugi,NAVFAC,PWD,"Ayase, Japan",35.43515,139.4256
+NAVFAC Far East FEAD Iwakuni,NAVFAC,FEAD,"Iwakuni (MCAS Iwakuni), Japan",34.16297,132.22
+NAVFAC Far East PWD Chinhae,NAVFAC,PWD,"Changwon-si (Chinhae), Korea",35.22806,128.68111
+NAVFAC Far East PWD Singapore,NAVFAC,PWD,"Singapore, Singapore",1.28967,103.85007
+NAVFAC Far East PWD Diego Garcia,NAVFAC,PWD,"Naval Support Facility Diego Garcia, British Indian Ocean Territory",-7.31,72.41
+NAVFAC Hawaii PWD Joint Base Pearl Harbor-Hickam,NAVFAC,PWD,"Joint Base Pearl Harbor-Hickam (Oahu), HI",21.338853190000066,-157.94949762799996
+NAVFAC Hawaii PWD Pacific Missile Range Facility Barking Sands,NAVFAC,PWD,"Barking Sands, Kauai, HI",21.990205178000053,-159.76010669399997
+NAVFAC Hawaii FEAD Marine Corps Base Hawaii,NAVFAC,FEAD,"Marine Corps Base Hawaii, HI",21.44532199300005,-157.75118215099997
+NAVFAC Northwest PWD Everett,NAVFAC,PWD,"Everett (Naval Station Everett), WA",47.97267335300006,-122.25970384399994
+NAVFAC Northwest PWD Kitsap,NAVFAC,PWD,"Naval Base Kitsap, WA",47.55577002200005,-122.65207962899996
+NAVFAC Northwest PWD Whidbey Island,NAVFAC,PWD,"Whidbey Island, WA",48.33879831300004,-122.66202273899995
+NAVFAC Southwest PWD Naval Base San Diego,NAVFAC,PWD,"San Diego, CA",32.675702648000026,-117.12300884299998
+NAVFAC Southwest PWD Naval Base Coronado,NAVFAC,PWD,"Coronado, CA",32.700020110000025,-117.20708869899994
+NAVFAC Southwest PWD Ventura County,NAVFAC,PWD,"Ventura County, CA",34.16290448700005,-119.20841147899995
+NAVFAC Southwest PWD NSA Monterey,NAVFAC,PWD,"Monterey, CA",36.601193,-121.88311
+NAVFAC Southwest ROICC DET Barstow,NAVFAC,Detachment,"Barstow, CA",34.86237009000007,-116.95569106199997
+NAVFAC Southwest ROICC DET Bridgeport,NAVFAC,Detachment,"Bridgeport, CA",38.37417740800004,-119.54202151799996
+NAVFAC Southwest ROICC DET MCAS Camp Pendleton,NAVFAC,Detachment,"Camp Pendleton, CA",33.21307568100008,-117.39726128099994
+NAVFAC Southwest ROICC DET Miramar,NAVFAC,Detachment,"Miramar, CA",32.868418656000074,-117.08678034699994
+NAVFAC Southwest ROICC DET MCRD San Diego,NAVFAC,Detachment,"San Diego (MCRD), CA",32.74078497600004,-117.19687548699994
+NAVFAC Southwest ROICC DET Twentynine Palms,NAVFAC,Detachment,"Twentynine Palms, CA",34.46192025400006,-116.21084115999997
+NAVFAC Southwest ROICC DET Yuma,NAVFAC,Detachment,"Yuma, AZ",32.645403885000064,-114.60225032199997
+NAVFAC Southwest ROICC DET Travis,NAVFAC,Detachment,"Travis AFB, CA",38.26456440900006,-121.94280893199999
+NAVFAC OICC China Lake,NAVFAC,OICC,"Naval Air Weapons Station China Lake, CA",35.934353316000056,-117.64391910299997
+NAVFAC OICC Portsmouth Naval Shipyard,NAVFAC,OICC,"Portsmouth Naval Shipyard, ME",43.08010526800007,-70.73425397899996
+NAVFAC OICC Pearl Harbor Naval Shipyard,NAVFAC,OICC,"Pearl Harbor Naval Shipyard, HI",21.338853190000066,-157.94949762799996
+Air Force Civil Engineer Center (headquarters),AFCEC,HQ,"Joint Base San Antonio-Lackland, TX",29.389390612000057,-98.61089973199995
+"AFCEC Tyndall (Energy, Operations, Readiness Directorates)",AFCEC,Field Office,"Tyndall AFB, FL",30.046740080000063,-85.55884897999994
+"AFCEC Disaster Recovery Division onsite presence, Offutt",AFCEC,Field Office,"Offutt AFB, NE",41.13136294800006,-95.91560914599995
+NAVFAC Atlantic,NAVFAC,Component Command,"Norfolk (Lafayette River Annex), VA",36.900536,-76.303316
+NAVFAC Pacific,NAVFAC,Component Command,"Joint Base Pearl Harbor-Hickam (Makalapa), HI",21.356,-157.938
+NAVFAC Engineering and Expeditionary Warfare Center (EXWC),NAVFAC,Specialty Center,"Port Hueneme (Naval Base Ventura County), CA",34.164,-119.207
+"USACE Engineering and Support Center, Huntsville",USACE,Center,"Huntsville (Redstone Arsenal), AL",34.66,-86.68

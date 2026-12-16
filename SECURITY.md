@@ -9,6 +9,7 @@ The only official copy is **https://same-post-tools.github.io/**. Anyone can cop
 ## How the pages protect what you open
 
 - **No outside connections.** Each page's Content Security Policy blocks every connection except the events finder reading its own event list from this site.
+- **Anonymous visit count, no outside script.** Each page asks same-post-tools.goatcounter.com for a 1x1 image whose address carries the page path, the referring website (its address only), and the screen size. The policy allows images from that one address and nothing else. No cookies, and nothing you open, type, or choose is sent. Do Not Track and Global Privacy Control are honored.
 - **Only the page's own scripts run.** The policy lists the sha256 fingerprint of each script in the page, so a script slipped into a page through a file or a link cannot run.
 - **Files and exports are checked.** Files you open are checked before use; every export is checked for scripts, spreadsheet formulas, and contact details before it leaves.
 - **Links go to https sites only**, and each event link shows the site it goes to.

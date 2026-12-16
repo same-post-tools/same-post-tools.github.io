@@ -1,0 +1,3387 @@
+post,region,size,report_date,individual_members,organization_members
+Albuquerque,Southwest,Medium,2024-01-01,159,24
+Albuquerque,Southwest,Medium,2024-02-01,180,29
+Albuquerque,Southwest,Medium,2024-03-01,183,29
+Albuquerque,Southwest,Medium,2024-04-01,186,30
+Albuquerque,Southwest,Medium,2024-05-01,180,29
+Albuquerque,Southwest,Medium,2024-06-01,182,29
+Albuquerque,Southwest,Medium,2024-07-01,184,29
+Albuquerque,Southwest,Medium,2024-08-01,188,30
+Albuquerque,Southwest,Medium,2024-09-01,193,31
+Albuquerque,Southwest,Medium,2024-10-01,189,30
+Albuquerque,Southwest,Medium,2024-11-01,184,29
+Albuquerque,Southwest,Medium,2024-12-01,187,30
+Albuquerque,Southwest,Medium,2025-01-01,188,30
+Albuquerque,Southwest,Medium,2025-02-01,190,29
+Albuquerque,Southwest,Medium,2025-03-01,182,29
+Albuquerque,Southwest,Medium,2025-04-01,181,29
+Albuquerque,Southwest,Medium,2025-05-01,169,26
+Albuquerque,Southwest,Medium,2025-06-01,169,27
+Albuquerque,Southwest,Medium,2025-07-01,171,28
+Albuquerque,Southwest,Medium,2025-08-01,172,27
+Albuquerque,Southwest,Medium,2025-09-01,177,29
+Albuquerque,Southwest,Medium,2025-10-01,179,29
+Albuquerque,Southwest,Medium,2025-11-01,179,29
+Albuquerque,Southwest,Medium,2025-12-31,174,28
+Albuquerque,Southwest,Medium,2026-01-01,164,26
+Albuquerque,Southwest,Medium,2026-02-01,168,26
+Albuquerque,Southwest,Medium,2026-03-01,182,27
+Albuquerque,Southwest,Medium,2026-04-01,186,27
+Albuquerque,Southwest,Medium,2026-05-01,184,28
+Albuquerque,Southwest,Medium,2026-06-01,185,29
+Albuquerque,Southwest,Medium,2026-07-01,180,29
+Albuquerque,Southwest,Medium,2026-08-01,180,28
+Albuquerque,Southwest,Medium,2026-09-01,181,29
+Albuquerque,Southwest,Medium,2026-10-01,182,29
+Albuquerque,Southwest,Medium,2026-11-01,178,29
+Albuquerque,Southwest,Medium,2026-12-01,177,29
+Anchorage,Pacific,Medium,2024-01-01,233,31
+Anchorage,Pacific,Medium,2024-02-01,246,32
+Anchorage,Pacific,Medium,2024-03-01,260,37
+Anchorage,Pacific,Medium,2024-04-01,259,37
+Anchorage,Pacific,Medium,2024-05-01,261,36
+Anchorage,Pacific,Medium,2024-06-01,265,37
+Anchorage,Pacific,Medium,2024-07-01,258,35
+Anchorage,Pacific,Medium,2024-08-01,269,37
+Anchorage,Pacific,Medium,2024-09-01,274,38
+Anchorage,Pacific,Medium,2024-10-01,267,36
+Anchorage,Pacific,Medium,2024-11-01,263,36
+Anchorage,Pacific,Medium,2024-12-01,255,34
+Anchorage,Pacific,Medium,2025-01-01,249,33
+Anchorage,Pacific,Medium,2025-02-01,239,30
+Anchorage,Pacific,Medium,2025-03-01,240,32
+Anchorage,Pacific,Medium,2025-04-01,250,34
+Anchorage,Pacific,Medium,2025-05-01,252,32
+Anchorage,Pacific,Medium,2025-06-01,247,31
+Anchorage,Pacific,Medium,2025-07-01,254,33
+Anchorage,Pacific,Medium,2025-08-01,255,34
+Anchorage,Pacific,Medium,2025-09-01,262,36
+Anchorage,Pacific,Medium,2025-10-01,263,36
+Anchorage,Pacific,Medium,2025-11-01,261,36
+Anchorage,Pacific,Medium,2025-12-31,252,33
+Anchorage,Pacific,Medium,2026-01-01,238,30
+Anchorage,Pacific,Medium,2026-02-01,239,29
+Anchorage,Pacific,Medium,2026-03-01,255,32
+Anchorage,Pacific,Medium,2026-04-01,260,32
+Anchorage,Pacific,Medium,2026-05-01,264,33
+Anchorage,Pacific,Medium,2026-06-01,262,34
+Anchorage,Pacific,Medium,2026-07-01,264,34
+Anchorage,Pacific,Medium,2026-08-01,263,34
+Anchorage,Pacific,Medium,2026-09-01,260,30
+Anchorage,Pacific,Medium,2026-10-01,265,31
+Anchorage,Pacific,Medium,2026-11-01,256,30
+Anchorage,Pacific,Medium,2026-12-01,256,31
+Arkansas,Heartland,Small,2024-01-01,107,16
+Arkansas,Heartland,Small,2024-02-01,135,18
+Arkansas,Heartland,Small,2024-03-01,134,20
+Arkansas,Heartland,Small,2024-04-01,139,21
+Arkansas,Heartland,Small,2024-05-01,139,21
+Arkansas,Heartland,Small,2024-06-01,138,21
+Arkansas,Heartland,Small,2024-07-01,133,21
+Arkansas,Heartland,Small,2024-08-01,135,21
+Arkansas,Heartland,Small,2024-09-01,135,21
+Arkansas,Heartland,Small,2024-10-01,139,22
+Arkansas,Heartland,Small,2024-11-01,139,22
+Arkansas,Heartland,Small,2024-12-01,139,21
+Arkansas,Heartland,Small,2025-01-01,134,19
+Arkansas,Heartland,Small,2025-02-01,135,19
+Arkansas,Heartland,Small,2025-03-01,130,19
+Arkansas,Heartland,Small,2025-04-01,126,20
+Arkansas,Heartland,Small,2025-05-01,128,20
+Arkansas,Heartland,Small,2025-06-01,129,19
+Arkansas,Heartland,Small,2025-07-01,133,20
+Arkansas,Heartland,Small,2025-08-01,144,22
+Arkansas,Heartland,Small,2025-09-01,143,21
+Arkansas,Heartland,Small,2025-10-01,144,21
+Arkansas,Heartland,Small,2025-11-01,142,20
+Arkansas,Heartland,Small,2025-12-31,139,18
+Arkansas,Heartland,Small,2026-01-01,115,15
+Arkansas,Heartland,Small,2026-02-01,130,16
+Arkansas,Heartland,Small,2026-03-01,145,18
+Arkansas,Heartland,Small,2026-04-01,143,18
+Arkansas,Heartland,Small,2026-05-01,140,17
+Arkansas,Heartland,Small,2026-06-01,141,17
+Arkansas,Heartland,Small,2026-07-01,139,17
+Arkansas,Heartland,Small,2026-08-01,139,17
+Arkansas,Heartland,Small,2026-09-01,139,16
+Arkansas,Heartland,Small,2026-10-01,143,16
+Arkansas,Heartland,Small,2026-11-01,145,16
+Arkansas,Heartland,Small,2026-12-01,145,16
+Atlanta,Southeast,Large,2024-01-01,373,56
+Atlanta,Southeast,Large,2024-02-01,405,60
+Atlanta,Southeast,Large,2024-03-01,420,67
+Atlanta,Southeast,Large,2024-04-01,420,67
+Atlanta,Southeast,Large,2024-05-01,409,64
+Atlanta,Southeast,Large,2024-06-01,402,63
+Atlanta,Southeast,Large,2024-07-01,401,59
+Atlanta,Southeast,Large,2024-08-01,411,62
+Atlanta,Southeast,Large,2024-09-01,398,61
+Atlanta,Southeast,Large,2024-10-01,387,60
+Atlanta,Southeast,Large,2024-11-01,379,59
+Atlanta,Southeast,Large,2024-12-01,382,57
+Atlanta,Southeast,Large,2025-01-01,366,51
+Atlanta,Southeast,Large,2025-02-01,368,52
+Atlanta,Southeast,Large,2025-03-01,364,55
+Atlanta,Southeast,Large,2025-04-01,356,53
+Atlanta,Southeast,Large,2025-05-01,352,53
+Atlanta,Southeast,Large,2025-06-01,341,52
+Atlanta,Southeast,Large,2025-07-01,344,53
+Atlanta,Southeast,Large,2025-08-01,338,51
+Atlanta,Southeast,Large,2025-09-01,350,53
+Atlanta,Southeast,Large,2025-10-01,342,54
+Atlanta,Southeast,Large,2025-11-01,345,56
+Atlanta,Southeast,Large,2025-12-31,346,54
+Atlanta,Southeast,Large,2026-01-01,311,50
+Atlanta,Southeast,Large,2026-02-01,326,53
+Atlanta,Southeast,Large,2026-03-01,337,54
+Atlanta,Southeast,Large,2026-04-01,330,54
+Atlanta,Southeast,Large,2026-05-01,322,52
+Atlanta,Southeast,Large,2026-06-01,321,52
+Atlanta,Southeast,Large,2026-07-01,318,51
+Atlanta,Southeast,Large,2026-08-01,316,49
+Atlanta,Southeast,Large,2026-09-01,310,48
+Atlanta,Southeast,Large,2026-10-01,314,48
+Atlanta,Southeast,Large,2026-11-01,324,50
+Atlanta,Southeast,Large,2026-12-01,323,49
+Australia,Pacific,Small,2026-01-01,40,13
+Australia,Pacific,Small,2026-04-01,40,13
+Australia,Pacific,Small,2026-05-01,39,12
+Australia,Pacific,Small,2026-06-01,39,12
+Australia,Pacific,Small,2026-07-01,46,12
+Australia,Pacific,Small,2026-08-01,45,12
+Australia,Pacific,Small,2026-09-01,50,13
+Australia,Pacific,Small,2026-10-01,47,13
+Australia,Pacific,Small,2026-11-01,51,13
+Australia,Pacific,Small,2026-12-01,47,11
+Baltimore,North Atlantic,Large,2024-01-01,699,97
+Baltimore,North Atlantic,Large,2024-02-01,801,109
+Baltimore,North Atlantic,Large,2024-03-01,812,124
+Baltimore,North Atlantic,Large,2024-04-01,804,124
+Baltimore,North Atlantic,Large,2024-05-01,796,125
+Baltimore,North Atlantic,Large,2024-06-01,790,125
+Baltimore,North Atlantic,Large,2024-07-01,784,124
+Baltimore,North Atlantic,Large,2024-08-01,788,124
+Baltimore,North Atlantic,Large,2024-09-01,784,126
+Baltimore,North Atlantic,Large,2024-10-01,790,127
+Baltimore,North Atlantic,Large,2024-11-01,786,127
+Baltimore,North Atlantic,Large,2024-12-01,780,125
+Baltimore,North Atlantic,Large,2025-01-01,769,119
+Baltimore,North Atlantic,Large,2025-02-01,758,113
+Baltimore,North Atlantic,Large,2025-03-01,717,113
+Baltimore,North Atlantic,Large,2025-04-01,730,116
+Baltimore,North Atlantic,Large,2025-05-01,737,116
+Baltimore,North Atlantic,Large,2025-06-01,739,118
+Baltimore,North Atlantic,Large,2025-07-01,742,114
+Baltimore,North Atlantic,Large,2025-08-01,736,114
+Baltimore,North Atlantic,Large,2025-09-01,753,115
+Baltimore,North Atlantic,Large,2025-10-01,754,116
+Baltimore,North Atlantic,Large,2025-11-01,764,116
+Baltimore,North Atlantic,Large,2025-12-31,757,116
+Baltimore,North Atlantic,Large,2026-01-01,712,108
+Baltimore,North Atlantic,Large,2026-02-01,736,109
+Baltimore,North Atlantic,Large,2026-03-01,721,109
+Baltimore,North Atlantic,Large,2026-04-01,742,109
+Baltimore,North Atlantic,Large,2026-05-01,718,110
+Baltimore,North Atlantic,Large,2026-06-01,722,109
+Baltimore,North Atlantic,Large,2026-07-01,715,108
+Baltimore,North Atlantic,Large,2026-08-01,723,108
+Baltimore,North Atlantic,Large,2026-09-01,724,109
+Baltimore,North Atlantic,Large,2026-10-01,718,107
+Baltimore,North Atlantic,Large,2026-11-01,701,104
+Baltimore,North Atlantic,Large,2026-12-01,693,104
+Big Sky,Northern Tier,Small,2024-01-01,54,4
+Big Sky,Northern Tier,Small,2024-02-01,57,4
+Big Sky,Northern Tier,Small,2024-03-01,52,5
+Big Sky,Northern Tier,Small,2024-04-01,52,5
+Big Sky,Northern Tier,Small,2024-05-01,53,5
+Big Sky,Northern Tier,Small,2024-06-01,54,5
+Big Sky,Northern Tier,Small,2024-07-01,51,4
+Big Sky,Northern Tier,Small,2024-08-01,59,5
+Big Sky,Northern Tier,Small,2024-09-01,61,6
+Big Sky,Northern Tier,Small,2024-10-01,62,6
+Big Sky,Northern Tier,Small,2024-11-01,65,6
+Big Sky,Northern Tier,Small,2024-12-01,62,5
+Big Sky,Northern Tier,Small,2025-01-01,61,6
+Big Sky,Northern Tier,Small,2025-02-01,59,6
+Big Sky,Northern Tier,Small,2025-03-01,59,6
+Big Sky,Northern Tier,Small,2025-04-01,61,6
+Big Sky,Northern Tier,Small,2025-05-01,59,6
+Big Sky,Northern Tier,Small,2025-06-01,59,6
+Big Sky,Northern Tier,Small,2025-07-01,59,6
+Big Sky,Northern Tier,Small,2025-08-01,61,6
+Big Sky,Northern Tier,Small,2025-09-01,61,6
+Big Sky,Northern Tier,Small,2025-10-01,61,6
+Big Sky,Northern Tier,Small,2025-11-01,61,6
+Big Sky,Northern Tier,Small,2025-12-31,52,6
+Big Sky,Northern Tier,Small,2026-01-01,64,6
+Big Sky,Northern Tier,Small,2026-02-01,64,6
+Big Sky,Northern Tier,Small,2026-03-01,68,7
+Big Sky,Northern Tier,Small,2026-04-01,73,7
+Big Sky,Northern Tier,Small,2026-05-01,74,7
+Big Sky,Northern Tier,Small,2026-06-01,74,7
+Big Sky,Northern Tier,Small,2026-07-01,74,7
+Big Sky,Northern Tier,Small,2026-08-01,71,6
+Big Sky,Northern Tier,Small,2026-09-01,73,6
+Big Sky,Northern Tier,Small,2026-10-01,71,6
+Big Sky,Northern Tier,Small,2026-11-01,69,5
+Big Sky,Northern Tier,Small,2026-12-01,71,5
+Blue Ridge,Mid-Atlantic,Medium,2024-01-01,179,18
+Blue Ridge,Mid-Atlantic,Medium,2024-02-01,193,22
+Blue Ridge,Mid-Atlantic,Medium,2024-03-01,189,29
+Blue Ridge,Mid-Atlantic,Medium,2024-04-01,190,30
+Blue Ridge,Mid-Atlantic,Medium,2024-05-01,182,30
+Blue Ridge,Mid-Atlantic,Medium,2024-06-01,184,30
+Blue Ridge,Mid-Atlantic,Medium,2024-07-01,184,30
+Blue Ridge,Mid-Atlantic,Medium,2024-08-01,185,29
+Blue Ridge,Mid-Atlantic,Medium,2024-09-01,183,30
+Blue Ridge,Mid-Atlantic,Medium,2024-10-01,192,30
+Blue Ridge,Mid-Atlantic,Medium,2024-11-01,194,30
+Blue Ridge,Mid-Atlantic,Medium,2024-12-01,194,31
+Blue Ridge,Mid-Atlantic,Medium,2025-01-01,194,31
+Blue Ridge,Mid-Atlantic,Medium,2025-02-01,196,30
+Blue Ridge,Mid-Atlantic,Medium,2025-03-01,189,29
+Blue Ridge,Mid-Atlantic,Medium,2025-04-01,193,30
+Blue Ridge,Mid-Atlantic,Medium,2025-05-01,193,28
+Blue Ridge,Mid-Atlantic,Medium,2025-06-01,200,30
+Blue Ridge,Mid-Atlantic,Medium,2025-07-01,202,31
+Blue Ridge,Mid-Atlantic,Medium,2025-08-01,201,31
+Blue Ridge,Mid-Atlantic,Medium,2025-09-01,203,32
+Blue Ridge,Mid-Atlantic,Medium,2025-10-01,202,31
+Blue Ridge,Mid-Atlantic,Medium,2025-11-01,200,32
+Blue Ridge,Mid-Atlantic,Medium,2025-12-31,209,32
+Blue Ridge,Mid-Atlantic,Medium,2026-01-01,192,29
+Blue Ridge,Mid-Atlantic,Medium,2026-02-01,192,28
+Blue Ridge,Mid-Atlantic,Medium,2026-03-01,206,31
+Blue Ridge,Mid-Atlantic,Medium,2026-04-01,206,31
+Blue Ridge,Mid-Atlantic,Medium,2026-05-01,208,30
+Blue Ridge,Mid-Atlantic,Medium,2026-06-01,208,29
+Blue Ridge,Mid-Atlantic,Medium,2026-07-01,205,28
+Blue Ridge,Mid-Atlantic,Medium,2026-08-01,206,27
+Blue Ridge,Mid-Atlantic,Medium,2026-09-01,226,31
+Blue Ridge,Mid-Atlantic,Medium,2026-10-01,225,30
+Blue Ridge,Mid-Atlantic,Medium,2026-11-01,238,31
+Blue Ridge,Mid-Atlantic,Medium,2026-12-01,237,32
+Boston,Northeast,Large,2024-01-01,373,56
+Boston,Northeast,Large,2024-02-01,405,61
+Boston,Northeast,Large,2024-03-01,413,73
+Boston,Northeast,Large,2024-04-01,408,73
+Boston,Northeast,Large,2024-05-01,405,72
+Boston,Northeast,Large,2024-06-01,402,72
+Boston,Northeast,Large,2024-07-01,406,72
+Boston,Northeast,Large,2024-08-01,406,72
+Boston,Northeast,Large,2024-09-01,404,72
+Boston,Northeast,Large,2024-10-01,410,72
+Boston,Northeast,Large,2024-11-01,420,73
+Boston,Northeast,Large,2024-12-01,420,72
+Boston,Northeast,Large,2025-01-01,416,71
+Boston,Northeast,Large,2025-02-01,427,69
+Boston,Northeast,Large,2025-03-01,412,68
+Boston,Northeast,Large,2025-04-01,417,68
+Boston,Northeast,Large,2025-05-01,400,66
+Boston,Northeast,Large,2025-06-01,409,65
+Boston,Northeast,Large,2025-07-01,411,64
+Boston,Northeast,Large,2025-08-01,412,61
+Boston,Northeast,Large,2025-09-01,423,64
+Boston,Northeast,Large,2025-10-01,423,63
+Boston,Northeast,Large,2025-11-01,419,63
+Boston,Northeast,Large,2025-12-31,404,60
+Boston,Northeast,Large,2026-01-01,394,56
+Boston,Northeast,Large,2026-02-01,394,56
+Boston,Northeast,Large,2026-03-01,373,59
+Boston,Northeast,Large,2026-04-01,391,59
+Boston,Northeast,Large,2026-05-01,386,64
+Boston,Northeast,Large,2026-06-01,377,61
+Boston,Northeast,Large,2026-07-01,375,60
+Boston,Northeast,Large,2026-08-01,374,59
+Boston,Northeast,Large,2026-09-01,382,60
+Boston,Northeast,Large,2026-10-01,384,60
+Boston,Northeast,Large,2026-11-01,381,60
+Boston,Northeast,Large,2026-12-01,382,59
+Buffalo,Ohio Valley,Small,2024-01-01,128,22
+Buffalo,Ohio Valley,Small,2024-02-01,131,22
+Buffalo,Ohio Valley,Small,2024-03-01,128,23
+Buffalo,Ohio Valley,Small,2024-04-01,128,23
+Buffalo,Ohio Valley,Small,2024-05-01,125,23
+Buffalo,Ohio Valley,Small,2024-06-01,121,23
+Buffalo,Ohio Valley,Small,2024-07-01,120,23
+Buffalo,Ohio Valley,Small,2024-08-01,111,22
+Buffalo,Ohio Valley,Small,2024-09-01,110,21
+Buffalo,Ohio Valley,Small,2024-10-01,111,22
+Buffalo,Ohio Valley,Small,2024-11-01,110,22
+Buffalo,Ohio Valley,Small,2024-12-01,110,22
+Buffalo,Ohio Valley,Small,2025-01-01,106,19
+Buffalo,Ohio Valley,Small,2025-02-01,114,21
+Buffalo,Ohio Valley,Small,2025-03-01,106,21
+Buffalo,Ohio Valley,Small,2025-04-01,108,21
+Buffalo,Ohio Valley,Small,2025-05-01,106,21
+Buffalo,Ohio Valley,Small,2025-06-01,109,21
+Buffalo,Ohio Valley,Small,2025-07-01,109,21
+Buffalo,Ohio Valley,Small,2025-08-01,115,22
+Buffalo,Ohio Valley,Small,2025-09-01,111,20
+Buffalo,Ohio Valley,Small,2025-10-01,110,19
+Buffalo,Ohio Valley,Small,2025-11-01,109,19
+Buffalo,Ohio Valley,Small,2025-12-31,105,18
+Buffalo,Ohio Valley,Small,2026-01-01,103,17
+Buffalo,Ohio Valley,Small,2026-02-01,106,18
+Buffalo,Ohio Valley,Small,2026-03-01,109,18
+Buffalo,Ohio Valley,Small,2026-04-01,106,18
+Buffalo,Ohio Valley,Small,2026-05-01,105,17
+Buffalo,Ohio Valley,Small,2026-06-01,111,18
+Buffalo,Ohio Valley,Small,2026-07-01,108,18
+Buffalo,Ohio Valley,Small,2026-08-01,110,18
+Buffalo,Ohio Valley,Small,2026-09-01,104,16
+Buffalo,Ohio Valley,Small,2026-10-01,96,14
+Buffalo,Ohio Valley,Small,2026-11-01,98,15
+Buffalo,Ohio Valley,Small,2026-12-01,94,14
+Cape Fear,Carolinas,Small,2024-01-01,87,13
+Cape Fear,Carolinas,Small,2024-02-01,98,17
+Cape Fear,Carolinas,Small,2024-03-01,99,20
+Cape Fear,Carolinas,Small,2024-04-01,95,19
+Cape Fear,Carolinas,Small,2024-05-01,93,19
+Cape Fear,Carolinas,Small,2024-06-01,94,19
+Cape Fear,Carolinas,Small,2024-07-01,93,18
+Cape Fear,Carolinas,Small,2024-08-01,91,20
+Cape Fear,Carolinas,Small,2024-09-01,88,19
+Cape Fear,Carolinas,Small,2024-10-01,89,20
+Cape Fear,Carolinas,Small,2024-11-01,91,20
+Cape Fear,Carolinas,Small,2024-12-01,91,19
+Cape Fear,Carolinas,Small,2025-01-01,89,18
+Cape Fear,Carolinas,Small,2025-02-01,93,17
+Cape Fear,Carolinas,Small,2025-03-01,93,17
+Cape Fear,Carolinas,Small,2025-04-01,95,17
+Cape Fear,Carolinas,Small,2025-05-01,96,17
+Cape Fear,Carolinas,Small,2025-06-01,98,17
+Cape Fear,Carolinas,Small,2025-07-01,98,17
+Cape Fear,Carolinas,Small,2025-08-01,103,16
+Cape Fear,Carolinas,Small,2025-09-01,111,17
+Cape Fear,Carolinas,Small,2025-10-01,112,19
+Cape Fear,Carolinas,Small,2025-11-01,114,19
+Cape Fear,Carolinas,Small,2025-12-31,113,19
+Cape Fear,Carolinas,Small,2026-01-01,107,15
+Cape Fear,Carolinas,Small,2026-02-01,111,17
+Cape Fear,Carolinas,Small,2026-03-01,113,19
+Cape Fear,Carolinas,Small,2026-04-01,115,19
+Cape Fear,Carolinas,Small,2026-05-01,113,21
+Cape Fear,Carolinas,Small,2026-06-01,114,21
+Cape Fear,Carolinas,Small,2026-07-01,118,21
+Cape Fear,Carolinas,Small,2026-08-01,119,19
+Cape Fear,Carolinas,Small,2026-09-01,121,20
+Cape Fear,Carolinas,Small,2026-10-01,120,19
+Cape Fear,Carolinas,Small,2026-11-01,128,21
+Cape Fear,Carolinas,Small,2026-12-01,127,20
+Carolina Midlands,Carolinas,Small,2024-01-01,102,11
+Carolina Midlands,Carolinas,Small,2024-02-01,114,13
+Carolina Midlands,Carolinas,Small,2024-03-01,112,13
+Carolina Midlands,Carolinas,Small,2024-04-01,109,13
+Carolina Midlands,Carolinas,Small,2024-05-01,105,11
+Carolina Midlands,Carolinas,Small,2024-06-01,106,11
+Carolina Midlands,Carolinas,Small,2024-07-01,107,11
+Carolina Midlands,Carolinas,Small,2024-08-01,115,12
+Carolina Midlands,Carolinas,Small,2024-09-01,120,12
+Carolina Midlands,Carolinas,Small,2024-10-01,120,12
+Carolina Midlands,Carolinas,Small,2024-11-01,124,12
+Carolina Midlands,Carolinas,Small,2024-12-01,124,11
+Carolina Midlands,Carolinas,Small,2025-01-01,120,10
+Carolina Midlands,Carolinas,Small,2025-02-01,121,10
+Carolina Midlands,Carolinas,Small,2025-03-01,117,10
+Carolina Midlands,Carolinas,Small,2025-04-01,114,10
+Carolina Midlands,Carolinas,Small,2025-05-01,113,10
+Carolina Midlands,Carolinas,Small,2025-06-01,119,10
+Carolina Midlands,Carolinas,Small,2025-07-01,118,10
+Carolina Midlands,Carolinas,Small,2025-08-01,117,10
+Carolina Midlands,Carolinas,Small,2025-09-01,122,11
+Carolina Midlands,Carolinas,Small,2025-10-01,121,12
+Carolina Midlands,Carolinas,Small,2025-11-01,121,12
+Carolina Midlands,Carolinas,Small,2025-12-31,124,12
+Carolina Midlands,Carolinas,Small,2026-01-01,117,11
+Carolina Midlands,Carolinas,Small,2026-02-01,115,11
+Carolina Midlands,Carolinas,Small,2026-03-01,115,12
+Carolina Midlands,Carolinas,Small,2026-04-01,114,12
+Carolina Midlands,Carolinas,Small,2026-05-01,107,9
+Carolina Midlands,Carolinas,Small,2026-06-01,110,9
+Carolina Midlands,Carolinas,Small,2026-07-01,109,9
+Carolina Midlands,Carolinas,Small,2026-08-01,109,8
+Carolina Midlands,Carolinas,Small,2026-09-01,109,8
+Carolina Midlands,Carolinas,Small,2026-10-01,115,7
+Carolina Midlands,Carolinas,Small,2026-11-01,117,7
+Carolina Midlands,Carolinas,Small,2026-12-01,116,7
+Central Virginia,Mid-Atlantic,Small,2024-01-01,125,14
+Central Virginia,Mid-Atlantic,Small,2024-02-01,127,14
+Central Virginia,Mid-Atlantic,Small,2024-03-01,134,17
+Central Virginia,Mid-Atlantic,Small,2024-04-01,124,16
+Central Virginia,Mid-Atlantic,Small,2024-05-01,127,16
+Central Virginia,Mid-Atlantic,Small,2024-06-01,129,16
+Central Virginia,Mid-Atlantic,Small,2024-07-01,130,16
+Central Virginia,Mid-Atlantic,Small,2024-08-01,127,15
+Central Virginia,Mid-Atlantic,Small,2024-09-01,125,15
+Central Virginia,Mid-Atlantic,Small,2024-10-01,123,14
+Central Virginia,Mid-Atlantic,Small,2024-11-01,122,14
+Central Virginia,Mid-Atlantic,Small,2024-12-01,123,14
+Central Virginia,Mid-Atlantic,Small,2025-01-01,119,13
+Central Virginia,Mid-Atlantic,Small,2025-02-01,112,12
+Central Virginia,Mid-Atlantic,Small,2025-03-01,108,13
+Central Virginia,Mid-Atlantic,Small,2025-04-01,109,14
+Central Virginia,Mid-Atlantic,Small,2025-05-01,112,14
+Central Virginia,Mid-Atlantic,Small,2025-06-01,114,14
+Central Virginia,Mid-Atlantic,Small,2025-07-01,116,14
+Central Virginia,Mid-Atlantic,Small,2025-08-01,116,14
+Central Virginia,Mid-Atlantic,Small,2025-09-01,115,14
+Central Virginia,Mid-Atlantic,Small,2025-10-01,118,15
+Central Virginia,Mid-Atlantic,Small,2025-11-01,116,15
+Central Virginia,Mid-Atlantic,Small,2025-12-31,116,15
+Central Virginia,Mid-Atlantic,Small,2026-01-01,113,14
+Central Virginia,Mid-Atlantic,Small,2026-02-01,114,15
+Central Virginia,Mid-Atlantic,Small,2026-03-01,117,15
+Central Virginia,Mid-Atlantic,Small,2026-04-01,119,15
+Central Virginia,Mid-Atlantic,Small,2026-05-01,113,13
+Central Virginia,Mid-Atlantic,Small,2026-06-01,115,11
+Central Virginia,Mid-Atlantic,Small,2026-07-01,112,12
+Central Virginia,Mid-Atlantic,Small,2026-08-01,110,10
+Central Virginia,Mid-Atlantic,Small,2026-09-01,110,11
+Central Virginia,Mid-Atlantic,Small,2026-10-01,106,10
+Central Virginia,Mid-Atlantic,Small,2026-11-01,109,12
+Central Virginia,Mid-Atlantic,Small,2026-12-01,109,12
+Charleston,Carolinas,Medium,2024-01-01,203,24
+Charleston,Carolinas,Medium,2024-02-01,243,33
+Charleston,Carolinas,Medium,2024-03-01,238,34
+Charleston,Carolinas,Medium,2024-04-01,247,36
+Charleston,Carolinas,Medium,2024-05-01,256,36
+Charleston,Carolinas,Medium,2024-06-01,259,37
+Charleston,Carolinas,Medium,2024-07-01,262,38
+Charleston,Carolinas,Medium,2024-08-01,257,38
+Charleston,Carolinas,Medium,2024-09-01,256,37
+Charleston,Carolinas,Medium,2024-10-01,258,37
+Charleston,Carolinas,Medium,2024-11-01,264,38
+Charleston,Carolinas,Medium,2024-12-01,264,38
+Charleston,Carolinas,Medium,2025-01-01,260,37
+Charleston,Carolinas,Medium,2025-02-01,273,39
+Charleston,Carolinas,Medium,2025-03-01,273,40
+Charleston,Carolinas,Medium,2025-04-01,273,39
+Charleston,Carolinas,Medium,2025-05-01,271,39
+Charleston,Carolinas,Medium,2025-06-01,272,38
+Charleston,Carolinas,Medium,2025-07-01,263,36
+Charleston,Carolinas,Medium,2025-08-01,274,38
+Charleston,Carolinas,Medium,2025-09-01,278,37
+Charleston,Carolinas,Medium,2025-10-01,277,36
+Charleston,Carolinas,Medium,2025-11-01,283,36
+Charleston,Carolinas,Medium,2025-12-31,283,35
+Charleston,Carolinas,Medium,2026-01-01,257,32
+Charleston,Carolinas,Medium,2026-02-01,274,33
+Charleston,Carolinas,Medium,2026-03-01,276,34
+Charleston,Carolinas,Medium,2026-04-01,283,34
+Charleston,Carolinas,Medium,2026-05-01,280,36
+Charleston,Carolinas,Medium,2026-06-01,285,36
+Charleston,Carolinas,Medium,2026-07-01,284,37
+Charleston,Carolinas,Medium,2026-08-01,282,36
+Charleston,Carolinas,Medium,2026-09-01,280,37
+Charleston,Carolinas,Medium,2026-10-01,283,37
+Charleston,Carolinas,Medium,2026-11-01,287,40
+Charleston,Carolinas,Medium,2026-12-01,291,40
+Chesapeake,North Atlantic,Small,2024-01-01,78,5
+Chesapeake,North Atlantic,Small,2024-02-01,86,4
+Chesapeake,North Atlantic,Small,2024-03-01,84,5
+Chesapeake,North Atlantic,Small,2024-04-01,82,5
+Chesapeake,North Atlantic,Small,2024-05-01,82,5
+Chesapeake,North Atlantic,Small,2024-06-01,79,5
+Chesapeake,North Atlantic,Small,2024-07-01,76,5
+Chesapeake,North Atlantic,Small,2024-08-01,71,4
+Chesapeake,North Atlantic,Small,2024-09-01,71,4
+Chesapeake,North Atlantic,Small,2024-10-01,70,5
+Chesapeake,North Atlantic,Small,2024-11-01,67,5
+Chesapeake,North Atlantic,Small,2024-12-01,68,5
+Chesapeake,North Atlantic,Small,2025-01-01,70,5
+Chesapeake,North Atlantic,Small,2025-02-01,70,5
+Chesapeake,North Atlantic,Small,2025-03-01,67,5
+Chesapeake,North Atlantic,Small,2025-04-01,68,6
+Chesapeake,North Atlantic,Small,2025-05-01,73,6
+Chesapeake,North Atlantic,Small,2025-06-01,72,6
+Chesapeake,North Atlantic,Small,2025-07-01,73,6
+Chesapeake,North Atlantic,Small,2025-08-01,76,7
+Chesapeake,North Atlantic,Small,2025-09-01,77,8
+Chesapeake,North Atlantic,Small,2025-10-01,82,8
+Chesapeake,North Atlantic,Small,2025-11-01,82,8
+Chesapeake,North Atlantic,Small,2025-12-31,87,8
+Chesapeake,North Atlantic,Small,2026-01-01,84,8
+Chesapeake,North Atlantic,Small,2026-02-01,86,8
+Chesapeake,North Atlantic,Small,2026-03-01,84,7
+Chesapeake,North Atlantic,Small,2026-04-01,88,7
+Chesapeake,North Atlantic,Small,2026-05-01,87,8
+Chesapeake,North Atlantic,Small,2026-06-01,88,8
+Chesapeake,North Atlantic,Small,2026-07-01,85,7
+Chesapeake,North Atlantic,Small,2026-08-01,84,7
+Chesapeake,North Atlantic,Small,2026-09-01,85,8
+Chesapeake,North Atlantic,Small,2026-10-01,85,8
+Chesapeake,North Atlantic,Small,2026-11-01,82,7
+Chesapeake,North Atlantic,Small,2026-12-01,89,7
+Chicago,Lakes,Medium,2024-01-01,183,25
+Chicago,Lakes,Medium,2024-02-01,202,26
+Chicago,Lakes,Medium,2024-03-01,200,27
+Chicago,Lakes,Medium,2024-04-01,197,26
+Chicago,Lakes,Medium,2024-05-01,193,24
+Chicago,Lakes,Medium,2024-06-01,190,25
+Chicago,Lakes,Medium,2024-07-01,184,25
+Chicago,Lakes,Medium,2024-08-01,185,24
+Chicago,Lakes,Medium,2024-09-01,190,24
+Chicago,Lakes,Medium,2024-10-01,185,22
+Cincinnati,Ohio Valley,Small,2024-01-01,75,7
+Cincinnati,Ohio Valley,Small,2024-02-01,82,7
+Cincinnati,Ohio Valley,Small,2024-03-01,85,7
+Cincinnati,Ohio Valley,Small,2024-04-01,85,7
+Cincinnati,Ohio Valley,Small,2024-05-01,83,7
+Cincinnati,Ohio Valley,Small,2024-06-01,81,9
+Cincinnati,Ohio Valley,Small,2024-07-01,81,9
+Cincinnati,Ohio Valley,Small,2024-08-01,83,9
+Cincinnati,Ohio Valley,Small,2024-09-01,84,9
+Cincinnati,Ohio Valley,Small,2024-10-01,84,9
+Cincinnati,Ohio Valley,Small,2024-11-01,86,9
+Cincinnati,Ohio Valley,Small,2024-12-01,84,8
+Cincinnati,Ohio Valley,Small,2025-01-01,83,8
+Cincinnati,Ohio Valley,Small,2025-02-01,81,8
+Cincinnati,Ohio Valley,Small,2025-03-01,78,7
+Cincinnati,Ohio Valley,Small,2025-04-01,78,6
+Cincinnati,Ohio Valley,Small,2025-05-01,73,6
+Cincinnati,Ohio Valley,Small,2025-06-01,74,6
+Cincinnati,Ohio Valley,Small,2025-07-01,77,6
+Cincinnati,Ohio Valley,Small,2025-08-01,75,6
+Cincinnati,Ohio Valley,Small,2025-09-01,78,6
+Cincinnati,Ohio Valley,Small,2025-10-01,71,5
+Cincinnati,Ohio Valley,Small,2025-11-01,78,6
+Cincinnati,Ohio Valley,Small,2025-12-31,77,6
+Cincinnati,Ohio Valley,Small,2026-01-01,71,5
+Cincinnati,Ohio Valley,Small,2026-02-01,76,6
+Cincinnati,Ohio Valley,Small,2026-03-01,81,7
+Cincinnati,Ohio Valley,Small,2026-04-01,85,7
+Cincinnati,Ohio Valley,Small,2026-05-01,83,7
+Cincinnati,Ohio Valley,Small,2026-06-01,83,7
+Cincinnati,Ohio Valley,Small,2026-07-01,80,7
+Cincinnati,Ohio Valley,Small,2026-08-01,73,5
+Cincinnati,Ohio Valley,Small,2026-09-01,75,5
+Cincinnati,Ohio Valley,Small,2026-10-01,74,5
+Cincinnati,Ohio Valley,Small,2026-11-01,71,5
+Cincinnati,Ohio Valley,Small,2026-12-01,71,5
+Cleveland,Ohio Valley,Small,2024-01-01,0,0
+Cleveland,Ohio Valley,Small,2024-06-01,24,1
+Cleveland,Ohio Valley,Small,2024-07-01,8,1
+Cleveland,Ohio Valley,Small,2024-08-01,17,1
+Cleveland,Ohio Valley,Small,2024-09-01,18,1
+Cleveland,Ohio Valley,Small,2024-10-01,22,1
+Cleveland,Ohio Valley,Small,2024-11-01,25,2
+Cleveland,Ohio Valley,Small,2024-12-01,26,2
+Cleveland,Ohio Valley,Small,2025-01-01,25,2
+Cleveland,Ohio Valley,Small,2025-02-01,30,4
+Cleveland,Ohio Valley,Small,2025-03-01,30,6
+Cleveland,Ohio Valley,Small,2025-04-01,33,6
+Cleveland,Ohio Valley,Small,2025-05-01,34,6
+Cleveland,Ohio Valley,Small,2025-06-01,35,6
+Cleveland,Ohio Valley,Small,2025-07-01,36,6
+Cleveland,Ohio Valley,Small,2025-08-01,38,6
+Cleveland,Ohio Valley,Small,2025-09-01,45,6
+Cleveland,Ohio Valley,Small,2025-10-01,44,6
+Cleveland,Ohio Valley,Small,2025-11-01,46,7
+Cleveland,Ohio Valley,Small,2025-12-31,47,6
+Cleveland,Ohio Valley,Small,2026-01-01,42,6
+Cleveland,Ohio Valley,Small,2026-02-01,48,7
+Cleveland,Ohio Valley,Small,2026-03-01,53,9
+Cleveland,Ohio Valley,Small,2026-04-01,53,9
+Cleveland,Ohio Valley,Small,2026-05-01,49,8
+Cleveland,Ohio Valley,Small,2026-06-01,49,8
+Cleveland,Ohio Valley,Small,2026-07-01,47,8
+Cleveland,Ohio Valley,Small,2026-08-01,48,9
+Cleveland,Ohio Valley,Small,2026-09-01,47,9
+Cleveland,Ohio Valley,Small,2026-10-01,45,9
+Cleveland,Ohio Valley,Small,2026-11-01,44,9
+Cleveland,Ohio Valley,Small,2026-12-01,45,8
+Coastal Carolina,Carolinas,Medium,2024-01-01,120,17
+Coastal Carolina,Carolinas,Medium,2024-02-01,148,22
+Coastal Carolina,Carolinas,Medium,2024-03-01,149,26
+Coastal Carolina,Carolinas,Medium,2024-04-01,153,26
+Coastal Carolina,Carolinas,Medium,2024-05-01,153,25
+Coastal Carolina,Carolinas,Medium,2024-06-01,154,25
+Coastal Carolina,Carolinas,Medium,2024-07-01,152,24
+Coastal Carolina,Carolinas,Medium,2024-08-01,150,25
+Coastal Carolina,Carolinas,Medium,2024-09-01,155,27
+Coastal Carolina,Carolinas,Medium,2024-10-01,159,27
+Coastal Carolina,Carolinas,Medium,2024-11-01,161,26
+Coastal Carolina,Carolinas,Medium,2024-12-01,161,26
+Coastal Carolina,Carolinas,Medium,2025-01-01,158,25
+Coastal Carolina,Carolinas,Medium,2025-02-01,156,24
+Coastal Carolina,Carolinas,Medium,2025-03-01,148,24
+Coastal Carolina,Carolinas,Medium,2025-04-01,156,24
+Coastal Carolina,Carolinas,Medium,2025-05-01,155,24
+Coastal Carolina,Carolinas,Medium,2025-06-01,154,24
+Coastal Carolina,Carolinas,Medium,2025-07-01,154,24
+Coastal Carolina,Carolinas,Medium,2025-08-01,158,23
+Coastal Carolina,Carolinas,Medium,2025-09-01,162,22
+Coastal Carolina,Carolinas,Medium,2025-10-01,162,23
+Coastal Carolina,Carolinas,Medium,2025-11-01,160,21
+Coastal Carolina,Carolinas,Medium,2025-12-31,161,21
+Coastal Carolina,Carolinas,Medium,2026-01-01,161,20
+Coastal Carolina,Carolinas,Medium,2026-02-01,166,20
+Coastal Carolina,Carolinas,Medium,2026-03-01,162,24
+Coastal Carolina,Carolinas,Medium,2026-04-01,167,24
+Coastal Carolina,Carolinas,Medium,2026-05-01,169,25
+Coastal Carolina,Carolinas,Medium,2026-06-01,174,25
+Coastal Carolina,Carolinas,Medium,2026-07-01,178,25
+Coastal Carolina,Carolinas,Medium,2026-08-01,170,22
+Coastal Carolina,Carolinas,Medium,2026-09-01,170,23
+Coastal Carolina,Carolinas,Medium,2026-10-01,172,24
+Coastal Carolina,Carolinas,Medium,2026-11-01,182,26
+Coastal Carolina,Carolinas,Medium,2026-12-01,180,25
+Dallas,Texas,Medium,2024-01-01,304,35
+Dallas,Texas,Medium,2024-02-01,321,36
+Dallas,Texas,Medium,2024-03-01,324,44
+Dallas,Texas,Medium,2024-04-01,324,45
+Dallas,Texas,Medium,2024-05-01,312,44
+Dallas,Texas,Medium,2024-06-01,297,43
+Dallas,Texas,Medium,2024-07-01,297,44
+Dallas,Texas,Medium,2024-08-01,293,39
+Dallas,Texas,Medium,2024-09-01,292,40
+Dallas,Texas,Medium,2024-10-01,292,40
+Dallas,Texas,Medium,2024-11-01,294,42
+Dallas,Texas,Medium,2024-12-01,295,41
+Dallas,Texas,Medium,2025-01-01,299,40
+Dallas,Texas,Medium,2025-02-01,298,38
+Dallas,Texas,Medium,2025-03-01,283,37
+Dallas,Texas,Medium,2025-04-01,283,38
+Dallas,Texas,Medium,2025-05-01,276,38
+Dallas,Texas,Medium,2025-06-01,272,36
+Dallas,Texas,Medium,2025-07-01,264,35
+Dallas,Texas,Medium,2025-08-01,271,35
+Dallas,Texas,Medium,2025-09-01,267,35
+Dallas,Texas,Medium,2025-10-01,268,36
+Dallas,Texas,Medium,2025-11-01,267,36
+Dallas,Texas,Medium,2025-12-31,263,33
+Dallas,Texas,Medium,2026-01-01,238,30
+Dallas,Texas,Medium,2026-02-01,238,30
+Dallas,Texas,Medium,2026-03-01,255,33
+Dallas,Texas,Medium,2026-04-01,256,33
+Dallas,Texas,Medium,2026-05-01,252,34
+Dallas,Texas,Medium,2026-06-01,259,34
+Dallas,Texas,Medium,2026-07-01,263,33
+Dallas,Texas,Medium,2026-08-01,263,33
+Dallas,Texas,Medium,2026-09-01,268,33
+Dallas,Texas,Medium,2026-10-01,266,32
+Dallas,Texas,Medium,2026-11-01,258,32
+Dallas,Texas,Medium,2026-12-01,261,32
+Denver,Rocky Mountain,Large,2024-01-01,417,57
+Denver,Rocky Mountain,Large,2024-02-01,471,60
+Denver,Rocky Mountain,Large,2024-03-01,470,67
+Denver,Rocky Mountain,Large,2024-04-01,470,68
+Denver,Rocky Mountain,Large,2024-05-01,462,65
+Denver,Rocky Mountain,Large,2024-06-01,455,64
+Denver,Rocky Mountain,Large,2024-07-01,449,64
+Denver,Rocky Mountain,Large,2024-08-01,455,66
+Denver,Rocky Mountain,Large,2024-09-01,471,64
+Denver,Rocky Mountain,Large,2024-10-01,474,65
+Denver,Rocky Mountain,Large,2024-11-01,475,64
+Denver,Rocky Mountain,Large,2024-12-01,471,65
+Denver,Rocky Mountain,Large,2025-01-01,466,65
+Denver,Rocky Mountain,Large,2025-02-01,478,66
+Denver,Rocky Mountain,Large,2025-03-01,448,63
+Denver,Rocky Mountain,Large,2025-04-01,461,64
+Denver,Rocky Mountain,Large,2025-05-01,444,64
+Denver,Rocky Mountain,Large,2025-06-01,443,63
+Denver,Rocky Mountain,Large,2025-07-01,440,61
+Denver,Rocky Mountain,Large,2025-08-01,449,61
+Denver,Rocky Mountain,Large,2025-09-01,449,61
+Denver,Rocky Mountain,Large,2025-10-01,452,63
+Denver,Rocky Mountain,Large,2025-11-01,455,63
+Denver,Rocky Mountain,Large,2025-12-31,444,54
+Denver,Rocky Mountain,Large,2026-01-01,409,51
+Denver,Rocky Mountain,Large,2026-02-01,418,53
+Denver,Rocky Mountain,Large,2026-03-01,417,52
+Denver,Rocky Mountain,Large,2026-04-01,426,52
+Denver,Rocky Mountain,Large,2026-05-01,420,53
+Denver,Rocky Mountain,Large,2026-06-01,416,54
+Denver,Rocky Mountain,Large,2026-07-01,415,55
+Denver,Rocky Mountain,Large,2026-08-01,414,55
+Denver,Rocky Mountain,Large,2026-09-01,422,56
+Denver,Rocky Mountain,Large,2026-10-01,422,54
+Denver,Rocky Mountain,Large,2026-11-01,416,53
+Denver,Rocky Mountain,Large,2026-12-01,419,53
+Detroit,Ohio Valley,Medium,2024-01-01,183,21
+Detroit,Ohio Valley,Medium,2024-02-01,189,21
+Detroit,Ohio Valley,Medium,2024-03-01,188,23
+Detroit,Ohio Valley,Medium,2024-04-01,186,23
+Detroit,Ohio Valley,Medium,2024-05-01,183,23
+Detroit,Ohio Valley,Medium,2024-06-01,182,23
+Detroit,Ohio Valley,Medium,2024-07-01,182,23
+Detroit,Ohio Valley,Medium,2024-08-01,192,23
+Detroit,Ohio Valley,Medium,2024-09-01,200,21
+Detroit,Ohio Valley,Medium,2024-10-01,199,21
+Detroit,Ohio Valley,Medium,2024-11-01,200,22
+Detroit,Ohio Valley,Medium,2024-12-01,191,21
+Detroit,Ohio Valley,Medium,2025-01-01,191,21
+Detroit,Ohio Valley,Medium,2025-02-01,198,22
+Detroit,Ohio Valley,Medium,2025-03-01,187,22
+Detroit,Ohio Valley,Medium,2025-04-01,192,25
+Detroit,Ohio Valley,Medium,2025-05-01,181,23
+Detroit,Ohio Valley,Medium,2025-06-01,187,22
+Detroit,Ohio Valley,Medium,2025-07-01,179,22
+Detroit,Ohio Valley,Medium,2025-08-01,170,21
+Detroit,Ohio Valley,Medium,2025-09-01,172,22
+Detroit,Ohio Valley,Medium,2025-10-01,171,23
+Detroit,Ohio Valley,Medium,2025-11-01,171,22
+Detroit,Ohio Valley,Medium,2025-12-31,165,20
+Detroit,Ohio Valley,Medium,2026-01-01,136,13
+Detroit,Ohio Valley,Medium,2026-02-01,154,18
+Detroit,Ohio Valley,Medium,2026-03-01,158,20
+Detroit,Ohio Valley,Medium,2026-04-01,158,20
+Detroit,Ohio Valley,Medium,2026-05-01,157,20
+Detroit,Ohio Valley,Medium,2026-06-01,156,20
+Detroit,Ohio Valley,Medium,2026-07-01,165,22
+Detroit,Ohio Valley,Medium,2026-08-01,153,19
+Detroit,Ohio Valley,Medium,2026-09-01,157,19
+Detroit,Ohio Valley,Medium,2026-10-01,153,18
+Detroit,Ohio Valley,Medium,2026-11-01,158,20
+Detroit,Ohio Valley,Medium,2026-12-01,157,19
+Emerald Coast,Gulf Coast,Medium,2024-01-01,140,18
+Emerald Coast,Gulf Coast,Medium,2024-02-01,172,24
+Emerald Coast,Gulf Coast,Medium,2024-03-01,170,25
+Emerald Coast,Gulf Coast,Medium,2024-04-01,173,25
+Emerald Coast,Gulf Coast,Medium,2024-05-01,178,25
+Emerald Coast,Gulf Coast,Medium,2024-06-01,181,25
+Emerald Coast,Gulf Coast,Medium,2024-07-01,175,24
+Emerald Coast,Gulf Coast,Medium,2024-08-01,177,24
+Emerald Coast,Gulf Coast,Medium,2024-09-01,179,24
+Emerald Coast,Gulf Coast,Medium,2024-10-01,186,25
+Emerald Coast,Gulf Coast,Medium,2024-11-01,188,26
+Emerald Coast,Gulf Coast,Medium,2024-12-01,190,25
+Emerald Coast,Gulf Coast,Medium,2025-01-01,180,24
+Emerald Coast,Gulf Coast,Medium,2025-02-01,184,24
+Emerald Coast,Gulf Coast,Medium,2025-03-01,180,24
+Emerald Coast,Gulf Coast,Medium,2025-04-01,183,25
+Emerald Coast,Gulf Coast,Medium,2025-05-01,175,24
+Emerald Coast,Gulf Coast,Medium,2025-06-01,180,24
+Emerald Coast,Gulf Coast,Medium,2025-07-01,180,23
+Emerald Coast,Gulf Coast,Medium,2025-08-01,182,23
+Emerald Coast,Gulf Coast,Medium,2025-09-01,180,23
+Emerald Coast,Gulf Coast,Medium,2025-10-01,181,22
+Emerald Coast,Gulf Coast,Medium,2025-11-01,182,22
+Emerald Coast,Gulf Coast,Medium,2025-12-31,173,20
+Emerald Coast,Gulf Coast,Medium,2026-01-01,155,18
+Emerald Coast,Gulf Coast,Medium,2026-02-01,152,16
+Emerald Coast,Gulf Coast,Medium,2026-03-01,170,20
+Emerald Coast,Gulf Coast,Medium,2026-04-01,170,20
+Emerald Coast,Gulf Coast,Medium,2026-05-01,169,20
+Emerald Coast,Gulf Coast,Medium,2026-06-01,168,20
+Emerald Coast,Gulf Coast,Medium,2026-07-01,168,21
+Emerald Coast,Gulf Coast,Medium,2026-08-01,170,21
+Emerald Coast,Gulf Coast,Medium,2026-09-01,172,21
+Emerald Coast,Gulf Coast,Medium,2026-10-01,173,21
+Emerald Coast,Gulf Coast,Medium,2026-11-01,173,21
+Emerald Coast,Gulf Coast,Medium,2026-12-01,174,21
+Fort Benning-Columbus,Southeast,Small,2024-01-01,77,6
+Fort Benning-Columbus,Southeast,Small,2024-02-01,84,7
+Fort Benning-Columbus,Southeast,Small,2024-03-01,86,9
+Fort Benning-Columbus,Southeast,Small,2024-04-01,86,9
+Fort Benning-Columbus,Southeast,Small,2024-05-01,84,9
+Fort Benning-Columbus,Southeast,Small,2024-06-01,85,9
+Fort Benning-Columbus,Southeast,Small,2024-07-01,84,9
+Fort Benning-Columbus,Southeast,Small,2024-08-01,85,9
+Fort Benning-Columbus,Southeast,Small,2024-09-01,81,8
+Fort Benning-Columbus,Southeast,Small,2024-10-01,84,8
+Fort Benning-Columbus,Southeast,Small,2024-11-01,84,8
+Fort Benning-Columbus,Southeast,Small,2024-12-01,84,8
+Fort Benning-Columbus,Southeast,Small,2025-01-01,84,7
+Fort Benning-Columbus,Southeast,Small,2025-02-01,85,7
+Fort Benning-Columbus,Southeast,Small,2025-03-01,82,7
+Fort Benning-Columbus,Southeast,Small,2025-04-01,81,7
+Fort Benning-Columbus,Southeast,Small,2025-05-01,79,7
+Fort Benning-Columbus,Southeast,Small,2025-06-01,78,7
+Fort Benning-Columbus,Southeast,Small,2025-07-01,77,7
+Fort Benning-Columbus,Southeast,Small,2025-08-01,76,7
+Fort Benning-Columbus,Southeast,Small,2025-09-01,75,7
+Fort Benning-Columbus,Southeast,Small,2025-10-01,74,7
+Fort Benning-Columbus,Southeast,Small,2025-11-01,74,7
+Fort Benning-Columbus,Southeast,Small,2025-12-31,72,6
+Fort Benning-Columbus,Southeast,Small,2026-01-01,73,6
+Fort Benning-Columbus,Southeast,Small,2026-02-01,67,5
+Fort Benning-Columbus,Southeast,Small,2026-03-01,67,5
+Fort Benning-Columbus,Southeast,Small,2026-04-01,70,5
+Fort Benning-Columbus,Southeast,Small,2026-05-01,65,5
+Fort Benning-Columbus,Southeast,Small,2026-06-01,65,6
+Fort Benning-Columbus,Southeast,Small,2026-07-01,65,6
+Fort Benning-Columbus,Southeast,Small,2026-08-01,65,6
+Fort Benning-Columbus,Southeast,Small,2026-09-01,68,6
+Fort Benning-Columbus,Southeast,Small,2026-10-01,70,6
+Fort Benning-Columbus,Southeast,Small,2026-11-01,72,7
+Fort Benning-Columbus,Southeast,Small,2026-12-01,69,7
+Fort Bragg,Carolinas,Medium,2024-01-01,192,21
+Fort Bragg,Carolinas,Medium,2024-02-01,221,27
+Fort Bragg,Carolinas,Medium,2024-03-01,241,37
+Fort Bragg,Carolinas,Medium,2024-04-01,246,37
+Fort Bragg,Carolinas,Medium,2024-05-01,248,36
+Fort Bragg,Carolinas,Medium,2024-06-01,239,35
+Fort Bragg,Carolinas,Medium,2024-07-01,241,35
+Fort Bragg,Carolinas,Medium,2024-08-01,236,36
+Fort Bragg,Carolinas,Medium,2024-09-01,255,40
+Fort Bragg,Carolinas,Medium,2024-10-01,262,41
+Fort Bragg,Carolinas,Medium,2024-11-01,265,41
+Fort Bragg,Carolinas,Medium,2024-12-01,264,41
+Fort Bragg,Carolinas,Medium,2025-01-01,258,40
+Fort Bragg,Carolinas,Medium,2025-02-01,256,37
+Fort Bragg,Carolinas,Medium,2025-03-01,249,36
+Fort Bragg,Carolinas,Medium,2025-04-01,254,36
+Fort Bragg,Carolinas,Medium,2025-05-01,252,37
+Fort Bragg,Carolinas,Medium,2025-06-01,251,37
+Fort Bragg,Carolinas,Medium,2025-07-01,248,37
+Fort Bragg,Carolinas,Medium,2025-08-01,248,36
+Fort Bragg,Carolinas,Medium,2025-09-01,250,35
+Fort Bragg,Carolinas,Medium,2025-10-01,254,38
+Fort Bragg,Carolinas,Medium,2025-11-01,243,36
+Fort Bragg,Carolinas,Medium,2025-12-31,241,35
+Fort Bragg,Carolinas,Medium,2026-01-01,233,33
+Fort Bragg,Carolinas,Medium,2026-02-01,234,32
+Fort Bragg,Carolinas,Medium,2026-03-01,237,34
+Fort Bragg,Carolinas,Medium,2026-04-01,239,34
+Fort Bragg,Carolinas,Medium,2026-05-01,233,32
+Fort Bragg,Carolinas,Medium,2026-06-01,233,32
+Fort Bragg,Carolinas,Medium,2026-07-01,236,32
+Fort Bragg,Carolinas,Medium,2026-08-01,238,31
+Fort Bragg,Carolinas,Medium,2026-09-01,238,32
+Fort Bragg,Carolinas,Medium,2026-10-01,233,32
+Fort Bragg,Carolinas,Medium,2026-11-01,233,31
+Fort Bragg,Carolinas,Medium,2026-12-01,225,30
+Fort Leonard Wood,Missouri River,Small,2024-01-01,108,7
+Fort Leonard Wood,Missouri River,Small,2024-02-01,114,8
+Fort Leonard Wood,Missouri River,Small,2024-03-01,111,10
+Fort Leonard Wood,Missouri River,Small,2024-04-01,112,9
+Fort Leonard Wood,Missouri River,Small,2024-05-01,112,8
+Fort Leonard Wood,Missouri River,Small,2024-06-01,107,7
+Fort Leonard Wood,Missouri River,Small,2024-07-01,104,7
+Fort Leonard Wood,Missouri River,Small,2024-08-01,102,7
+Fort Leonard Wood,Missouri River,Small,2024-09-01,101,7
+Fort Leonard Wood,Missouri River,Small,2024-10-01,101,7
+Fort Leonard Wood,Missouri River,Small,2024-11-01,98,7
+Fort Leonard Wood,Missouri River,Small,2024-12-01,99,7
+Fort Leonard Wood,Missouri River,Small,2025-01-01,96,7
+Fort Leonard Wood,Missouri River,Small,2025-02-01,94,7
+Fort Leonard Wood,Missouri River,Small,2025-03-01,89,6
+Fort Leonard Wood,Missouri River,Small,2025-04-01,87,7
+Fort Leonard Wood,Missouri River,Small,2025-05-01,89,8
+Fort Leonard Wood,Missouri River,Small,2025-06-01,86,8
+Fort Leonard Wood,Missouri River,Small,2025-07-01,84,8
+Fort Leonard Wood,Missouri River,Small,2025-08-01,84,7
+Fort Leonard Wood,Missouri River,Small,2025-09-01,83,7
+Fort Leonard Wood,Missouri River,Small,2025-10-01,83,7
+Fort Leonard Wood,Missouri River,Small,2025-11-01,86,7
+Fort Leonard Wood,Missouri River,Small,2025-12-31,83,7
+Fort Leonard Wood,Missouri River,Small,2026-01-01,78,5
+Fort Leonard Wood,Missouri River,Small,2026-02-01,80,5
+Fort Leonard Wood,Missouri River,Small,2026-03-01,82,7
+Fort Leonard Wood,Missouri River,Small,2026-04-01,82,7
+Fort Leonard Wood,Missouri River,Small,2026-05-01,76,7
+Fort Leonard Wood,Missouri River,Small,2026-06-01,78,7
+Fort Leonard Wood,Missouri River,Small,2026-07-01,78,6
+Fort Leonard Wood,Missouri River,Small,2026-08-01,81,6
+Fort Leonard Wood,Missouri River,Small,2026-09-01,83,6
+Fort Leonard Wood,Missouri River,Small,2026-10-01,79,6
+Fort Leonard Wood,Missouri River,Small,2026-11-01,77,6
+Fort Leonard Wood,Missouri River,Small,2026-12-01,76,6
+Fort Worth,Texas,Large,2024-01-01,444,55
+Fort Worth,Texas,Large,2024-02-01,493,68
+Fort Worth,Texas,Large,2024-03-01,508,82
+Fort Worth,Texas,Large,2024-04-01,515,84
+Fort Worth,Texas,Large,2024-05-01,506,83
+Fort Worth,Texas,Large,2024-06-01,504,82
+Fort Worth,Texas,Large,2024-07-01,509,81
+Fort Worth,Texas,Large,2024-08-01,511,79
+Fort Worth,Texas,Large,2024-09-01,515,80
+Fort Worth,Texas,Large,2024-10-01,512,79
+Fort Worth,Texas,Large,2024-11-01,517,82
+Fort Worth,Texas,Large,2024-12-01,517,80
+Fort Worth,Texas,Large,2025-01-01,518,78
+Fort Worth,Texas,Large,2025-02-01,517,77
+Fort Worth,Texas,Large,2025-03-01,490,77
+Fort Worth,Texas,Large,2025-04-01,506,76
+Fort Worth,Texas,Large,2025-05-01,490,77
+Fort Worth,Texas,Large,2025-06-01,488,77
+Fort Worth,Texas,Large,2025-07-01,488,77
+Fort Worth,Texas,Large,2025-08-01,493,77
+Fort Worth,Texas,Large,2025-09-01,499,77
+Fort Worth,Texas,Large,2025-10-01,495,75
+Fort Worth,Texas,Large,2025-11-01,493,77
+Fort Worth,Texas,Large,2025-12-31,490,74
+Fort Worth,Texas,Large,2026-01-01,444,63
+Fort Worth,Texas,Large,2026-02-01,452,68
+Fort Worth,Texas,Large,2026-03-01,476,72
+Fort Worth,Texas,Large,2026-04-01,479,72
+Fort Worth,Texas,Large,2026-05-01,469,73
+Fort Worth,Texas,Large,2026-06-01,478,75
+Fort Worth,Texas,Large,2026-07-01,482,76
+Fort Worth,Texas,Large,2026-08-01,493,77
+Fort Worth,Texas,Large,2026-09-01,497,77
+Fort Worth,Texas,Large,2026-10-01,490,77
+Fort Worth,Texas,Large,2026-11-01,479,75
+Fort Worth,Texas,Large,2026-12-01,483,73
+Frontier,Rocky Mountain,Small,2024-01-01,64,6
+Frontier,Rocky Mountain,Small,2024-02-01,71,7
+Frontier,Rocky Mountain,Small,2024-03-01,69,7
+Frontier,Rocky Mountain,Small,2024-04-01,66,7
+Frontier,Rocky Mountain,Small,2024-05-01,66,7
+Frontier,Rocky Mountain,Small,2024-06-01,71,7
+Frontier,Rocky Mountain,Small,2024-07-01,70,7
+Frontier,Rocky Mountain,Small,2024-08-01,71,8
+Frontier,Rocky Mountain,Small,2024-09-01,75,9
+Frontier,Rocky Mountain,Small,2024-10-01,74,9
+Frontier,Rocky Mountain,Small,2024-11-01,74,9
+Frontier,Rocky Mountain,Small,2024-12-01,75,9
+Frontier,Rocky Mountain,Small,2025-01-01,72,9
+Frontier,Rocky Mountain,Small,2025-02-01,73,8
+Frontier,Rocky Mountain,Small,2025-03-01,62,7
+Frontier,Rocky Mountain,Small,2025-04-01,70,7
+Frontier,Rocky Mountain,Small,2025-05-01,75,7
+Frontier,Rocky Mountain,Small,2025-06-01,75,7
+Frontier,Rocky Mountain,Small,2025-07-01,73,7
+Frontier,Rocky Mountain,Small,2025-08-01,78,7
+Frontier,Rocky Mountain,Small,2025-09-01,77,7
+Frontier,Rocky Mountain,Small,2025-10-01,79,7
+Frontier,Rocky Mountain,Small,2025-11-01,78,7
+Frontier,Rocky Mountain,Small,2025-12-31,78,7
+Frontier,Rocky Mountain,Small,2026-01-01,74,6
+Frontier,Rocky Mountain,Small,2026-02-01,77,7
+Frontier,Rocky Mountain,Small,2026-03-01,77,7
+Frontier,Rocky Mountain,Small,2026-04-01,75,7
+Frontier,Rocky Mountain,Small,2026-05-01,75,7
+Frontier,Rocky Mountain,Small,2026-06-01,77,7
+Frontier,Rocky Mountain,Small,2026-07-01,80,7
+Frontier,Rocky Mountain,Small,2026-08-01,80,7
+Frontier,Rocky Mountain,Small,2026-09-01,83,7
+Frontier,Rocky Mountain,Small,2026-10-01,84,7
+Frontier,Rocky Mountain,Small,2026-11-01,79,6
+Frontier,Rocky Mountain,Small,2026-12-01,80,6
+Gem State,Rocky Mountain,Small,2024-01-01,62,11
+Gem State,Rocky Mountain,Small,2024-02-01,64,11
+Gem State,Rocky Mountain,Small,2024-03-01,67,11
+Gem State,Rocky Mountain,Small,2024-04-01,72,12
+Gem State,Rocky Mountain,Small,2024-05-01,71,11
+Gem State,Rocky Mountain,Small,2024-06-01,72,10
+Gem State,Rocky Mountain,Small,2024-07-01,68,10
+Gem State,Rocky Mountain,Small,2024-08-01,70,10
+Gem State,Rocky Mountain,Small,2024-09-01,71,10
+Gem State,Rocky Mountain,Small,2024-10-01,68,9
+Gem State,Rocky Mountain,Small,2024-11-01,69,9
+Gem State,Rocky Mountain,Small,2024-12-01,67,9
+Gem State,Rocky Mountain,Small,2025-01-01,67,9
+Gem State,Rocky Mountain,Small,2025-02-01,68,9
+Gem State,Rocky Mountain,Small,2025-03-01,67,9
+Gem State,Rocky Mountain,Small,2025-04-01,66,9
+Gem State,Rocky Mountain,Small,2025-05-01,60,7
+Gem State,Rocky Mountain,Small,2025-06-01,61,7
+Gem State,Rocky Mountain,Small,2025-07-01,62,7
+Gem State,Rocky Mountain,Small,2025-08-01,59,7
+Gem State,Rocky Mountain,Small,2025-09-01,64,8
+Gem State,Rocky Mountain,Small,2025-10-01,64,8
+Gem State,Rocky Mountain,Small,2025-11-01,66,8
+Gem State,Rocky Mountain,Small,2025-12-31,66,7
+Gem State,Rocky Mountain,Small,2026-01-01,63,7
+Gem State,Rocky Mountain,Small,2026-02-01,63,7
+Gem State,Rocky Mountain,Small,2026-03-01,64,8
+Gem State,Rocky Mountain,Small,2026-04-01,66,8
+Gem State,Rocky Mountain,Small,2026-05-01,60,7
+Gem State,Rocky Mountain,Small,2026-06-01,60,7
+Gem State,Rocky Mountain,Small,2026-07-01,60,7
+Gem State,Rocky Mountain,Small,2026-08-01,55,6
+Gem State,Rocky Mountain,Small,2026-09-01,59,6
+Gem State,Rocky Mountain,Small,2026-10-01,63,7
+Gem State,Rocky Mountain,Small,2026-11-01,63,7
+Gem State,Rocky Mountain,Small,2026-12-01,63,7
+Great Basin,Rocky Mountain,Small,2024-01-01,96,11
+Great Basin,Rocky Mountain,Small,2024-02-01,112,12
+Great Basin,Rocky Mountain,Small,2024-03-01,115,15
+Great Basin,Rocky Mountain,Small,2024-04-01,116,15
+Great Basin,Rocky Mountain,Small,2024-05-01,112,15
+Great Basin,Rocky Mountain,Small,2024-06-01,109,15
+Great Basin,Rocky Mountain,Small,2024-07-01,101,14
+Great Basin,Rocky Mountain,Small,2024-08-01,98,14
+Great Basin,Rocky Mountain,Small,2024-09-01,105,15
+Great Basin,Rocky Mountain,Small,2024-10-01,109,16
+Great Basin,Rocky Mountain,Small,2024-11-01,110,16
+Great Basin,Rocky Mountain,Small,2024-12-01,108,17
+Great Basin,Rocky Mountain,Small,2025-01-01,108,18
+Great Basin,Rocky Mountain,Small,2025-02-01,108,18
+Great Basin,Rocky Mountain,Small,2025-03-01,114,17
+Great Basin,Rocky Mountain,Small,2025-04-01,114,17
+Great Basin,Rocky Mountain,Small,2025-05-01,119,18
+Great Basin,Rocky Mountain,Small,2025-06-01,116,18
+Great Basin,Rocky Mountain,Small,2025-07-01,116,18
+Great Basin,Rocky Mountain,Small,2025-08-01,117,18
+Great Basin,Rocky Mountain,Small,2025-09-01,117,18
+Great Basin,Rocky Mountain,Small,2025-10-01,119,18
+Great Basin,Rocky Mountain,Small,2025-11-01,114,18
+Great Basin,Rocky Mountain,Small,2025-12-31,111,18
+Great Basin,Rocky Mountain,Small,2026-01-01,102,16
+Great Basin,Rocky Mountain,Small,2026-02-01,111,18
+Great Basin,Rocky Mountain,Small,2026-03-01,109,17
+Great Basin,Rocky Mountain,Small,2026-04-01,112,17
+Great Basin,Rocky Mountain,Small,2026-05-01,111,17
+Great Basin,Rocky Mountain,Small,2026-06-01,103,16
+Great Basin,Rocky Mountain,Small,2026-07-01,103,16
+Great Basin,Rocky Mountain,Small,2026-08-01,106,16
+Great Basin,Rocky Mountain,Small,2026-09-01,105,16
+Great Basin,Rocky Mountain,Small,2026-10-01,102,15
+Great Basin,Rocky Mountain,Small,2026-11-01,102,15
+Great Basin,Rocky Mountain,Small,2026-12-01,101,14
+Greater Kansas City,Missouri River,Large,2024-01-01,396,55
+Greater Kansas City,Missouri River,Large,2024-02-01,448,62
+Greater Kansas City,Missouri River,Large,2024-03-01,451,74
+Greater Kansas City,Missouri River,Large,2024-04-01,453,75
+Greater Kansas City,Missouri River,Large,2024-05-01,455,75
+Greater Kansas City,Missouri River,Large,2024-06-01,453,75
+Greater Kansas City,Missouri River,Large,2024-07-01,446,76
+Greater Kansas City,Missouri River,Large,2024-08-01,456,76
+Greater Kansas City,Missouri River,Large,2024-09-01,469,77
+Greater Kansas City,Missouri River,Large,2024-10-01,473,76
+Greater Kansas City,Missouri River,Large,2024-11-01,483,77
+Greater Kansas City,Missouri River,Large,2024-12-01,482,78
+Greater Kansas City,Missouri River,Large,2025-01-01,478,78
+Greater Kansas City,Missouri River,Large,2025-02-01,479,76
+Greater Kansas City,Missouri River,Large,2025-03-01,459,73
+Greater Kansas City,Missouri River,Large,2025-04-01,469,74
+Greater Kansas City,Missouri River,Large,2025-05-01,467,75
+Greater Kansas City,Missouri River,Large,2025-06-01,470,74
+Greater Kansas City,Missouri River,Large,2025-07-01,469,73
+Greater Kansas City,Missouri River,Large,2025-08-01,472,73
+Greater Kansas City,Missouri River,Large,2025-09-01,479,74
+Greater Kansas City,Missouri River,Large,2025-10-01,477,74
+Greater Kansas City,Missouri River,Large,2025-11-01,473,74
+Greater Kansas City,Missouri River,Large,2025-12-31,472,71
+Greater Kansas City,Missouri River,Large,2026-01-01,439,65
+Greater Kansas City,Missouri River,Large,2026-02-01,459,66
+Greater Kansas City,Missouri River,Large,2026-03-01,459,68
+Greater Kansas City,Missouri River,Large,2026-04-01,479,68
+Greater Kansas City,Missouri River,Large,2026-05-01,478,73
+Greater Kansas City,Missouri River,Large,2026-06-01,477,73
+Greater Kansas City,Missouri River,Large,2026-07-01,468,72
+Greater Kansas City,Missouri River,Large,2026-08-01,463,73
+Greater Kansas City,Missouri River,Large,2026-09-01,471,74
+Greater Kansas City,Missouri River,Large,2026-10-01,465,73
+Greater Kansas City,Missouri River,Large,2026-11-01,462,73
+Greater Kansas City,Missouri River,Large,2026-12-01,459,74
+Guam,Pacific,Medium,2024-01-01,192,24
+Guam,Pacific,Medium,2024-02-01,209,25
+Guam,Pacific,Medium,2024-03-01,207,32
+Guam,Pacific,Medium,2024-04-01,209,33
+Guam,Pacific,Medium,2024-05-01,213,33
+Guam,Pacific,Medium,2024-06-01,212,32
+Guam,Pacific,Medium,2024-07-01,215,30
+Guam,Pacific,Medium,2024-08-01,229,33
+Guam,Pacific,Medium,2024-09-01,233,33
+Guam,Pacific,Medium,2024-10-01,232,33
+Guam,Pacific,Medium,2024-11-01,233,33
+Guam,Pacific,Medium,2024-12-01,231,32
+Guam,Pacific,Medium,2025-01-01,215,30
+Guam,Pacific,Medium,2025-02-01,222,30
+Guam,Pacific,Medium,2025-03-01,227,29
+Guam,Pacific,Medium,2025-04-01,245,33
+Guam,Pacific,Medium,2025-05-01,258,34
+Guam,Pacific,Medium,2025-06-01,258,32
+Guam,Pacific,Medium,2025-07-01,257,31
+Guam,Pacific,Medium,2025-08-01,262,31
+Guam,Pacific,Medium,2025-09-01,255,30
+Guam,Pacific,Medium,2025-10-01,267,33
+Guam,Pacific,Medium,2025-11-01,268,34
+Guam,Pacific,Medium,2025-12-31,264,34
+Guam,Pacific,Medium,2026-01-01,246,32
+Guam,Pacific,Medium,2026-02-01,262,34
+Guam,Pacific,Medium,2026-03-01,276,36
+Guam,Pacific,Medium,2026-04-01,283,36
+Guam,Pacific,Medium,2026-05-01,276,35
+Guam,Pacific,Medium,2026-06-01,272,35
+Guam,Pacific,Medium,2026-07-01,277,37
+Guam,Pacific,Medium,2026-08-01,272,36
+Guam,Pacific,Medium,2026-09-01,273,36
+Guam,Pacific,Medium,2026-10-01,272,37
+Guam,Pacific,Medium,2026-11-01,286,41
+Guam,Pacific,Medium,2026-12-01,285,40
+Hampton Roads,Mid-Atlantic,Large,2024-01-01,565,74
+Hampton Roads,Mid-Atlantic,Large,2024-02-01,626,83
+Hampton Roads,Mid-Atlantic,Large,2024-03-01,641,98
+Hampton Roads,Mid-Atlantic,Large,2024-04-01,633,97
+Hampton Roads,Mid-Atlantic,Large,2024-05-01,623,93
+Hampton Roads,Mid-Atlantic,Large,2024-06-01,613,94
+Hampton Roads,Mid-Atlantic,Large,2024-07-01,614,91
+Hampton Roads,Mid-Atlantic,Large,2024-08-01,615,92
+Hampton Roads,Mid-Atlantic,Large,2024-09-01,624,94
+Hampton Roads,Mid-Atlantic,Large,2024-10-01,615,94
+Hampton Roads,Mid-Atlantic,Large,2024-11-01,614,95
+Hampton Roads,Mid-Atlantic,Large,2024-12-01,618,95
+Hampton Roads,Mid-Atlantic,Large,2025-01-01,612,93
+Hampton Roads,Mid-Atlantic,Large,2025-02-01,598,89
+Hampton Roads,Mid-Atlantic,Large,2025-03-01,559,87
+Hampton Roads,Mid-Atlantic,Large,2025-04-01,568,91
+Hampton Roads,Mid-Atlantic,Large,2025-05-01,573,90
+Hampton Roads,Mid-Atlantic,Large,2025-06-01,582,92
+Hampton Roads,Mid-Atlantic,Large,2025-07-01,585,91
+Hampton Roads,Mid-Atlantic,Large,2025-08-01,591,91
+Hampton Roads,Mid-Atlantic,Large,2025-09-01,597,91
+Hampton Roads,Mid-Atlantic,Large,2025-10-01,599,90
+Hampton Roads,Mid-Atlantic,Large,2025-11-01,606,90
+Hampton Roads,Mid-Atlantic,Large,2025-12-31,590,85
+Hampton Roads,Mid-Atlantic,Large,2026-01-01,567,82
+Hampton Roads,Mid-Atlantic,Large,2026-02-01,575,83
+Hampton Roads,Mid-Atlantic,Large,2026-03-01,585,86
+Hampton Roads,Mid-Atlantic,Large,2026-04-01,595,86
+Hampton Roads,Mid-Atlantic,Large,2026-05-01,581,85
+Hampton Roads,Mid-Atlantic,Large,2026-06-01,580,84
+Hampton Roads,Mid-Atlantic,Large,2026-07-01,574,85
+Hampton Roads,Mid-Atlantic,Large,2026-08-01,561,84
+Hampton Roads,Mid-Atlantic,Large,2026-09-01,569,86
+Hampton Roads,Mid-Atlantic,Large,2026-10-01,570,85
+Hampton Roads,Mid-Atlantic,Large,2026-11-01,576,85
+Hampton Roads,Mid-Atlantic,Large,2026-12-01,579,87
+Honolulu,Pacific,Large,2024-01-01,396,45
+Honolulu,Pacific,Large,2024-02-01,447,51
+Honolulu,Pacific,Large,2024-03-01,457,61
+Honolulu,Pacific,Large,2024-04-01,470,62
+Honolulu,Pacific,Large,2024-05-01,466,60
+Honolulu,Pacific,Large,2024-06-01,459,59
+Honolulu,Pacific,Large,2024-07-01,449,57
+Honolulu,Pacific,Large,2024-08-01,468,60
+Honolulu,Pacific,Large,2024-09-01,476,62
+Honolulu,Pacific,Large,2024-10-01,469,62
+Honolulu,Pacific,Large,2024-11-01,469,63
+Honolulu,Pacific,Large,2024-12-01,478,64
+Honolulu,Pacific,Large,2025-01-01,466,63
+Honolulu,Pacific,Large,2025-02-01,475,64
+Honolulu,Pacific,Large,2025-03-01,448,63
+Honolulu,Pacific,Large,2025-04-01,462,65
+Honolulu,Pacific,Large,2025-05-01,469,66
+Honolulu,Pacific,Large,2025-06-01,478,65
+Honolulu,Pacific,Large,2025-07-01,484,64
+Honolulu,Pacific,Large,2025-08-01,503,66
+Honolulu,Pacific,Large,2025-09-01,526,67
+Honolulu,Pacific,Large,2025-10-01,534,66
+Honolulu,Pacific,Large,2025-11-01,546,68
+Honolulu,Pacific,Large,2025-12-31,548,66
+Honolulu,Pacific,Large,2026-01-01,500,59
+Honolulu,Pacific,Large,2026-02-01,520,62
+Honolulu,Pacific,Large,2026-03-01,542,67
+Honolulu,Pacific,Large,2026-04-01,539,67
+Honolulu,Pacific,Large,2026-05-01,546,67
+Honolulu,Pacific,Large,2026-06-01,536,66
+Honolulu,Pacific,Large,2026-07-01,538,67
+Honolulu,Pacific,Large,2026-08-01,535,67
+Honolulu,Pacific,Large,2026-09-01,548,69
+Honolulu,Pacific,Large,2026-10-01,533,68
+Honolulu,Pacific,Large,2026-11-01,513,67
+Honolulu,Pacific,Large,2026-12-01,517,69
+Houston,Texas,Large,2024-01-01,459,64
+Houston,Texas,Large,2024-02-01,492,70
+Houston,Texas,Large,2024-03-01,506,79
+Houston,Texas,Large,2024-04-01,510,78
+Houston,Texas,Large,2024-05-01,504,76
+Houston,Texas,Large,2024-06-01,507,78
+Houston,Texas,Large,2024-07-01,499,77
+Houston,Texas,Large,2024-08-01,499,78
+Houston,Texas,Large,2024-09-01,502,78
+Houston,Texas,Large,2024-10-01,512,79
+Houston,Texas,Large,2024-11-01,523,80
+Houston,Texas,Large,2024-12-01,529,79
+Houston,Texas,Large,2025-01-01,514,78
+Houston,Texas,Large,2025-02-01,511,75
+Houston,Texas,Large,2025-03-01,511,78
+Houston,Texas,Large,2025-04-01,520,78
+Houston,Texas,Large,2025-05-01,499,75
+Houston,Texas,Large,2025-06-01,512,77
+Houston,Texas,Large,2025-07-01,515,75
+Houston,Texas,Large,2025-08-01,514,75
+Houston,Texas,Large,2025-09-01,511,74
+Houston,Texas,Large,2025-10-01,510,77
+Houston,Texas,Large,2025-11-01,516,78
+Houston,Texas,Large,2025-12-31,492,72
+Houston,Texas,Large,2026-01-01,466,68
+Houston,Texas,Large,2026-02-01,486,71
+Houston,Texas,Large,2026-03-01,482,71
+Houston,Texas,Large,2026-04-01,492,71
+Houston,Texas,Large,2026-05-01,495,74
+Houston,Texas,Large,2026-06-01,490,73
+Houston,Texas,Large,2026-07-01,492,74
+Houston,Texas,Large,2026-08-01,487,74
+Houston,Texas,Large,2026-09-01,489,77
+Houston,Texas,Large,2026-10-01,498,78
+Houston,Texas,Large,2026-11-01,477,77
+Houston,Texas,Large,2026-12-01,476,75
+Huntington,Ohio Valley,Small,2024-01-01,146,23
+Huntington,Ohio Valley,Small,2024-02-01,152,25
+Huntington,Ohio Valley,Small,2024-03-01,151,28
+Huntington,Ohio Valley,Small,2024-04-01,155,29
+Huntington,Ohio Valley,Small,2024-05-01,144,28
+Huntington,Ohio Valley,Small,2024-06-01,145,28
+Huntington,Ohio Valley,Small,2024-07-01,142,28
+Huntington,Ohio Valley,Small,2024-08-01,141,27
+Huntington,Ohio Valley,Small,2024-09-01,137,27
+Huntington,Ohio Valley,Small,2024-10-01,133,27
+Huntington,Ohio Valley,Small,2024-11-01,131,27
+Huntington,Ohio Valley,Small,2024-12-01,127,26
+Huntington,Ohio Valley,Small,2025-01-01,129,26
+Huntington,Ohio Valley,Small,2025-02-01,125,25
+Huntington,Ohio Valley,Small,2025-03-01,122,26
+Huntington,Ohio Valley,Small,2025-04-01,121,25
+Huntington,Ohio Valley,Small,2025-05-01,118,25
+Huntington,Ohio Valley,Small,2025-06-01,121,24
+Huntington,Ohio Valley,Small,2025-07-01,120,24
+Huntington,Ohio Valley,Small,2025-08-01,120,23
+Huntington,Ohio Valley,Small,2025-09-01,120,24
+Huntington,Ohio Valley,Small,2025-10-01,119,24
+Huntington,Ohio Valley,Small,2025-11-01,124,24
+Huntington,Ohio Valley,Small,2025-12-31,123,23
+Huntington,Ohio Valley,Small,2026-01-01,119,21
+Huntington,Ohio Valley,Small,2026-02-01,116,23
+Huntington,Ohio Valley,Small,2026-03-01,115,23
+Huntington,Ohio Valley,Small,2026-04-01,116,23
+Huntington,Ohio Valley,Small,2026-05-01,115,23
+Huntington,Ohio Valley,Small,2026-06-01,115,23
+Huntington,Ohio Valley,Small,2026-07-01,114,23
+Huntington,Ohio Valley,Small,2026-08-01,110,22
+Huntington,Ohio Valley,Small,2026-09-01,105,21
+Huntington,Ohio Valley,Small,2026-10-01,103,21
+Huntington,Ohio Valley,Small,2026-11-01,105,22
+Huntington,Ohio Valley,Small,2026-12-01,100,20
+Huntsville,Tennessee/Kentucky,Large,2024-01-01,423,62
+Huntsville,Tennessee/Kentucky,Large,2024-02-01,475,72
+Huntsville,Tennessee/Kentucky,Large,2024-03-01,482,88
+Huntsville,Tennessee/Kentucky,Large,2024-04-01,484,88
+Huntsville,Tennessee/Kentucky,Large,2024-05-01,476,87
+Huntsville,Tennessee/Kentucky,Large,2024-06-01,478,87
+Huntsville,Tennessee/Kentucky,Large,2024-07-01,469,82
+Huntsville,Tennessee/Kentucky,Large,2024-08-01,475,83
+Huntsville,Tennessee/Kentucky,Large,2024-09-01,480,82
+Huntsville,Tennessee/Kentucky,Large,2024-10-01,479,82
+Huntsville,Tennessee/Kentucky,Large,2024-11-01,473,82
+Huntsville,Tennessee/Kentucky,Large,2024-12-01,465,81
+Huntsville,Tennessee/Kentucky,Large,2025-01-01,449,77
+Huntsville,Tennessee/Kentucky,Large,2025-02-01,460,75
+Huntsville,Tennessee/Kentucky,Large,2025-03-01,433,74
+Huntsville,Tennessee/Kentucky,Large,2025-04-01,447,78
+Huntsville,Tennessee/Kentucky,Large,2025-05-01,438,74
+Huntsville,Tennessee/Kentucky,Large,2025-06-01,445,75
+Huntsville,Tennessee/Kentucky,Large,2025-07-01,448,77
+Huntsville,Tennessee/Kentucky,Large,2025-08-01,441,79
+Huntsville,Tennessee/Kentucky,Large,2025-09-01,436,75
+Huntsville,Tennessee/Kentucky,Large,2025-10-01,424,72
+Huntsville,Tennessee/Kentucky,Large,2025-11-01,437,76
+Huntsville,Tennessee/Kentucky,Large,2025-12-31,436,76
+Huntsville,Tennessee/Kentucky,Large,2026-01-01,397,72
+Huntsville,Tennessee/Kentucky,Large,2026-02-01,421,76
+Huntsville,Tennessee/Kentucky,Large,2026-03-01,435,78
+Huntsville,Tennessee/Kentucky,Large,2026-04-01,442,78
+Huntsville,Tennessee/Kentucky,Large,2026-05-01,441,81
+Huntsville,Tennessee/Kentucky,Large,2026-06-01,439,81
+Huntsville,Tennessee/Kentucky,Large,2026-07-01,438,80
+Huntsville,Tennessee/Kentucky,Large,2026-08-01,435,78
+Huntsville,Tennessee/Kentucky,Large,2026-09-01,431,75
+Huntsville,Tennessee/Kentucky,Large,2026-10-01,429,76
+Huntsville,Tennessee/Kentucky,Large,2026-11-01,430,75
+Huntsville,Tennessee/Kentucky,Large,2026-12-01,431,75
+Illini,Lakes,Small,2024-01-01,33,1
+Illini,Lakes,Small,2024-02-01,33,1
+Illini,Lakes,Small,2024-03-01,31,1
+Illini,Lakes,Small,2024-04-01,28,1
+Illini,Lakes,Small,2024-05-01,27,0
+Illini,Lakes,Small,2024-06-01,25,0
+Illini,Lakes,Small,2024-07-01,22,0
+Illini,Lakes,Small,2024-08-01,21,0
+Illini,Lakes,Small,2024-09-01,21,0
+Illini,Lakes,Small,2024-10-01,20,0
+Illini,Lakes,Small,2024-11-01,21,0
+Illini,Lakes,Small,2024-12-01,21,0
+Illini,Lakes,Small,2025-01-01,23,0
+Illini,Lakes,Small,2025-02-01,23,0
+Illini,Lakes,Small,2025-03-01,37,2
+Illini,Lakes,Small,2025-04-01,38,2
+Illini,Lakes,Small,2025-05-01,38,2
+Illini,Lakes,Small,2025-06-01,37,2
+Illini,Lakes,Small,2025-07-01,38,2
+Illini,Lakes,Small,2025-08-01,38,2
+Illini,Lakes,Small,2025-09-01,37,2
+Illini,Lakes,Small,2025-10-01,38,2
+Illini,Lakes,Small,2025-11-01,37,2
+Illini,Lakes,Small,2025-12-31,37,2
+Illini,Lakes,Small,2026-01-01,35,2
+Illini,Lakes,Small,2026-02-01,35,2
+Illini,Lakes,Small,2026-03-01,36,2
+Illini,Lakes,Small,2026-04-01,38,2
+Illini,Lakes,Small,2026-05-01,35,1
+Illini,Lakes,Small,2026-06-01,37,1
+Illini,Lakes,Small,2026-07-01,35,1
+Illini,Lakes,Small,2026-08-01,36,1
+Illini,Lakes,Small,2026-09-01,36,1
+Illini,Lakes,Small,2026-10-01,36,1
+Illini,Lakes,Small,2026-11-01,36,1
+Illini,Lakes,Small,2026-12-01,36,1
+Inland Empire,California,Small,2024-01-01,52,4
+Inland Empire,California,Small,2024-02-01,58,4
+Inland Empire,California,Small,2024-03-01,60,5
+Inland Empire,California,Small,2024-04-01,62,5
+Inland Empire,California,Small,2024-05-01,58,4
+Inland Empire,California,Small,2024-06-01,65,5
+Inland Empire,California,Small,2024-07-01,66,5
+Inland Empire,California,Small,2024-08-01,73,7
+Inland Empire,California,Small,2024-09-01,75,7
+Inland Empire,California,Small,2024-10-01,76,8
+Inland Empire,California,Small,2024-11-01,77,8
+Inland Empire,California,Small,2024-12-01,78,7
+Inland Empire,California,Small,2025-01-01,77,7
+Inland Empire,California,Small,2025-02-01,76,7
+Inland Empire,California,Small,2025-03-01,74,7
+Inland Empire,California,Small,2025-04-01,75,7
+Inland Empire,California,Small,2025-05-01,75,7
+Inland Empire,California,Small,2025-06-01,77,7
+Inland Empire,California,Small,2025-07-01,77,7
+Inland Empire,California,Small,2025-08-01,76,6
+Inland Empire,California,Small,2025-09-01,76,6
+Inland Empire,California,Small,2025-10-01,78,6
+Inland Empire,California,Small,2025-11-01,80,7
+Inland Empire,California,Small,2025-12-31,81,7
+Inland Empire,California,Small,2026-01-01,81,7
+Inland Empire,California,Small,2026-02-01,82,7
+Inland Empire,California,Small,2026-03-01,86,7
+Inland Empire,California,Small,2026-04-01,97,7
+Inland Empire,California,Small,2026-05-01,83,7
+Inland Empire,California,Small,2026-06-01,84,7
+Inland Empire,California,Small,2026-07-01,83,7
+Inland Empire,California,Small,2026-08-01,87,7
+Inland Empire,California,Small,2026-09-01,87,7
+Inland Empire,California,Small,2026-10-01,81,6
+Inland Empire,California,Small,2026-11-01,82,7
+Inland Empire,California,Small,2026-12-01,82,7
+Jacksonville,Southeast,Large,2024-01-01,531,76
+Jacksonville,Southeast,Large,2024-02-01,624,92
+Jacksonville,Southeast,Large,2024-03-01,643,107
+Jacksonville,Southeast,Large,2024-04-01,652,107
+Jacksonville,Southeast,Large,2024-05-01,659,105
+Jacksonville,Southeast,Large,2024-06-01,659,104
+Jacksonville,Southeast,Large,2024-07-01,653,105
+Jacksonville,Southeast,Large,2024-08-01,660,104
+Jacksonville,Southeast,Large,2024-09-01,674,104
+Jacksonville,Southeast,Large,2024-10-01,686,105
+Jacksonville,Southeast,Large,2024-11-01,695,107
+Jacksonville,Southeast,Large,2024-12-01,684,104
+Jacksonville,Southeast,Large,2025-01-01,679,103
+Jacksonville,Southeast,Large,2025-02-01,678,99
+Jacksonville,Southeast,Large,2025-03-01,660,98
+Jacksonville,Southeast,Large,2025-04-01,661,96
+Jacksonville,Southeast,Large,2025-05-01,647,93
+Jacksonville,Southeast,Large,2025-06-01,640,95
+Jacksonville,Southeast,Large,2025-07-01,641,94
+Jacksonville,Southeast,Large,2025-08-01,641,94
+Jacksonville,Southeast,Large,2025-09-01,655,98
+Jacksonville,Southeast,Large,2025-10-01,659,101
+Jacksonville,Southeast,Large,2025-11-01,667,103
+Jacksonville,Southeast,Large,2025-12-31,662,98
+Jacksonville,Southeast,Large,2026-01-01,612,88
+Jacksonville,Southeast,Large,2026-02-01,634,91
+Jacksonville,Southeast,Large,2026-03-01,634,95
+Jacksonville,Southeast,Large,2026-04-01,659,95
+Jacksonville,Southeast,Large,2026-05-01,655,97
+Jacksonville,Southeast,Large,2026-06-01,660,98
+Jacksonville,Southeast,Large,2026-07-01,662,98
+Jacksonville,Southeast,Large,2026-08-01,667,100
+Jacksonville,Southeast,Large,2026-09-01,675,99
+Jacksonville,Southeast,Large,2026-10-01,673,101
+Jacksonville,Southeast,Large,2026-11-01,685,102
+Jacksonville,Southeast,Large,2026-12-01,683,99
+Japan,Pacific,Medium,2024-01-01,176,24
+Japan,Pacific,Medium,2024-02-01,200,25
+Japan,Pacific,Medium,2024-03-01,193,26
+Japan,Pacific,Medium,2024-04-01,186,25
+Japan,Pacific,Medium,2024-05-01,186,25
+Japan,Pacific,Medium,2024-06-01,188,25
+Japan,Pacific,Medium,2024-07-01,201,26
+Japan,Pacific,Medium,2024-08-01,202,26
+Japan,Pacific,Medium,2024-09-01,198,26
+Japan,Pacific,Medium,2024-10-01,205,27
+Japan,Pacific,Medium,2024-11-01,208,27
+Japan,Pacific,Medium,2024-12-01,192,26
+Japan,Pacific,Medium,2025-01-01,194,26
+Japan,Pacific,Medium,2025-02-01,209,28
+Japan,Pacific,Medium,2025-03-01,210,29
+Japan,Pacific,Medium,2025-04-01,214,29
+Japan,Pacific,Medium,2025-05-01,215,30
+Japan,Pacific,Medium,2025-06-01,215,30
+Japan,Pacific,Medium,2025-07-01,218,32
+Japan,Pacific,Medium,2025-08-01,219,32
+Japan,Pacific,Medium,2025-09-01,220,32
+Japan,Pacific,Medium,2025-10-01,236,37
+Japan,Pacific,Medium,2025-11-01,237,36
+Japan,Pacific,Medium,2025-12-31,238,36
+Japan,Pacific,Medium,2026-01-01,223,33
+Japan,Pacific,Medium,2026-02-01,250,37
+Japan,Pacific,Medium,2026-03-01,260,39
+Japan,Pacific,Medium,2026-04-01,249,39
+Japan,Pacific,Medium,2026-05-01,250,37
+Japan,Pacific,Medium,2026-06-01,246,35
+Japan,Pacific,Medium,2026-07-01,244,34
+Japan,Pacific,Medium,2026-08-01,239,32
+Japan,Pacific,Medium,2026-09-01,244,33
+Japan,Pacific,Medium,2026-10-01,245,35
+Japan,Pacific,Medium,2026-11-01,244,35
+Japan,Pacific,Medium,2026-12-01,238,32
+Kaiserslautern,Europe,Medium,2024-01-01,154,12
+Kaiserslautern,Europe,Medium,2024-02-01,181,18
+Kaiserslautern,Europe,Medium,2024-03-01,194,22
+Kaiserslautern,Europe,Medium,2024-04-01,192,22
+Kaiserslautern,Europe,Medium,2024-05-01,188,22
+Kaiserslautern,Europe,Medium,2024-06-01,188,22
+Kaiserslautern,Europe,Medium,2024-07-01,189,23
+Kaiserslautern,Europe,Medium,2024-08-01,193,24
+Kaiserslautern,Europe,Medium,2024-09-01,187,23
+Kaiserslautern,Europe,Medium,2024-10-01,181,23
+Kaiserslautern,Europe,Medium,2024-11-01,179,23
+Kaiserslautern,Europe,Medium,2024-12-01,177,23
+Kaiserslautern,Europe,Medium,2025-01-01,178,23
+Kaiserslautern,Europe,Medium,2025-02-01,174,23
+Kaiserslautern,Europe,Medium,2025-03-01,169,23
+Kaiserslautern,Europe,Medium,2025-04-01,173,22
+Kaiserslautern,Europe,Medium,2025-05-01,171,22
+Kaiserslautern,Europe,Medium,2025-06-01,175,21
+Kaiserslautern,Europe,Medium,2025-07-01,180,21
+Kaiserslautern,Europe,Medium,2025-08-01,179,21
+Kaiserslautern,Europe,Medium,2025-09-01,171,20
+Kaiserslautern,Europe,Medium,2025-10-01,171,21
+Kaiserslautern,Europe,Medium,2025-11-01,173,21
+Kaiserslautern,Europe,Medium,2025-12-31,176,24
+Kaiserslautern,Europe,Medium,2026-01-01,170,21
+Kaiserslautern,Europe,Medium,2026-02-01,178,24
+Kaiserslautern,Europe,Medium,2026-03-01,179,25
+Kaiserslautern,Europe,Medium,2026-04-01,180,25
+Kaiserslautern,Europe,Medium,2026-05-01,175,27
+Kaiserslautern,Europe,Medium,2026-06-01,170,27
+Kaiserslautern,Europe,Medium,2026-07-01,169,27
+Kaiserslautern,Europe,Medium,2026-08-01,170,27
+Kaiserslautern,Europe,Medium,2026-09-01,167,26
+Kaiserslautern,Europe,Medium,2026-10-01,172,27
+Kaiserslautern,Europe,Medium,2026-11-01,169,28
+Kaiserslautern,Europe,Medium,2026-12-01,176,29
+Kentuckiana,Tennessee/Kentucky,Large,2024-01-01,448,60
+Kentuckiana,Tennessee/Kentucky,Large,2024-02-01,512,72
+Kentuckiana,Tennessee/Kentucky,Large,2024-03-01,514,84
+Kentuckiana,Tennessee/Kentucky,Large,2024-04-01,519,85
+Kentuckiana,Tennessee/Kentucky,Large,2024-05-01,516,85
+Kentuckiana,Tennessee/Kentucky,Large,2024-06-01,499,85
+Kentuckiana,Tennessee/Kentucky,Large,2024-07-01,508,87
+Kentuckiana,Tennessee/Kentucky,Large,2024-08-01,514,87
+Kentuckiana,Tennessee/Kentucky,Large,2024-09-01,516,87
+Kentuckiana,Tennessee/Kentucky,Large,2024-10-01,514,86
+Kentuckiana,Tennessee/Kentucky,Large,2024-11-01,514,87
+Kentuckiana,Tennessee/Kentucky,Large,2024-12-01,514,87
+Kentuckiana,Tennessee/Kentucky,Large,2025-01-01,505,83
+Kentuckiana,Tennessee/Kentucky,Large,2025-02-01,517,81
+Kentuckiana,Tennessee/Kentucky,Large,2025-03-01,492,80
+Kentuckiana,Tennessee/Kentucky,Large,2025-04-01,513,82
+Kentuckiana,Tennessee/Kentucky,Large,2025-05-01,517,81
+Kentuckiana,Tennessee/Kentucky,Large,2025-06-01,531,82
+Kentuckiana,Tennessee/Kentucky,Large,2025-07-01,541,82
+Kentuckiana,Tennessee/Kentucky,Large,2025-08-01,534,82
+Kentuckiana,Tennessee/Kentucky,Large,2025-09-01,534,82
+Kentuckiana,Tennessee/Kentucky,Large,2025-10-01,533,83
+Kentuckiana,Tennessee/Kentucky,Large,2025-11-01,539,83
+Kentuckiana,Tennessee/Kentucky,Large,2025-12-31,535,83
+Kentuckiana,Tennessee/Kentucky,Large,2026-01-01,490,72
+Kentuckiana,Tennessee/Kentucky,Large,2026-02-01,531,80
+Kentuckiana,Tennessee/Kentucky,Large,2026-03-01,531,81
+Kentuckiana,Tennessee/Kentucky,Large,2026-04-01,536,81
+Kentuckiana,Tennessee/Kentucky,Large,2026-05-01,521,78
+Kentuckiana,Tennessee/Kentucky,Large,2026-06-01,504,77
+Kentuckiana,Tennessee/Kentucky,Large,2026-07-01,499,77
+Kentuckiana,Tennessee/Kentucky,Large,2026-08-01,501,76
+Kentuckiana,Tennessee/Kentucky,Large,2026-09-01,506,75
+Kentuckiana,Tennessee/Kentucky,Large,2026-10-01,517,76
+Kentuckiana,Tennessee/Kentucky,Large,2026-11-01,508,76
+Kentuckiana,Tennessee/Kentucky,Large,2026-12-01,500,75
+Kittyhawk,Ohio Valley,Medium,2024-01-01,312,38
+Kittyhawk,Ohio Valley,Medium,2024-02-01,339,40
+Kittyhawk,Ohio Valley,Medium,2024-03-01,348,43
+Kittyhawk,Ohio Valley,Medium,2024-04-01,353,44
+Kittyhawk,Ohio Valley,Medium,2024-05-01,342,44
+Kittyhawk,Ohio Valley,Medium,2024-06-01,350,46
+Kittyhawk,Ohio Valley,Medium,2024-07-01,342,45
+Kittyhawk,Ohio Valley,Medium,2024-08-01,343,45
+Kittyhawk,Ohio Valley,Medium,2024-09-01,344,47
+Kittyhawk,Ohio Valley,Medium,2024-10-01,344,46
+Kittyhawk,Ohio Valley,Medium,2024-11-01,338,47
+Kittyhawk,Ohio Valley,Medium,2024-12-01,336,47
+Kittyhawk,Ohio Valley,Medium,2025-01-01,326,45
+Kittyhawk,Ohio Valley,Medium,2025-02-01,329,46
+Kittyhawk,Ohio Valley,Medium,2025-03-01,320,46
+Kittyhawk,Ohio Valley,Medium,2025-04-01,316,46
+Kittyhawk,Ohio Valley,Medium,2025-05-01,293,43
+Kittyhawk,Ohio Valley,Medium,2025-06-01,297,42
+Kittyhawk,Ohio Valley,Medium,2025-07-01,285,41
+Kittyhawk,Ohio Valley,Medium,2025-08-01,295,42
+Kittyhawk,Ohio Valley,Medium,2025-09-01,299,42
+Kittyhawk,Ohio Valley,Medium,2025-10-01,298,41
+Kittyhawk,Ohio Valley,Medium,2025-11-01,295,41
+Kittyhawk,Ohio Valley,Medium,2025-12-31,291,39
+Kittyhawk,Ohio Valley,Medium,2026-01-01,280,37
+Kittyhawk,Ohio Valley,Medium,2026-02-01,289,40
+Kittyhawk,Ohio Valley,Medium,2026-03-01,292,40
+Kittyhawk,Ohio Valley,Medium,2026-04-01,295,40
+Kittyhawk,Ohio Valley,Medium,2026-05-01,276,35
+Kittyhawk,Ohio Valley,Medium,2026-06-01,276,36
+Kittyhawk,Ohio Valley,Medium,2026-07-01,274,35
+Kittyhawk,Ohio Valley,Medium,2026-08-01,268,32
+Kittyhawk,Ohio Valley,Medium,2026-09-01,270,33
+Kittyhawk,Ohio Valley,Medium,2026-10-01,265,32
+Kittyhawk,Ohio Valley,Medium,2026-11-01,260,29
+Kittyhawk,Ohio Valley,Medium,2026-12-01,259,29
+Korea,Pacific,Small,2024-01-01,66,2
+Korea,Pacific,Small,2024-02-01,77,2
+Korea,Pacific,Small,2024-03-01,71,2
+Korea,Pacific,Small,2024-04-01,72,2
+Korea,Pacific,Small,2024-05-01,73,2
+Korea,Pacific,Small,2024-06-01,73,2
+Korea,Pacific,Small,2024-07-01,75,2
+Korea,Pacific,Small,2024-08-01,68,2
+Korea,Pacific,Small,2024-09-01,66,2
+Korea,Pacific,Small,2024-10-01,63,2
+Korea,Pacific,Small,2024-11-01,62,2
+Korea,Pacific,Small,2024-12-01,60,2
+Korea,Pacific,Small,2025-01-01,58,3
+Korea,Pacific,Small,2025-02-01,53,3
+Korea,Pacific,Small,2025-03-01,49,3
+Korea,Pacific,Small,2025-04-01,51,3
+Korea,Pacific,Small,2025-05-01,49,3
+Korea,Pacific,Small,2025-06-01,49,3
+Korea,Pacific,Small,2025-07-01,48,3
+Korea,Pacific,Small,2025-08-01,47,3
+Korea,Pacific,Small,2025-09-01,47,3
+Korea,Pacific,Small,2025-10-01,50,4
+Korea,Pacific,Small,2025-11-01,49,4
+Korea,Pacific,Small,2025-12-31,49,3
+Korea,Pacific,Small,2026-01-01,46,3
+Korea,Pacific,Small,2026-02-01,51,3
+Korea,Pacific,Small,2026-03-01,52,3
+Korea,Pacific,Small,2026-04-01,52,3
+Korea,Pacific,Small,2026-05-01,51,3
+Korea,Pacific,Small,2026-06-01,52,3
+Korea,Pacific,Small,2026-07-01,52,3
+Korea,Pacific,Small,2026-08-01,55,3
+Korea,Pacific,Small,2026-09-01,55,3
+Korea,Pacific,Small,2026-10-01,54,3
+Korea,Pacific,Small,2026-11-01,52,3
+Korea,Pacific,Small,2026-12-01,52,2
+Lake Michigan,Lakes,Medium,2024-11-01,245,32
+Lake Michigan,Lakes,Medium,2024-12-01,235,30
+Lake Michigan,Lakes,Medium,2025-01-01,234,29
+Lake Michigan,Lakes,Medium,2025-02-01,236,29
+Lake Michigan,Lakes,Medium,2025-03-01,217,29
+Lake Michigan,Lakes,Medium,2025-04-01,215,29
+Lake Michigan,Lakes,Medium,2025-05-01,215,27
+Lake Michigan,Lakes,Medium,2025-06-01,213,27
+Lake Michigan,Lakes,Medium,2025-07-01,209,27
+Lake Michigan,Lakes,Medium,2025-08-01,204,26
+Lake Michigan,Lakes,Medium,2025-09-01,213,27
+Lake Michigan,Lakes,Medium,2025-10-01,203,26
+Lake Michigan,Lakes,Medium,2025-11-01,214,28
+Lake Michigan,Lakes,Medium,2025-12-31,209,27
+Lake Michigan,Lakes,Medium,2026-01-01,197,24
+Lake Michigan,Lakes,Medium,2026-02-01,197,26
+Lake Michigan,Lakes,Medium,2026-03-01,204,28
+Lake Michigan,Lakes,Medium,2026-04-01,201,28
+Lake Michigan,Lakes,Medium,2026-05-01,199,26
+Lake Michigan,Lakes,Medium,2026-06-01,206,28
+Lake Michigan,Lakes,Medium,2026-07-01,203,28
+Lake Michigan,Lakes,Medium,2026-08-01,211,29
+Lake Michigan,Lakes,Medium,2026-09-01,211,29
+Lake Michigan,Lakes,Medium,2026-10-01,208,27
+Lake Michigan,Lakes,Medium,2026-11-01,196,29
+Lake Michigan,Lakes,Medium,2026-12-01,195,29
+Las Vegas,Southwest,Small,2024-01-01,95,11
+Las Vegas,Southwest,Small,2024-02-01,99,12
+Las Vegas,Southwest,Small,2024-03-01,98,12
+Las Vegas,Southwest,Small,2024-04-01,100,12
+Las Vegas,Southwest,Small,2024-05-01,93,11
+Las Vegas,Southwest,Small,2024-06-01,94,11
+Las Vegas,Southwest,Small,2024-07-01,93,11
+Las Vegas,Southwest,Small,2024-08-01,96,11
+Las Vegas,Southwest,Small,2024-09-01,99,12
+Las Vegas,Southwest,Small,2024-10-01,102,12
+Las Vegas,Southwest,Small,2024-11-01,105,12
+Las Vegas,Southwest,Small,2024-12-01,105,12
+Las Vegas,Southwest,Small,2025-01-01,100,10
+Las Vegas,Southwest,Small,2025-02-01,107,11
+Las Vegas,Southwest,Small,2025-03-01,103,10
+Las Vegas,Southwest,Small,2025-04-01,104,10
+Las Vegas,Southwest,Small,2025-05-01,101,10
+Las Vegas,Southwest,Small,2025-06-01,102,10
+Las Vegas,Southwest,Small,2025-07-01,102,10
+Las Vegas,Southwest,Small,2025-08-01,103,10
+Las Vegas,Southwest,Small,2025-09-01,104,9
+Las Vegas,Southwest,Small,2025-10-01,100,9
+Las Vegas,Southwest,Small,2025-11-01,103,9
+Las Vegas,Southwest,Small,2025-12-31,108,16
+Las Vegas,Southwest,Small,2026-01-01,97,8
+Las Vegas,Southwest,Small,2026-02-01,99,9
+Las Vegas,Southwest,Small,2026-03-01,96,9
+Las Vegas,Southwest,Small,2026-04-01,96,9
+Las Vegas,Southwest,Small,2026-05-01,97,9
+Las Vegas,Southwest,Small,2026-06-01,99,10
+Las Vegas,Southwest,Small,2026-07-01,94,10
+Las Vegas,Southwest,Small,2026-08-01,95,10
+Las Vegas,Southwest,Small,2026-09-01,99,10
+Las Vegas,Southwest,Small,2026-10-01,102,10
+Las Vegas,Southwest,Small,2026-11-01,106,10
+Las Vegas,Southwest,Small,2026-12-01,104,9
+Los Angeles,California,Medium,2024-01-01,284,30
+Los Angeles,California,Medium,2024-02-01,317,34
+Los Angeles,California,Medium,2024-03-01,323,39
+Los Angeles,California,Medium,2024-04-01,327,40
+Los Angeles,California,Medium,2024-05-01,325,41
+Los Angeles,California,Medium,2024-06-01,330,43
+Los Angeles,California,Medium,2024-07-01,332,41
+Los Angeles,California,Medium,2024-08-01,324,41
+Los Angeles,California,Medium,2024-09-01,326,41
+Los Angeles,California,Medium,2024-10-01,328,42
+Los Angeles,California,Medium,2024-11-01,325,42
+Los Angeles,California,Medium,2024-12-01,324,41
+Los Angeles,California,Medium,2025-01-01,316,40
+Los Angeles,California,Medium,2025-02-01,321,40
+Los Angeles,California,Medium,2025-03-01,307,40
+Los Angeles,California,Medium,2025-04-01,313,41
+Los Angeles,California,Medium,2025-05-01,299,38
+Los Angeles,California,Medium,2025-06-01,299,38
+Los Angeles,California,Medium,2025-07-01,298,38
+Los Angeles,California,Medium,2025-08-01,298,36
+Los Angeles,California,Medium,2025-09-01,305,36
+Los Angeles,California,Medium,2025-10-01,308,37
+Los Angeles,California,Medium,2025-11-01,307,37
+Los Angeles,California,Medium,2025-12-31,301,36
+Los Angeles,California,Medium,2026-01-01,281,31
+Los Angeles,California,Medium,2026-02-01,289,33
+Los Angeles,California,Medium,2026-03-01,300,38
+Los Angeles,California,Medium,2026-04-01,307,38
+Los Angeles,California,Medium,2026-05-01,318,39
+Los Angeles,California,Medium,2026-06-01,314,39
+Los Angeles,California,Medium,2026-07-01,317,38
+Los Angeles,California,Medium,2026-08-01,314,38
+Los Angeles,California,Medium,2026-09-01,317,38
+Los Angeles,California,Medium,2026-10-01,315,38
+Los Angeles,California,Medium,2026-11-01,306,38
+Los Angeles,California,Medium,2026-12-01,302,35
+Louisiana,Gulf Coast,Medium,2024-01-01,314,43
+Louisiana,Gulf Coast,Medium,2024-02-01,338,46
+Louisiana,Gulf Coast,Medium,2024-03-01,334,51
+Louisiana,Gulf Coast,Medium,2024-04-01,339,53
+Louisiana,Gulf Coast,Medium,2024-05-01,338,53
+Louisiana,Gulf Coast,Medium,2024-06-01,339,53
+Louisiana,Gulf Coast,Medium,2024-07-01,344,55
+Louisiana,Gulf Coast,Medium,2024-08-01,340,54
+Louisiana,Gulf Coast,Medium,2024-09-01,341,54
+Louisiana,Gulf Coast,Medium,2024-10-01,345,55
+Louisiana,Gulf Coast,Medium,2024-11-01,336,53
+Louisiana,Gulf Coast,Medium,2024-12-01,339,54
+Louisiana,Gulf Coast,Medium,2025-01-01,327,49
+Louisiana,Gulf Coast,Medium,2025-02-01,331,52
+Louisiana,Gulf Coast,Medium,2025-03-01,330,54
+Louisiana,Gulf Coast,Medium,2025-04-01,341,55
+Louisiana,Gulf Coast,Medium,2025-05-01,333,55
+Louisiana,Gulf Coast,Medium,2025-06-01,335,55
+Louisiana,Gulf Coast,Medium,2025-07-01,335,55
+Louisiana,Gulf Coast,Medium,2025-08-01,335,54
+Louisiana,Gulf Coast,Medium,2025-09-01,338,54
+Louisiana,Gulf Coast,Medium,2025-10-01,337,54
+Louisiana,Gulf Coast,Medium,2025-11-01,335,53
+Louisiana,Gulf Coast,Medium,2025-12-31,329,49
+Louisiana,Gulf Coast,Medium,2026-01-01,295,46
+Louisiana,Gulf Coast,Medium,2026-02-01,298,47
+Louisiana,Gulf Coast,Medium,2026-03-01,291,44
+Louisiana,Gulf Coast,Medium,2026-04-01,290,44
+Louisiana,Gulf Coast,Medium,2026-05-01,280,41
+Louisiana,Gulf Coast,Medium,2026-06-01,282,41
+Louisiana,Gulf Coast,Medium,2026-07-01,279,41
+Louisiana,Gulf Coast,Medium,2026-08-01,273,39
+Louisiana,Gulf Coast,Medium,2026-09-01,267,38
+Louisiana,Gulf Coast,Medium,2026-10-01,285,42
+Louisiana,Gulf Coast,Medium,2026-11-01,278,41
+Louisiana,Gulf Coast,Medium,2026-12-01,273,39
+Memphis,Heartland,Small,2024-01-01,97,8
+Memphis,Heartland,Small,2024-02-01,106,9
+Memphis,Heartland,Small,2024-03-01,103,12
+Memphis,Heartland,Small,2024-04-01,112,13
+Memphis,Heartland,Small,2024-05-01,115,14
+Memphis,Heartland,Small,2024-06-01,111,14
+Memphis,Heartland,Small,2024-07-01,111,14
+Memphis,Heartland,Small,2024-08-01,112,14
+Memphis,Heartland,Small,2024-09-01,112,14
+Memphis,Heartland,Small,2024-10-01,113,15
+Memphis,Heartland,Small,2024-11-01,114,15
+Memphis,Heartland,Small,2024-12-01,114,16
+Memphis,Heartland,Small,2025-01-01,112,14
+Memphis,Heartland,Small,2025-02-01,114,14
+Memphis,Heartland,Small,2025-03-01,112,15
+Memphis,Heartland,Small,2025-04-01,116,16
+Memphis,Heartland,Small,2025-05-01,109,16
+Memphis,Heartland,Small,2025-06-01,107,16
+Memphis,Heartland,Small,2025-07-01,99,15
+Memphis,Heartland,Small,2025-08-01,96,15
+Memphis,Heartland,Small,2025-09-01,101,17
+Memphis,Heartland,Small,2025-10-01,97,17
+Memphis,Heartland,Small,2025-11-01,97,17
+Memphis,Heartland,Small,2025-12-31,95,17
+Memphis,Heartland,Small,2026-01-01,90,16
+Memphis,Heartland,Small,2026-02-01,91,14
+Memphis,Heartland,Small,2026-03-01,90,14
+Memphis,Heartland,Small,2026-04-01,91,14
+Memphis,Heartland,Small,2026-05-01,87,13
+Memphis,Heartland,Small,2026-06-01,87,13
+Memphis,Heartland,Small,2026-07-01,88,13
+Memphis,Heartland,Small,2026-08-01,89,13
+Memphis,Heartland,Small,2026-09-01,83,12
+Memphis,Heartland,Small,2026-10-01,84,12
+Memphis,Heartland,Small,2026-11-01,79,11
+Memphis,Heartland,Small,2026-12-01,78,11
+Mid-Maryland,North Atlantic,Medium,2024-01-01,182,16
+Mid-Maryland,North Atlantic,Medium,2024-02-01,196,17
+Mid-Maryland,North Atlantic,Medium,2024-03-01,198,19
+Mid-Maryland,North Atlantic,Medium,2024-04-01,197,20
+Mid-Maryland,North Atlantic,Medium,2024-05-01,189,19
+Mid-Maryland,North Atlantic,Medium,2024-06-01,175,19
+Mid-Maryland,North Atlantic,Medium,2024-07-01,176,19
+Mid-Maryland,North Atlantic,Medium,2024-08-01,180,20
+Mid-Maryland,North Atlantic,Medium,2024-09-01,191,22
+Mid-Maryland,North Atlantic,Medium,2024-10-01,189,23
+Mid-Maryland,North Atlantic,Medium,2024-11-01,188,24
+Mid-Maryland,North Atlantic,Medium,2024-12-01,187,24
+Mid-Maryland,North Atlantic,Medium,2025-01-01,179,25
+Mid-Maryland,North Atlantic,Medium,2025-02-01,178,25
+Mid-Maryland,North Atlantic,Medium,2025-03-01,169,24
+Mid-Maryland,North Atlantic,Medium,2025-04-01,172,24
+Mid-Maryland,North Atlantic,Medium,2025-05-01,178,24
+Mid-Maryland,North Atlantic,Medium,2025-06-01,175,23
+Mid-Maryland,North Atlantic,Medium,2025-07-01,172,22
+Mid-Maryland,North Atlantic,Medium,2025-08-01,175,22
+Mid-Maryland,North Atlantic,Medium,2025-09-01,183,22
+Mid-Maryland,North Atlantic,Medium,2025-10-01,190,22
+Mid-Maryland,North Atlantic,Medium,2025-11-01,190,22
+Mid-Maryland,North Atlantic,Medium,2025-12-31,193,22
+Mid-Maryland,North Atlantic,Medium,2026-01-01,182,20
+Mid-Maryland,North Atlantic,Medium,2026-02-01,193,21
+Mid-Maryland,North Atlantic,Medium,2026-03-01,200,20
+Mid-Maryland,North Atlantic,Medium,2026-04-01,205,20
+Mid-Maryland,North Atlantic,Medium,2026-05-01,205,23
+Mid-Maryland,North Atlantic,Medium,2026-06-01,202,23
+Mid-Maryland,North Atlantic,Medium,2026-07-01,206,23
+Mid-Maryland,North Atlantic,Medium,2026-08-01,204,22
+Mid-Maryland,North Atlantic,Medium,2026-09-01,211,25
+Mid-Maryland,North Atlantic,Medium,2026-10-01,202,25
+Mid-Maryland,North Atlantic,Medium,2026-11-01,179,21
+Mid-Maryland,North Atlantic,Medium,2026-12-01,188,21
+Minneapolis-St Paul,Lakes,Medium,2024-01-01,157,18
+Minneapolis-St Paul,Lakes,Medium,2024-02-01,181,22
+Minneapolis-St Paul,Lakes,Medium,2024-03-01,176,25
+Minneapolis-St Paul,Lakes,Medium,2024-04-01,179,26
+Minneapolis-St Paul,Lakes,Medium,2024-05-01,178,26
+Minneapolis-St Paul,Lakes,Medium,2024-06-01,183,25
+Minneapolis-St Paul,Lakes,Medium,2024-07-01,179,25
+Minneapolis-St Paul,Lakes,Medium,2024-08-01,180,26
+Minneapolis-St Paul,Lakes,Medium,2024-09-01,185,26
+Minneapolis-St Paul,Lakes,Medium,2024-10-01,190,26
+Minneapolis-St Paul,Lakes,Medium,2024-11-01,193,27
+Minneapolis-St Paul,Lakes,Medium,2024-12-01,188,27
+Minneapolis-St Paul,Lakes,Medium,2025-01-01,190,26
+Minneapolis-St Paul,Lakes,Medium,2025-02-01,194,26
+Minneapolis-St Paul,Lakes,Medium,2025-03-01,196,29
+Minneapolis-St Paul,Lakes,Medium,2025-04-01,191,29
+Minneapolis-St Paul,Lakes,Medium,2025-05-01,188,29
+Minneapolis-St Paul,Lakes,Medium,2025-06-01,190,31
+Minneapolis-St Paul,Lakes,Medium,2025-07-01,190,32
+Minneapolis-St Paul,Lakes,Medium,2025-08-01,178,30
+Minneapolis-St Paul,Lakes,Medium,2025-09-01,182,32
+Minneapolis-St Paul,Lakes,Medium,2025-10-01,195,34
+Minneapolis-St Paul,Lakes,Medium,2025-11-01,197,34
+Minneapolis-St Paul,Lakes,Medium,2025-12-31,194,33
+Minneapolis-St Paul,Lakes,Medium,2026-01-01,170,28
+Minneapolis-St Paul,Lakes,Medium,2026-02-01,180,31
+Minneapolis-St Paul,Lakes,Medium,2026-03-01,192,32
+Minneapolis-St Paul,Lakes,Medium,2026-04-01,190,32
+Minneapolis-St Paul,Lakes,Medium,2026-05-01,184,29
+Minneapolis-St Paul,Lakes,Medium,2026-06-01,183,28
+Minneapolis-St Paul,Lakes,Medium,2026-07-01,191,28
+Minneapolis-St Paul,Lakes,Medium,2026-08-01,179,27
+Minneapolis-St Paul,Lakes,Medium,2026-09-01,181,27
+Minneapolis-St Paul,Lakes,Medium,2026-10-01,180,27
+Minneapolis-St Paul,Lakes,Medium,2026-11-01,179,27
+Minneapolis-St Paul,Lakes,Medium,2026-12-01,179,28
+Minot,Northern Tier,Small,2024-01-01,36,3
+Minot,Northern Tier,Small,2024-02-01,38,3
+Minot,Northern Tier,Small,2024-03-01,37,3
+Minot,Northern Tier,Small,2024-04-01,36,3
+Minot,Northern Tier,Small,2024-05-01,34,3
+Minot,Northern Tier,Small,2024-06-01,29,3
+Minot,Northern Tier,Small,2024-07-01,28,2
+Minot,Northern Tier,Small,2024-08-01,29,2
+Minot,Northern Tier,Small,2024-09-01,33,3
+Minot,Northern Tier,Small,2024-10-01,29,3
+Minot,Northern Tier,Small,2024-11-01,31,3
+Minot,Northern Tier,Small,2024-12-01,32,3
+Minot,Northern Tier,Small,2025-01-01,31,3
+Minot,Northern Tier,Small,2025-02-01,31,3
+Minot,Northern Tier,Small,2025-03-01,29,3
+Minot,Northern Tier,Small,2025-04-01,27,3
+Minot,Northern Tier,Small,2025-05-01,27,3
+Minot,Northern Tier,Small,2025-06-01,28,3
+Minot,Northern Tier,Small,2025-07-01,29,3
+Minot,Northern Tier,Small,2025-08-01,32,3
+Minot,Northern Tier,Small,2025-09-01,32,3
+Minot,Northern Tier,Small,2025-10-01,32,4
+Minot,Northern Tier,Small,2025-11-01,33,4
+Minot,Northern Tier,Small,2025-12-31,29,4
+Minot,Northern Tier,Small,2026-01-01,31,4
+Minot,Northern Tier,Small,2026-02-01,31,4
+Minot,Northern Tier,Small,2026-03-01,31,4
+Minot,Northern Tier,Small,2026-04-01,30,4
+Minot,Northern Tier,Small,2026-05-01,30,4
+Minot,Northern Tier,Small,2026-06-01,30,4
+Minot,Northern Tier,Small,2026-07-01,30,4
+Minot,Northern Tier,Small,2026-08-01,31,4
+Minot,Northern Tier,Small,2026-09-01,36,4
+Minot,Northern Tier,Small,2026-10-01,30,2
+Minot,Northern Tier,Small,2026-11-01,29,1
+Minot,Northern Tier,Small,2026-12-01,29,1
+Mobile,Gulf Coast,Large,2024-01-01,403,59
+Mobile,Gulf Coast,Large,2024-02-01,469,69
+Mobile,Gulf Coast,Large,2024-03-01,471,80
+Mobile,Gulf Coast,Large,2024-04-01,480,82
+Mobile,Gulf Coast,Large,2024-05-01,472,80
+Mobile,Gulf Coast,Large,2024-06-01,472,82
+Mobile,Gulf Coast,Large,2024-07-01,471,81
+Mobile,Gulf Coast,Large,2024-08-01,475,81
+Mobile,Gulf Coast,Large,2024-09-01,480,80
+Mobile,Gulf Coast,Large,2024-10-01,479,81
+Mobile,Gulf Coast,Large,2024-11-01,478,81
+Mobile,Gulf Coast,Large,2024-12-01,472,80
+Mobile,Gulf Coast,Large,2025-01-01,460,77
+Mobile,Gulf Coast,Large,2025-02-01,468,77
+Mobile,Gulf Coast,Large,2025-03-01,457,75
+Mobile,Gulf Coast,Large,2025-04-01,477,79
+Mobile,Gulf Coast,Large,2025-05-01,465,79
+Mobile,Gulf Coast,Large,2025-06-01,468,79
+Mobile,Gulf Coast,Large,2025-07-01,467,75
+Mobile,Gulf Coast,Large,2025-08-01,471,74
+Mobile,Gulf Coast,Large,2025-09-01,473,75
+Mobile,Gulf Coast,Large,2025-10-01,475,74
+Mobile,Gulf Coast,Large,2025-11-01,476,76
+Mobile,Gulf Coast,Large,2025-12-31,471,75
+Mobile,Gulf Coast,Large,2026-01-01,432,69
+Mobile,Gulf Coast,Large,2026-02-01,448,71
+Mobile,Gulf Coast,Large,2026-03-01,472,76
+Mobile,Gulf Coast,Large,2026-04-01,490,76
+Mobile,Gulf Coast,Large,2026-05-01,479,74
+Mobile,Gulf Coast,Large,2026-06-01,480,75
+Mobile,Gulf Coast,Large,2026-07-01,484,78
+Mobile,Gulf Coast,Large,2026-08-01,477,77
+Mobile,Gulf Coast,Large,2026-09-01,478,79
+Mobile,Gulf Coast,Large,2026-10-01,480,82
+Mobile,Gulf Coast,Large,2026-11-01,486,82
+Mobile,Gulf Coast,Large,2026-12-01,489,82
+Mount Tacoma,Northern Tier,Medium,2024-01-01,150,17
+Mount Tacoma,Northern Tier,Medium,2024-02-01,155,18
+Mount Tacoma,Northern Tier,Medium,2024-03-01,157,22
+Mount Tacoma,Northern Tier,Medium,2024-04-01,159,22
+Mount Tacoma,Northern Tier,Medium,2024-05-01,163,24
+Mount Tacoma,Northern Tier,Medium,2024-06-01,162,24
+Mount Tacoma,Northern Tier,Medium,2024-07-01,165,25
+Mount Tacoma,Northern Tier,Medium,2024-08-01,159,23
+Mount Tacoma,Northern Tier,Medium,2024-09-01,163,23
+Mount Tacoma,Northern Tier,Medium,2024-10-01,162,23
+Mount Tacoma,Northern Tier,Medium,2024-11-01,160,23
+Mount Tacoma,Northern Tier,Medium,2024-12-01,154,22
+Mount Tacoma,Northern Tier,Medium,2025-01-01,147,21
+Mount Tacoma,Northern Tier,Medium,2025-02-01,138,20
+Mount Tacoma,Northern Tier,Medium,2025-03-01,132,20
+Mount Tacoma,Northern Tier,Medium,2025-04-01,134,19
+Mount Tacoma,Northern Tier,Medium,2025-05-01,138,19
+Mount Tacoma,Northern Tier,Medium,2025-06-01,132,15
+Mount Tacoma,Northern Tier,Medium,2025-07-01,132,15
+Mount Tacoma,Northern Tier,Medium,2025-08-01,130,15
+Mount Tacoma,Northern Tier,Medium,2025-09-01,141,16
+Mount Tacoma,Northern Tier,Medium,2025-10-01,141,16
+Mount Tacoma,Northern Tier,Medium,2025-11-01,140,16
+Mount Tacoma,Northern Tier,Medium,2025-12-31,139,14
+Mount Tacoma,Northern Tier,Medium,2026-01-01,133,14
+Mount Tacoma,Northern Tier,Medium,2026-02-01,137,14
+Mount Tacoma,Northern Tier,Medium,2026-03-01,140,14
+Mount Tacoma,Northern Tier,Medium,2026-04-01,146,14
+Mount Tacoma,Northern Tier,Medium,2026-05-01,144,15
+Mount Tacoma,Northern Tier,Medium,2026-06-01,146,15
+Mount Tacoma,Northern Tier,Medium,2026-07-01,149,15
+Mount Tacoma,Northern Tier,Medium,2026-08-01,149,15
+Mount Tacoma,Northern Tier,Medium,2026-09-01,150,14
+Mount Tacoma,Northern Tier,Medium,2026-10-01,142,13
+Mount Tacoma,Northern Tier,Medium,2026-11-01,139,13
+Mount Tacoma,Northern Tier,Medium,2026-12-01,138,14
+Narragansett Bay,Northeast,Small,2024-01-01,83,7
+Narragansett Bay,Northeast,Small,2024-02-01,86,7
+Narragansett Bay,Northeast,Small,2024-03-01,79,8
+Narragansett Bay,Northeast,Small,2024-04-01,74,8
+Narragansett Bay,Northeast,Small,2024-05-01,75,8
+Narragansett Bay,Northeast,Small,2024-06-01,72,8
+Narragansett Bay,Northeast,Small,2024-07-01,72,8
+Narragansett Bay,Northeast,Small,2024-08-01,70,8
+Narragansett Bay,Northeast,Small,2024-09-01,73,8
+Narragansett Bay,Northeast,Small,2024-10-01,71,8
+Narragansett Bay,Northeast,Small,2024-11-01,73,8
+Narragansett Bay,Northeast,Small,2024-12-01,68,8
+Narragansett Bay,Northeast,Small,2025-01-01,63,8
+Narragansett Bay,Northeast,Small,2025-02-01,68,9
+Narragansett Bay,Northeast,Small,2025-03-01,69,9
+Narragansett Bay,Northeast,Small,2025-04-01,67,9
+Narragansett Bay,Northeast,Small,2025-05-01,65,9
+Narragansett Bay,Northeast,Small,2025-06-01,66,9
+Narragansett Bay,Northeast,Small,2025-07-01,67,9
+Narragansett Bay,Northeast,Small,2025-08-01,68,9
+Narragansett Bay,Northeast,Small,2025-09-01,69,9
+Narragansett Bay,Northeast,Small,2025-10-01,70,9
+Narragansett Bay,Northeast,Small,2025-11-01,70,9
+Narragansett Bay,Northeast,Small,2025-12-31,64,8
+Narragansett Bay,Northeast,Small,2026-01-01,64,7
+Narragansett Bay,Northeast,Small,2026-02-01,66,8
+Narragansett Bay,Northeast,Small,2026-03-01,66,7
+Narragansett Bay,Northeast,Small,2026-04-01,65,7
+Narragansett Bay,Northeast,Small,2026-05-01,64,7
+Narragansett Bay,Northeast,Small,2026-06-01,62,7
+Narragansett Bay,Northeast,Small,2026-07-01,61,6
+Narragansett Bay,Northeast,Small,2026-08-01,63,6
+Narragansett Bay,Northeast,Small,2026-09-01,66,7
+Narragansett Bay,Northeast,Small,2026-10-01,66,7
+Narragansett Bay,Northeast,Small,2026-11-01,66,7
+Narragansett Bay,Northeast,Small,2026-12-01,64,6
+Nashville,Tennessee/Kentucky,Medium,2024-01-01,187,18
+Nashville,Tennessee/Kentucky,Medium,2024-02-01,203,18
+Nashville,Tennessee/Kentucky,Medium,2024-03-01,202,22
+Nashville,Tennessee/Kentucky,Medium,2024-04-01,205,22
+Nashville,Tennessee/Kentucky,Medium,2024-05-01,200,21
+Nashville,Tennessee/Kentucky,Medium,2024-06-01,188,19
+Nashville,Tennessee/Kentucky,Medium,2024-07-01,197,22
+Nashville,Tennessee/Kentucky,Medium,2024-08-01,197,22
+Nashville,Tennessee/Kentucky,Medium,2024-09-01,199,22
+Nashville,Tennessee/Kentucky,Medium,2024-10-01,196,23
+Nashville,Tennessee/Kentucky,Medium,2024-11-01,202,25
+Nashville,Tennessee/Kentucky,Medium,2024-12-01,198,24
+Nashville,Tennessee/Kentucky,Medium,2025-01-01,191,23
+Nashville,Tennessee/Kentucky,Medium,2025-02-01,194,23
+Nashville,Tennessee/Kentucky,Medium,2025-03-01,186,22
+Nashville,Tennessee/Kentucky,Medium,2025-04-01,190,23
+Nashville,Tennessee/Kentucky,Medium,2025-05-01,182,23
+Nashville,Tennessee/Kentucky,Medium,2025-06-01,184,23
+Nashville,Tennessee/Kentucky,Medium,2025-07-01,184,23
+Nashville,Tennessee/Kentucky,Medium,2025-08-01,184,23
+Nashville,Tennessee/Kentucky,Medium,2025-09-01,180,21
+Nashville,Tennessee/Kentucky,Medium,2025-10-01,180,22
+Nashville,Tennessee/Kentucky,Medium,2025-11-01,180,22
+Nashville,Tennessee/Kentucky,Medium,2025-12-31,178,20
+Nashville,Tennessee/Kentucky,Medium,2026-01-01,161,18
+Nashville,Tennessee/Kentucky,Medium,2026-02-01,163,19
+Nashville,Tennessee/Kentucky,Medium,2026-03-01,164,20
+Nashville,Tennessee/Kentucky,Medium,2026-04-01,160,20
+Nashville,Tennessee/Kentucky,Medium,2026-05-01,158,19
+Nashville,Tennessee/Kentucky,Medium,2026-06-01,159,19
+Nashville,Tennessee/Kentucky,Medium,2026-07-01,160,18
+Nashville,Tennessee/Kentucky,Medium,2026-08-01,154,17
+Nashville,Tennessee/Kentucky,Medium,2026-09-01,153,17
+Nashville,Tennessee/Kentucky,Medium,2026-10-01,151,17
+Nashville,Tennessee/Kentucky,Medium,2026-11-01,150,18
+Nashville,Tennessee/Kentucky,Medium,2026-12-01,150,19
+New Jersey,North Atlantic,Medium,2024-01-01,212,30
+New Jersey,North Atlantic,Medium,2024-02-01,227,31
+New Jersey,North Atlantic,Medium,2024-03-01,228,35
+New Jersey,North Atlantic,Medium,2024-04-01,229,34
+New Jersey,North Atlantic,Medium,2024-05-01,229,32
+New Jersey,North Atlantic,Medium,2024-06-01,230,33
+New Jersey,North Atlantic,Medium,2024-07-01,229,34
+New Jersey,North Atlantic,Medium,2024-08-01,232,34
+New Jersey,North Atlantic,Medium,2024-09-01,231,35
+New Jersey,North Atlantic,Medium,2024-10-01,230,35
+New Jersey,North Atlantic,Medium,2024-11-01,231,36
+New Jersey,North Atlantic,Medium,2024-12-01,228,36
+New Jersey,North Atlantic,Medium,2025-01-01,225,35
+New Jersey,North Atlantic,Medium,2025-02-01,226,34
+New Jersey,North Atlantic,Medium,2025-03-01,221,34
+New Jersey,North Atlantic,Medium,2025-04-01,227,36
+New Jersey,North Atlantic,Medium,2025-05-01,224,36
+New Jersey,North Atlantic,Medium,2025-06-01,223,35
+New Jersey,North Atlantic,Medium,2025-07-01,222,33
+New Jersey,North Atlantic,Medium,2025-08-01,225,33
+New Jersey,North Atlantic,Medium,2025-09-01,233,36
+New Jersey,North Atlantic,Medium,2025-10-01,231,35
+New Jersey,North Atlantic,Medium,2025-11-01,231,35
+New Jersey,North Atlantic,Medium,2025-12-31,231,34
+New Jersey,North Atlantic,Medium,2026-01-01,220,31
+New Jersey,North Atlantic,Medium,2026-02-01,222,31
+New Jersey,North Atlantic,Medium,2026-03-01,229,33
+New Jersey,North Atlantic,Medium,2026-04-01,229,33
+New Jersey,North Atlantic,Medium,2026-05-01,223,32
+New Jersey,North Atlantic,Medium,2026-06-01,214,30
+New Jersey,North Atlantic,Medium,2026-07-01,215,29
+New Jersey,North Atlantic,Medium,2026-08-01,220,30
+New Jersey,North Atlantic,Medium,2026-09-01,218,30
+New Jersey,North Atlantic,Medium,2026-10-01,216,31
+New Jersey,North Atlantic,Medium,2026-11-01,212,27
+New Jersey,North Atlantic,Medium,2026-12-01,210,27
+New York City,North Atlantic,Large,2024-01-01,360,41
+New York City,North Atlantic,Large,2024-02-01,380,42
+New York City,North Atlantic,Large,2024-03-01,384,48
+New York City,North Atlantic,Large,2024-04-01,375,47
+New York City,North Atlantic,Large,2024-05-01,373,46
+New York City,North Atlantic,Large,2024-06-01,375,47
+New York City,North Atlantic,Large,2024-07-01,371,47
+New York City,North Atlantic,Large,2024-08-01,350,44
+New York City,North Atlantic,Large,2024-09-01,365,46
+New York City,North Atlantic,Large,2024-10-01,372,48
+New York City,North Atlantic,Large,2024-11-01,382,49
+New York City,North Atlantic,Large,2024-12-01,383,50
+New York City,North Atlantic,Large,2025-01-01,380,49
+New York City,North Atlantic,Large,2025-02-01,382,48
+New York City,North Atlantic,Large,2025-03-01,369,47
+New York City,North Atlantic,Large,2025-04-01,374,47
+New York City,North Atlantic,Large,2025-05-01,373,47
+New York City,North Atlantic,Large,2025-06-01,363,45
+New York City,North Atlantic,Large,2025-07-01,359,44
+New York City,North Atlantic,Large,2025-08-01,361,45
+New York City,North Atlantic,Large,2025-09-01,362,45
+New York City,North Atlantic,Large,2025-10-01,368,46
+New York City,North Atlantic,Large,2025-11-01,367,45
+New York City,North Atlantic,Large,2025-12-31,354,44
+New York City,North Atlantic,Large,2026-01-01,343,42
+New York City,North Atlantic,Large,2026-02-01,350,44
+New York City,North Atlantic,Large,2026-03-01,343,42
+New York City,North Atlantic,Large,2026-04-01,346,42
+New York City,North Atlantic,Large,2026-05-01,348,45
+New York City,North Atlantic,Large,2026-06-01,346,43
+New York City,North Atlantic,Large,2026-07-01,348,43
+New York City,North Atlantic,Large,2026-08-01,348,44
+New York City,North Atlantic,Large,2026-09-01,350,45
+New York City,North Atlantic,Large,2026-10-01,354,47
+New York City,North Atlantic,Large,2026-11-01,348,49
+New York City,North Atlantic,Large,2026-12-01,345,48
+Northern Virginia,Mid-Atlantic,Large,2024-01-01,764,88
+Northern Virginia,Mid-Atlantic,Large,2024-02-01,834,98
+Northern Virginia,Mid-Atlantic,Large,2024-03-01,857,113
+Northern Virginia,Mid-Atlantic,Large,2024-04-01,872,116
+Northern Virginia,Mid-Atlantic,Large,2024-05-01,865,115
+Northern Virginia,Mid-Atlantic,Large,2024-06-01,859,116
+Northern Virginia,Mid-Atlantic,Large,2024-07-01,859,117
+Northern Virginia,Mid-Atlantic,Large,2024-08-01,861,117
+Northern Virginia,Mid-Atlantic,Large,2024-09-01,838,115
+Northern Virginia,Mid-Atlantic,Large,2024-10-01,843,116
+Northern Virginia,Mid-Atlantic,Large,2024-11-01,846,120
+Northern Virginia,Mid-Atlantic,Large,2024-12-01,844,117
+Northern Virginia,Mid-Atlantic,Large,2025-01-01,832,117
+Northern Virginia,Mid-Atlantic,Large,2025-02-01,824,115
+Northern Virginia,Mid-Atlantic,Large,2025-03-01,784,114
+Northern Virginia,Mid-Atlantic,Large,2025-04-01,801,115
+Northern Virginia,Mid-Atlantic,Large,2025-05-01,795,113
+Northern Virginia,Mid-Atlantic,Large,2025-06-01,786,110
+Northern Virginia,Mid-Atlantic,Large,2025-07-01,786,108
+Northern Virginia,Mid-Atlantic,Large,2025-08-01,787,109
+Northern Virginia,Mid-Atlantic,Large,2025-09-01,796,109
+Northern Virginia,Mid-Atlantic,Large,2025-10-01,782,108
+Northern Virginia,Mid-Atlantic,Large,2025-11-01,791,107
+Northern Virginia,Mid-Atlantic,Large,2025-12-31,784,100
+Northern Virginia,Mid-Atlantic,Large,2026-01-01,763,93
+Northern Virginia,Mid-Atlantic,Large,2026-02-01,770,95
+Northern Virginia,Mid-Atlantic,Large,2026-03-01,781,96
+Northern Virginia,Mid-Atlantic,Large,2026-04-01,791,96
+Northern Virginia,Mid-Atlantic,Large,2026-05-01,783,99
+Northern Virginia,Mid-Atlantic,Large,2026-06-01,775,96
+Northern Virginia,Mid-Atlantic,Large,2026-07-01,785,99
+Northern Virginia,Mid-Atlantic,Large,2026-08-01,781,95
+Northern Virginia,Mid-Atlantic,Large,2026-09-01,810,101
+Northern Virginia,Mid-Atlantic,Large,2026-10-01,794,101
+Northern Virginia,Mid-Atlantic,Large,2026-11-01,797,101
+Northern Virginia,Mid-Atlantic,Large,2026-12-01,803,98
+Oklahoma City,Heartland,Medium,2024-01-01,218,26
+Oklahoma City,Heartland,Medium,2024-02-01,230,27
+Oklahoma City,Heartland,Medium,2024-03-01,217,29
+Oklahoma City,Heartland,Medium,2024-04-01,223,31
+Oklahoma City,Heartland,Medium,2024-05-01,232,32
+Oklahoma City,Heartland,Medium,2024-06-01,226,32
+Oklahoma City,Heartland,Medium,2024-07-01,225,31
+Oklahoma City,Heartland,Medium,2024-08-01,225,30
+Oklahoma City,Heartland,Medium,2024-09-01,233,29
+Oklahoma City,Heartland,Medium,2024-10-01,232,28
+Oklahoma City,Heartland,Medium,2024-11-01,233,28
+Oklahoma City,Heartland,Medium,2024-12-01,221,27
+Oklahoma City,Heartland,Medium,2025-01-01,213,27
+Oklahoma City,Heartland,Medium,2025-02-01,212,27
+Oklahoma City,Heartland,Medium,2025-03-01,190,27
+Oklahoma City,Heartland,Medium,2025-04-01,184,28
+Oklahoma City,Heartland,Medium,2025-05-01,180,27
+Oklahoma City,Heartland,Medium,2025-06-01,174,25
+Oklahoma City,Heartland,Medium,2025-07-01,177,26
+Oklahoma City,Heartland,Medium,2025-08-01,184,28
+Oklahoma City,Heartland,Medium,2025-09-01,187,28
+Oklahoma City,Heartland,Medium,2025-10-01,183,28
+Oklahoma City,Heartland,Medium,2025-11-01,184,28
+Oklahoma City,Heartland,Medium,2025-12-31,179,24
+Oklahoma City,Heartland,Medium,2026-01-01,169,22
+Oklahoma City,Heartland,Medium,2026-02-01,167,22
+Oklahoma City,Heartland,Medium,2026-03-01,180,24
+Oklahoma City,Heartland,Medium,2026-04-01,181,24
+Oklahoma City,Heartland,Medium,2026-05-01,176,25
+Oklahoma City,Heartland,Medium,2026-06-01,172,24
+Oklahoma City,Heartland,Medium,2026-07-01,175,25
+Oklahoma City,Heartland,Medium,2026-08-01,172,24
+Oklahoma City,Heartland,Medium,2026-09-01,166,25
+Oklahoma City,Heartland,Medium,2026-10-01,164,25
+Oklahoma City,Heartland,Medium,2026-11-01,165,26
+Oklahoma City,Heartland,Medium,2026-12-01,165,26
+Omaha,Missouri River,Large,2024-01-01,568,82
+Omaha,Missouri River,Large,2024-02-01,621,89
+Omaha,Missouri River,Large,2024-03-01,639,107
+Omaha,Missouri River,Large,2024-04-01,647,109
+Omaha,Missouri River,Large,2024-05-01,654,109
+Omaha,Missouri River,Large,2024-06-01,660,109
+Omaha,Missouri River,Large,2024-07-01,655,106
+Omaha,Missouri River,Large,2024-08-01,658,109
+Omaha,Missouri River,Large,2024-09-01,677,113
+Omaha,Missouri River,Large,2024-10-01,684,113
+Omaha,Missouri River,Large,2024-11-01,681,113
+Omaha,Missouri River,Large,2024-12-01,679,113
+Omaha,Missouri River,Large,2025-01-01,669,110
+Omaha,Missouri River,Large,2025-02-01,676,108
+Omaha,Missouri River,Large,2025-03-01,651,105
+Omaha,Missouri River,Large,2025-04-01,670,107
+Omaha,Missouri River,Large,2025-05-01,653,109
+Omaha,Missouri River,Large,2025-06-01,653,112
+Omaha,Missouri River,Large,2025-07-01,648,111
+Omaha,Missouri River,Large,2025-08-01,657,116
+Omaha,Missouri River,Large,2025-09-01,657,116
+Omaha,Missouri River,Large,2025-10-01,658,111
+Omaha,Missouri River,Large,2025-11-01,656,110
+Omaha,Missouri River,Large,2025-12-31,646,109
+Omaha,Missouri River,Large,2026-01-01,613,101
+Omaha,Missouri River,Large,2026-02-01,628,106
+Omaha,Missouri River,Large,2026-03-01,634,107
+Omaha,Missouri River,Large,2026-04-01,640,107
+Omaha,Missouri River,Large,2026-05-01,639,112
+Omaha,Missouri River,Large,2026-06-01,642,111
+Omaha,Missouri River,Large,2026-07-01,630,107
+Omaha,Missouri River,Large,2026-08-01,621,103
+Omaha,Missouri River,Large,2026-09-01,619,104
+Omaha,Missouri River,Large,2026-10-01,610,102
+Omaha,Missouri River,Large,2026-11-01,613,104
+Omaha,Missouri River,Large,2026-12-01,608,105
+Orange County,California,Large,2024-01-01,266,35
+Orange County,California,Large,2024-02-01,305,42
+Orange County,California,Large,2024-03-01,324,54
+Orange County,California,Large,2024-04-01,320,54
+Orange County,California,Large,2024-05-01,320,54
+Orange County,California,Large,2024-06-01,314,54
+Orange County,California,Large,2024-07-01,315,52
+Orange County,California,Large,2024-08-01,320,53
+Orange County,California,Large,2024-09-01,320,52
+Orange County,California,Large,2024-10-01,319,53
+Orange County,California,Large,2024-11-01,318,53
+Orange County,California,Large,2024-12-01,326,54
+Orange County,California,Large,2025-01-01,327,54
+Orange County,California,Large,2025-02-01,334,54
+Orange County,California,Large,2025-03-01,328,53
+Orange County,California,Large,2025-04-01,340,55
+Orange County,California,Large,2025-05-01,341,54
+Orange County,California,Large,2025-06-01,344,53
+Orange County,California,Large,2025-07-01,342,52
+Orange County,California,Large,2025-08-01,337,51
+Orange County,California,Large,2025-09-01,338,53
+Orange County,California,Large,2025-10-01,343,52
+Orange County,California,Large,2025-11-01,341,51
+Orange County,California,Large,2025-12-31,340,50
+Orange County,California,Large,2026-01-01,312,45
+Orange County,California,Large,2026-02-01,319,47
+Orange County,California,Large,2026-03-01,320,45
+Orange County,California,Large,2026-04-01,312,45
+Orange County,California,Large,2026-05-01,298,43
+Orange County,California,Large,2026-06-01,285,41
+Orange County,California,Large,2026-07-01,279,40
+Orange County,California,Large,2026-08-01,285,41
+Orange County,California,Large,2026-09-01,289,41
+Orange County,California,Large,2026-10-01,282,40
+Orange County,California,Large,2026-11-01,280,42
+Orange County,California,Large,2026-12-01,278,42
+Oxnard-Ventura,California,Small,2024-01-01,77,8
+Oxnard-Ventura,California,Small,2024-02-01,92,9
+Oxnard-Ventura,California,Small,2024-03-01,91,10
+Oxnard-Ventura,California,Small,2024-04-01,92,9
+Oxnard-Ventura,California,Small,2024-05-01,90,9
+Oxnard-Ventura,California,Small,2024-06-01,92,9
+Oxnard-Ventura,California,Small,2024-07-01,96,9
+Oxnard-Ventura,California,Small,2024-08-01,96,10
+Oxnard-Ventura,California,Small,2024-09-01,95,10
+Oxnard-Ventura,California,Small,2024-10-01,95,10
+Oxnard-Ventura,California,Small,2024-11-01,91,10
+Oxnard-Ventura,California,Small,2024-12-01,92,9
+Oxnard-Ventura,California,Small,2025-01-01,89,9
+Oxnard-Ventura,California,Small,2025-02-01,92,9
+Oxnard-Ventura,California,Small,2025-03-01,88,9
+Oxnard-Ventura,California,Small,2025-04-01,91,10
+Oxnard-Ventura,California,Small,2025-05-01,83,9
+Oxnard-Ventura,California,Small,2025-06-01,82,9
+Oxnard-Ventura,California,Small,2025-07-01,80,9
+Oxnard-Ventura,California,Small,2025-08-01,75,9
+Oxnard-Ventura,California,Small,2025-09-01,77,9
+Oxnard-Ventura,California,Small,2025-10-01,79,8
+Oxnard-Ventura,California,Small,2025-11-01,80,8
+Oxnard-Ventura,California,Small,2025-12-31,82,7
+Oxnard-Ventura,California,Small,2026-01-01,81,7
+Oxnard-Ventura,California,Small,2026-02-01,82,7
+Oxnard-Ventura,California,Small,2026-03-01,82,7
+Oxnard-Ventura,California,Small,2026-04-01,84,7
+Oxnard-Ventura,California,Small,2026-05-01,84,7
+Oxnard-Ventura,California,Small,2026-06-01,81,6
+Oxnard-Ventura,California,Small,2026-07-01,81,5
+Oxnard-Ventura,California,Small,2026-08-01,74,4
+Oxnard-Ventura,California,Small,2026-09-01,77,5
+Oxnard-Ventura,California,Small,2026-10-01,74,5
+Oxnard-Ventura,California,Small,2026-11-01,73,5
+Oxnard-Ventura,California,Small,2026-12-01,72,5
+Panama City,Gulf Coast,Medium,2024-01-01,248,19
+Panama City,Gulf Coast,Medium,2024-02-01,282,27
+Panama City,Gulf Coast,Medium,2024-03-01,285,33
+Panama City,Gulf Coast,Medium,2024-04-01,273,32
+Panama City,Gulf Coast,Medium,2024-05-01,271,31
+Panama City,Gulf Coast,Medium,2024-06-01,272,32
+Panama City,Gulf Coast,Medium,2024-07-01,270,32
+Panama City,Gulf Coast,Medium,2024-08-01,270,33
+Panama City,Gulf Coast,Medium,2024-09-01,273,33
+Panama City,Gulf Coast,Medium,2024-10-01,272,34
+Panama City,Gulf Coast,Medium,2024-11-01,272,34
+Panama City,Gulf Coast,Medium,2024-12-01,270,34
+Panama City,Gulf Coast,Medium,2025-01-01,262,31
+Panama City,Gulf Coast,Medium,2025-02-01,264,31
+Panama City,Gulf Coast,Medium,2025-03-01,251,30
+Panama City,Gulf Coast,Medium,2025-04-01,255,31
+Panama City,Gulf Coast,Medium,2025-05-01,256,31
+Panama City,Gulf Coast,Medium,2025-06-01,250,32
+Panama City,Gulf Coast,Medium,2025-07-01,255,33
+Panama City,Gulf Coast,Medium,2025-08-01,257,33
+Panama City,Gulf Coast,Medium,2025-09-01,255,33
+Panama City,Gulf Coast,Medium,2025-10-01,248,31
+Panama City,Gulf Coast,Medium,2025-11-01,250,32
+Panama City,Gulf Coast,Medium,2025-12-31,237,31
+Panama City,Gulf Coast,Medium,2026-01-01,214,28
+Panama City,Gulf Coast,Medium,2026-02-01,229,28
+Panama City,Gulf Coast,Medium,2026-03-01,240,29
+Panama City,Gulf Coast,Medium,2026-04-01,241,29
+Panama City,Gulf Coast,Medium,2026-05-01,239,27
+Panama City,Gulf Coast,Medium,2026-06-01,242,29
+Panama City,Gulf Coast,Medium,2026-07-01,247,32
+Panama City,Gulf Coast,Medium,2026-08-01,247,32
+Panama City,Gulf Coast,Medium,2026-09-01,246,32
+Panama City,Gulf Coast,Medium,2026-10-01,245,32
+Panama City,Gulf Coast,Medium,2026-11-01,247,33
+Panama City,Gulf Coast,Medium,2026-12-01,246,33
+Pensacola,Gulf Coast,Small,2024-01-01,110,11
+Pensacola,Gulf Coast,Small,2024-02-01,125,12
+Pensacola,Gulf Coast,Small,2024-03-01,131,15
+Pensacola,Gulf Coast,Small,2024-04-01,135,15
+Pensacola,Gulf Coast,Small,2024-05-01,136,16
+Pensacola,Gulf Coast,Small,2024-06-01,137,16
+Pensacola,Gulf Coast,Small,2024-07-01,135,15
+Pensacola,Gulf Coast,Small,2024-08-01,139,15
+Pensacola,Gulf Coast,Small,2024-09-01,137,16
+Pensacola,Gulf Coast,Small,2024-10-01,142,16
+Pensacola,Gulf Coast,Small,2024-11-01,139,16
+Pensacola,Gulf Coast,Small,2024-12-01,139,17
+Pensacola,Gulf Coast,Small,2025-01-01,136,18
+Pensacola,Gulf Coast,Small,2025-02-01,143,19
+Pensacola,Gulf Coast,Small,2025-03-01,137,18
+Pensacola,Gulf Coast,Small,2025-04-01,143,18
+Pensacola,Gulf Coast,Small,2025-05-01,142,18
+Pensacola,Gulf Coast,Small,2025-06-01,144,18
+Pensacola,Gulf Coast,Small,2025-07-01,142,16
+Pensacola,Gulf Coast,Small,2025-08-01,147,16
+Pensacola,Gulf Coast,Small,2025-09-01,143,16
+Pensacola,Gulf Coast,Small,2025-10-01,133,14
+Pensacola,Gulf Coast,Small,2025-11-01,134,14
+Pensacola,Gulf Coast,Small,2025-12-31,131,14
+Pensacola,Gulf Coast,Small,2026-01-01,127,13
+Pensacola,Gulf Coast,Small,2026-02-01,124,10
+Pensacola,Gulf Coast,Small,2026-03-01,125,11
+Pensacola,Gulf Coast,Small,2026-04-01,124,11
+Pensacola,Gulf Coast,Small,2026-05-01,122,12
+Pensacola,Gulf Coast,Small,2026-06-01,122,12
+Pensacola,Gulf Coast,Small,2026-07-01,128,13
+Pensacola,Gulf Coast,Small,2026-08-01,126,13
+Pensacola,Gulf Coast,Small,2026-09-01,126,13
+Pensacola,Gulf Coast,Small,2026-10-01,127,13
+Pensacola,Gulf Coast,Small,2026-11-01,130,12
+Pensacola,Gulf Coast,Small,2026-12-01,132,12
+Philadelphia,North Atlantic,Large,2024-01-01,349,40
+Philadelphia,North Atlantic,Large,2024-02-01,384,43
+Philadelphia,North Atlantic,Large,2024-03-01,395,50
+Philadelphia,North Atlantic,Large,2024-04-01,390,49
+Philadelphia,North Atlantic,Large,2024-05-01,384,48
+Philadelphia,North Atlantic,Large,2024-06-01,381,51
+Philadelphia,North Atlantic,Large,2024-07-01,375,51
+Philadelphia,North Atlantic,Large,2024-08-01,367,50
+Philadelphia,North Atlantic,Large,2024-09-01,375,51
+Philadelphia,North Atlantic,Large,2024-10-01,386,51
+Philadelphia,North Atlantic,Large,2024-11-01,385,54
+Philadelphia,North Atlantic,Large,2024-12-01,375,53
+Philadelphia,North Atlantic,Large,2025-01-01,375,53
+Philadelphia,North Atlantic,Large,2025-02-01,378,51
+Philadelphia,North Atlantic,Large,2025-03-01,372,51
+Philadelphia,North Atlantic,Large,2025-04-01,380,51
+Philadelphia,North Atlantic,Large,2025-05-01,386,52
+Philadelphia,North Atlantic,Large,2025-06-01,381,51
+Philadelphia,North Atlantic,Large,2025-07-01,375,50
+Philadelphia,North Atlantic,Large,2025-08-01,371,49
+Philadelphia,North Atlantic,Large,2025-09-01,382,53
+Philadelphia,North Atlantic,Large,2025-10-01,385,54
+Philadelphia,North Atlantic,Large,2025-11-01,382,52
+Philadelphia,North Atlantic,Large,2025-12-31,374,51
+Philadelphia,North Atlantic,Large,2026-01-01,351,46
+Philadelphia,North Atlantic,Large,2026-02-01,362,49
+Philadelphia,North Atlantic,Large,2026-03-01,375,52
+Philadelphia,North Atlantic,Large,2026-04-01,375,52
+Philadelphia,North Atlantic,Large,2026-05-01,376,51
+Philadelphia,North Atlantic,Large,2026-06-01,377,51
+Philadelphia,North Atlantic,Large,2026-07-01,382,52
+Philadelphia,North Atlantic,Large,2026-08-01,375,51
+Philadelphia,North Atlantic,Large,2026-09-01,381,52
+Philadelphia,North Atlantic,Large,2026-10-01,378,52
+Philadelphia,North Atlantic,Large,2026-11-01,380,53
+Philadelphia,North Atlantic,Large,2026-12-01,377,50
+Phoenix,Southwest,Medium,2024-01-01,166,24
+Phoenix,Southwest,Medium,2024-02-01,181,26
+Phoenix,Southwest,Medium,2024-03-01,198,30
+Phoenix,Southwest,Medium,2024-04-01,197,30
+Phoenix,Southwest,Medium,2024-05-01,194,28
+Phoenix,Southwest,Medium,2024-06-01,196,28
+Phoenix,Southwest,Medium,2024-07-01,199,28
+Phoenix,Southwest,Medium,2024-08-01,198,29
+Phoenix,Southwest,Medium,2024-09-01,199,28
+Phoenix,Southwest,Medium,2024-10-01,202,28
+Phoenix,Southwest,Medium,2024-11-01,200,27
+Phoenix,Southwest,Medium,2024-12-01,201,26
+Phoenix,Southwest,Medium,2025-01-01,197,26
+Phoenix,Southwest,Medium,2025-02-01,204,26
+Phoenix,Southwest,Medium,2025-03-01,194,27
+Phoenix,Southwest,Medium,2025-04-01,195,28
+Phoenix,Southwest,Medium,2025-05-01,191,27
+Phoenix,Southwest,Medium,2025-06-01,191,28
+Phoenix,Southwest,Medium,2025-07-01,192,28
+Phoenix,Southwest,Medium,2025-08-01,195,29
+Phoenix,Southwest,Medium,2025-09-01,214,33
+Phoenix,Southwest,Medium,2025-10-01,218,32
+Phoenix,Southwest,Medium,2025-11-01,226,30
+Phoenix,Southwest,Medium,2025-12-31,227,30
+Phoenix,Southwest,Medium,2026-01-01,201,26
+Phoenix,Southwest,Medium,2026-02-01,215,28
+Phoenix,Southwest,Medium,2026-03-01,221,30
+Phoenix,Southwest,Medium,2026-04-01,220,30
+Phoenix,Southwest,Medium,2026-05-01,224,29
+Phoenix,Southwest,Medium,2026-06-01,223,29
+Phoenix,Southwest,Medium,2026-07-01,225,29
+Phoenix,Southwest,Medium,2026-08-01,222,28
+Phoenix,Southwest,Medium,2026-09-01,218,28
+Phoenix,Southwest,Medium,2026-10-01,213,26
+Phoenix,Southwest,Medium,2026-11-01,205,27
+Phoenix,Southwest,Medium,2026-12-01,206,28
+Pikes Peak,Rocky Mountain,Large,2024-01-01,382,45
+Pikes Peak,Rocky Mountain,Large,2024-02-01,470,57
+Pikes Peak,Rocky Mountain,Large,2024-03-01,492,67
+Pikes Peak,Rocky Mountain,Large,2024-04-01,497,69
+Pikes Peak,Rocky Mountain,Large,2024-05-01,488,67
+Pikes Peak,Rocky Mountain,Large,2024-06-01,474,68
+Pikes Peak,Rocky Mountain,Large,2024-07-01,468,68
+Pikes Peak,Rocky Mountain,Large,2024-08-01,466,68
+Pikes Peak,Rocky Mountain,Large,2024-09-01,479,70
+Pikes Peak,Rocky Mountain,Large,2024-10-01,478,69
+Pikes Peak,Rocky Mountain,Large,2024-11-01,471,69
+Pikes Peak,Rocky Mountain,Large,2024-12-01,466,67
+Pikes Peak,Rocky Mountain,Large,2025-01-01,455,67
+Pikes Peak,Rocky Mountain,Large,2025-02-01,468,66
+Pikes Peak,Rocky Mountain,Large,2025-03-01,420,62
+Pikes Peak,Rocky Mountain,Large,2025-04-01,430,64
+Pikes Peak,Rocky Mountain,Large,2025-05-01,420,62
+Pikes Peak,Rocky Mountain,Large,2025-06-01,424,62
+Pikes Peak,Rocky Mountain,Large,2025-07-01,424,61
+Pikes Peak,Rocky Mountain,Large,2025-08-01,450,64
+Pikes Peak,Rocky Mountain,Large,2025-09-01,455,63
+Pikes Peak,Rocky Mountain,Large,2025-10-01,458,63
+Pikes Peak,Rocky Mountain,Large,2025-11-01,460,63
+Pikes Peak,Rocky Mountain,Large,2025-12-31,452,60
+Pikes Peak,Rocky Mountain,Large,2026-01-01,419,55
+Pikes Peak,Rocky Mountain,Large,2026-02-01,440,58
+Pikes Peak,Rocky Mountain,Large,2026-03-01,439,58
+Pikes Peak,Rocky Mountain,Large,2026-04-01,433,58
+Pikes Peak,Rocky Mountain,Large,2026-05-01,428,55
+Pikes Peak,Rocky Mountain,Large,2026-06-01,423,54
+Pikes Peak,Rocky Mountain,Large,2026-07-01,438,54
+Pikes Peak,Rocky Mountain,Large,2026-08-01,431,52
+Pikes Peak,Rocky Mountain,Large,2026-09-01,431,52
+Pikes Peak,Rocky Mountain,Large,2026-10-01,427,51
+Pikes Peak,Rocky Mountain,Large,2026-11-01,416,51
+Pikes Peak,Rocky Mountain,Large,2026-12-01,412,51
+Piscataqua,Northeast,Medium,2024-01-01,164,25
+Piscataqua,Northeast,Medium,2024-02-01,181,27
+Piscataqua,Northeast,Medium,2024-03-01,174,30
+Piscataqua,Northeast,Medium,2024-04-01,170,30
+Piscataqua,Northeast,Medium,2024-05-01,169,31
+Piscataqua,Northeast,Medium,2024-06-01,167,31
+Piscataqua,Northeast,Medium,2024-07-01,162,30
+Piscataqua,Northeast,Medium,2024-08-01,174,31
+Piscataqua,Northeast,Medium,2024-09-01,173,31
+Piscataqua,Northeast,Medium,2024-10-01,168,31
+Piscataqua,Northeast,Medium,2024-11-01,167,31
+Piscataqua,Northeast,Medium,2024-12-01,164,30
+Piscataqua,Northeast,Medium,2025-01-01,166,30
+Piscataqua,Northeast,Medium,2025-02-01,173,31
+Piscataqua,Northeast,Medium,2025-03-01,172,31
+Piscataqua,Northeast,Medium,2025-04-01,175,31
+Piscataqua,Northeast,Medium,2025-05-01,172,29
+Piscataqua,Northeast,Medium,2025-06-01,174,29
+Piscataqua,Northeast,Medium,2025-07-01,169,28
+Piscataqua,Northeast,Medium,2025-08-01,175,28
+Piscataqua,Northeast,Medium,2025-09-01,182,30
+Piscataqua,Northeast,Medium,2025-10-01,175,30
+Piscataqua,Northeast,Medium,2025-11-01,174,29
+Piscataqua,Northeast,Medium,2025-12-31,169,27
+Piscataqua,Northeast,Medium,2026-01-01,157,24
+Piscataqua,Northeast,Medium,2026-02-01,154,26
+Piscataqua,Northeast,Medium,2026-03-01,162,28
+Piscataqua,Northeast,Medium,2026-04-01,169,28
+Piscataqua,Northeast,Medium,2026-05-01,166,30
+Piscataqua,Northeast,Medium,2026-06-01,162,29
+Piscataqua,Northeast,Medium,2026-07-01,160,28
+Piscataqua,Northeast,Medium,2026-08-01,161,28
+Piscataqua,Northeast,Medium,2026-09-01,167,28
+Piscataqua,Northeast,Medium,2026-10-01,165,27
+Piscataqua,Northeast,Medium,2026-11-01,164,27
+Piscataqua,Northeast,Medium,2026-12-01,163,27
+Pittsburgh,Ohio Valley,Medium,2024-01-01,185,21
+Pittsburgh,Ohio Valley,Medium,2024-02-01,198,20
+Pittsburgh,Ohio Valley,Medium,2024-03-01,207,25
+Pittsburgh,Ohio Valley,Medium,2024-04-01,209,26
+Pittsburgh,Ohio Valley,Medium,2024-05-01,209,25
+Pittsburgh,Ohio Valley,Medium,2024-06-01,206,26
+Pittsburgh,Ohio Valley,Medium,2024-07-01,208,26
+Pittsburgh,Ohio Valley,Medium,2024-08-01,207,25
+Pittsburgh,Ohio Valley,Medium,2024-09-01,201,25
+Pittsburgh,Ohio Valley,Medium,2024-10-01,205,26
+Pittsburgh,Ohio Valley,Medium,2024-11-01,210,27
+Pittsburgh,Ohio Valley,Medium,2024-12-01,212,28
+Pittsburgh,Ohio Valley,Medium,2025-01-01,210,28
+Pittsburgh,Ohio Valley,Medium,2025-02-01,211,27
+Pittsburgh,Ohio Valley,Medium,2025-03-01,204,27
+Pittsburgh,Ohio Valley,Medium,2025-04-01,218,27
+Pittsburgh,Ohio Valley,Medium,2025-05-01,205,25
+Pittsburgh,Ohio Valley,Medium,2025-06-01,204,25
+Pittsburgh,Ohio Valley,Medium,2025-07-01,204,26
+Pittsburgh,Ohio Valley,Medium,2025-08-01,205,27
+Pittsburgh,Ohio Valley,Medium,2025-09-01,211,28
+Pittsburgh,Ohio Valley,Medium,2025-10-01,203,27
+Pittsburgh,Ohio Valley,Medium,2025-11-01,205,27
+Pittsburgh,Ohio Valley,Medium,2025-12-31,204,27
+Pittsburgh,Ohio Valley,Medium,2026-01-01,192,26
+Pittsburgh,Ohio Valley,Medium,2026-02-01,189,25
+Pittsburgh,Ohio Valley,Medium,2026-03-01,192,25
+Pittsburgh,Ohio Valley,Medium,2026-04-01,190,25
+Pittsburgh,Ohio Valley,Medium,2026-05-01,190,25
+Pittsburgh,Ohio Valley,Medium,2026-06-01,188,25
+Pittsburgh,Ohio Valley,Medium,2026-07-01,188,25
+Pittsburgh,Ohio Valley,Medium,2026-08-01,187,24
+Pittsburgh,Ohio Valley,Medium,2026-09-01,184,23
+Pittsburgh,Ohio Valley,Medium,2026-10-01,170,21
+Pittsburgh,Ohio Valley,Medium,2026-11-01,168,22
+Pittsburgh,Ohio Valley,Medium,2026-12-01,169,22
+Portland,Northern Tier,Medium,2024-01-01,152,17
+Portland,Northern Tier,Medium,2024-02-01,170,19
+Portland,Northern Tier,Medium,2024-03-01,176,23
+Portland,Northern Tier,Medium,2024-04-01,180,24
+Portland,Northern Tier,Medium,2024-05-01,181,23
+Portland,Northern Tier,Medium,2024-06-01,176,23
+Portland,Northern Tier,Medium,2024-07-01,175,23
+Portland,Northern Tier,Medium,2024-08-01,170,23
+Portland,Northern Tier,Medium,2024-09-01,175,23
+Portland,Northern Tier,Medium,2024-10-01,177,23
+Portland,Northern Tier,Medium,2024-11-01,180,23
+Portland,Northern Tier,Medium,2024-12-01,181,22
+Portland,Northern Tier,Medium,2025-01-01,177,22
+Portland,Northern Tier,Medium,2025-02-01,174,22
+Portland,Northern Tier,Medium,2025-03-01,174,23
+Portland,Northern Tier,Medium,2025-04-01,183,25
+Portland,Northern Tier,Medium,2025-05-01,172,23
+Portland,Northern Tier,Medium,2025-06-01,177,24
+Portland,Northern Tier,Medium,2025-07-01,179,25
+Portland,Northern Tier,Medium,2025-08-01,180,26
+Portland,Northern Tier,Medium,2025-09-01,186,27
+Portland,Northern Tier,Medium,2025-10-01,189,28
+Portland,Northern Tier,Medium,2025-11-01,195,29
+Portland,Northern Tier,Medium,2025-12-31,197,26
+Portland,Northern Tier,Medium,2026-01-01,174,20
+Portland,Northern Tier,Medium,2026-02-01,182,22
+Portland,Northern Tier,Medium,2026-03-01,197,27
+Portland,Northern Tier,Medium,2026-04-01,207,27
+Portland,Northern Tier,Medium,2026-05-01,211,27
+Portland,Northern Tier,Medium,2026-06-01,213,26
+Portland,Northern Tier,Medium,2026-07-01,214,26
+Portland,Northern Tier,Medium,2026-08-01,215,24
+Portland,Northern Tier,Medium,2026-09-01,211,23
+Portland,Northern Tier,Medium,2026-10-01,213,25
+Portland,Northern Tier,Medium,2026-11-01,213,25
+Portland,Northern Tier,Medium,2026-12-01,214,25
+Rhein-Main,Europe,Medium,2024-01-01,166,16
+Rhein-Main,Europe,Medium,2024-02-01,197,24
+Rhein-Main,Europe,Medium,2024-03-01,204,29
+Rhein-Main,Europe,Medium,2024-04-01,205,31
+Rhein-Main,Europe,Medium,2024-05-01,205,31
+Rhein-Main,Europe,Medium,2024-06-01,211,32
+Rhein-Main,Europe,Medium,2024-07-01,206,31
+Rhein-Main,Europe,Medium,2024-08-01,213,32
+Rhein-Main,Europe,Medium,2024-09-01,205,31
+Rhein-Main,Europe,Medium,2024-10-01,209,32
+Rhein-Main,Europe,Medium,2024-11-01,207,31
+Rhein-Main,Europe,Medium,2024-12-01,198,30
+Rhein-Main,Europe,Medium,2025-01-01,199,30
+Rhein-Main,Europe,Medium,2025-02-01,197,31
+Rhein-Main,Europe,Medium,2025-03-01,190,30
+Rhein-Main,Europe,Medium,2025-04-01,191,31
+Rhein-Main,Europe,Medium,2025-05-01,184,29
+Rhein-Main,Europe,Medium,2025-06-01,186,30
+Rhein-Main,Europe,Medium,2025-07-01,192,31
+Rhein-Main,Europe,Medium,2025-08-01,192,31
+Rhein-Main,Europe,Medium,2025-09-01,189,31
+Rhein-Main,Europe,Medium,2025-10-01,189,33
+Rhein-Main,Europe,Medium,2025-11-01,188,33
+Rhein-Main,Europe,Medium,2025-12-31,188,33
+Rhein-Main,Europe,Medium,2026-01-01,170,28
+Rhein-Main,Europe,Medium,2026-02-01,187,32
+Rhein-Main,Europe,Medium,2026-03-01,204,34
+Rhein-Main,Europe,Medium,2026-04-01,203,34
+Rhein-Main,Europe,Medium,2026-05-01,202,35
+Rhein-Main,Europe,Medium,2026-06-01,200,35
+Rhein-Main,Europe,Medium,2026-07-01,194,35
+Rhein-Main,Europe,Medium,2026-08-01,196,36
+Rhein-Main,Europe,Medium,2026-09-01,199,37
+Rhein-Main,Europe,Medium,2026-10-01,206,38
+Rhein-Main,Europe,Medium,2026-11-01,203,38
+Rhein-Main,Europe,Medium,2026-12-01,198,38
+Robins AFB,Southeast,Small,2024-01-01,66,8
+Robins AFB,Southeast,Small,2024-02-01,84,11
+Robins AFB,Southeast,Small,2024-03-01,86,12
+Robins AFB,Southeast,Small,2024-04-01,85,12
+Robins AFB,Southeast,Small,2024-05-01,85,12
+Robins AFB,Southeast,Small,2024-06-01,81,12
+Robins AFB,Southeast,Small,2024-07-01,79,11
+Robins AFB,Southeast,Small,2024-08-01,81,11
+Robins AFB,Southeast,Small,2024-09-01,86,11
+Robins AFB,Southeast,Small,2024-10-01,89,12
+Robins AFB,Southeast,Small,2024-11-01,90,12
+Robins AFB,Southeast,Small,2024-12-01,89,13
+Robins AFB,Southeast,Small,2025-01-01,84,11
+Robins AFB,Southeast,Small,2025-02-01,84,12
+Robins AFB,Southeast,Small,2025-03-01,88,12
+Robins AFB,Southeast,Small,2025-04-01,88,12
+Robins AFB,Southeast,Small,2025-05-01,86,11
+Robins AFB,Southeast,Small,2025-06-01,82,10
+Robins AFB,Southeast,Small,2025-07-01,82,10
+Robins AFB,Southeast,Small,2025-08-01,82,10
+Robins AFB,Southeast,Small,2025-09-01,82,10
+Robins AFB,Southeast,Small,2025-10-01,78,10
+Robins AFB,Southeast,Small,2025-11-01,76,10
+Robins AFB,Southeast,Small,2025-12-31,74,8
+Robins AFB,Southeast,Small,2026-01-01,65,7
+Robins AFB,Southeast,Small,2026-02-01,58,6
+Robins AFB,Southeast,Small,2026-03-01,63,7
+Robins AFB,Southeast,Small,2026-04-01,66,7
+Robins AFB,Southeast,Small,2026-05-01,65,7
+Robins AFB,Southeast,Small,2026-06-01,66,8
+Robins AFB,Southeast,Small,2026-07-01,68,8
+Robins AFB,Southeast,Small,2026-08-01,67,8
+Robins AFB,Southeast,Small,2026-09-01,68,8
+Robins AFB,Southeast,Small,2026-10-01,69,8
+Robins AFB,Southeast,Small,2026-11-01,69,8
+Robins AFB,Southeast,Small,2026-12-01,67,7
+Rock Island,Lakes,Medium,2024-01-01,189,25
+Rock Island,Lakes,Medium,2024-02-01,216,31
+Rock Island,Lakes,Medium,2024-03-01,208,33
+Rock Island,Lakes,Medium,2024-04-01,207,33
+Rock Island,Lakes,Medium,2024-05-01,207,34
+Rock Island,Lakes,Medium,2024-06-01,200,30
+Rock Island,Lakes,Medium,2024-07-01,192,30
+Rock Island,Lakes,Medium,2024-08-01,191,30
+Rock Island,Lakes,Medium,2024-09-01,192,30
+Rock Island,Lakes,Medium,2024-10-01,195,30
+Rock Island,Lakes,Medium,2024-11-01,194,30
+Rock Island,Lakes,Medium,2024-12-01,195,30
+Rock Island,Lakes,Medium,2025-01-01,192,30
+Rock Island,Lakes,Medium,2025-02-01,193,30
+Rock Island,Lakes,Medium,2025-03-01,178,27
+Rock Island,Lakes,Medium,2025-04-01,177,29
+Rock Island,Lakes,Medium,2025-05-01,179,30
+Rock Island,Lakes,Medium,2025-06-01,178,30
+Rock Island,Lakes,Medium,2025-07-01,174,30
+Rock Island,Lakes,Medium,2025-08-01,173,30
+Rock Island,Lakes,Medium,2025-09-01,171,30
+Rock Island,Lakes,Medium,2025-10-01,175,32
+Rock Island,Lakes,Medium,2025-11-01,174,32
+Rock Island,Lakes,Medium,2025-12-31,176,29
+Rock Island,Lakes,Medium,2026-01-01,151,25
+Rock Island,Lakes,Medium,2026-02-01,157,28
+Rock Island,Lakes,Medium,2026-03-01,162,30
+Rock Island,Lakes,Medium,2026-04-01,167,30
+Rock Island,Lakes,Medium,2026-05-01,167,30
+Rock Island,Lakes,Medium,2026-06-01,168,30
+Rock Island,Lakes,Medium,2026-07-01,170,29
+Rock Island,Lakes,Medium,2026-08-01,172,30
+Rock Island,Lakes,Medium,2026-09-01,179,29
+Rock Island,Lakes,Medium,2026-10-01,177,28
+Rock Island,Lakes,Medium,2026-11-01,172,28
+Rock Island,Lakes,Medium,2026-12-01,170,29
+Sacramento,California,Large,2024-01-01,307,46
+Sacramento,California,Large,2024-02-01,357,55
+Sacramento,California,Large,2024-03-01,362,63
+Sacramento,California,Large,2024-04-01,362,64
+Sacramento,California,Large,2024-05-01,358,63
+Sacramento,California,Large,2024-06-01,357,64
+Sacramento,California,Large,2024-07-01,364,63
+Sacramento,California,Large,2024-08-01,362,64
+Sacramento,California,Large,2024-09-01,372,69
+Sacramento,California,Large,2024-10-01,371,69
+Sacramento,California,Large,2024-11-01,376,69
+Sacramento,California,Large,2024-12-01,380,71
+Sacramento,California,Large,2025-01-01,370,68
+Sacramento,California,Large,2025-02-01,377,69
+Sacramento,California,Large,2025-03-01,363,69
+Sacramento,California,Large,2025-04-01,377,68
+Sacramento,California,Large,2025-05-01,360,64
+Sacramento,California,Large,2025-06-01,380,66
+Sacramento,California,Large,2025-07-01,379,66
+Sacramento,California,Large,2025-08-01,388,68
+Sacramento,California,Large,2025-09-01,403,70
+Sacramento,California,Large,2025-10-01,400,69
+Sacramento,California,Large,2025-11-01,405,69
+Sacramento,California,Large,2025-12-31,404,68
+Sacramento,California,Large,2026-01-01,371,61
+Sacramento,California,Large,2026-02-01,398,65
+Sacramento,California,Large,2026-03-01,406,66
+Sacramento,California,Large,2026-04-01,406,66
+Sacramento,California,Large,2026-05-01,407,66
+Sacramento,California,Large,2026-06-01,404,67
+Sacramento,California,Large,2026-07-01,404,67
+Sacramento,California,Large,2026-08-01,401,64
+Sacramento,California,Large,2026-09-01,406,64
+Sacramento,California,Large,2026-10-01,406,64
+Sacramento,California,Large,2026-11-01,401,63
+Sacramento,California,Large,2026-12-01,399,62
+San Antonio,Texas,Large,2024-01-01,814,87
+San Antonio,Texas,Large,2024-02-01,914,98
+San Antonio,Texas,Large,2024-03-01,925,110
+San Antonio,Texas,Large,2024-04-01,938,111
+San Antonio,Texas,Large,2024-05-01,910,112
+San Antonio,Texas,Large,2024-06-01,908,112
+San Antonio,Texas,Large,2024-07-01,899,112
+San Antonio,Texas,Large,2024-08-01,893,111
+San Antonio,Texas,Large,2024-09-01,909,114
+San Antonio,Texas,Large,2024-10-01,899,113
+San Antonio,Texas,Large,2024-11-01,889,112
+San Antonio,Texas,Large,2024-12-01,881,108
+San Antonio,Texas,Large,2025-01-01,847,105
+San Antonio,Texas,Large,2025-02-01,861,103
+San Antonio,Texas,Large,2025-03-01,814,104
+San Antonio,Texas,Large,2025-04-01,839,111
+San Antonio,Texas,Large,2025-05-01,817,108
+San Antonio,Texas,Large,2025-06-01,817,108
+San Antonio,Texas,Large,2025-07-01,806,102
+San Antonio,Texas,Large,2025-08-01,807,101
+San Antonio,Texas,Large,2025-09-01,812,103
+San Antonio,Texas,Large,2025-10-01,777,98
+San Antonio,Texas,Large,2025-11-01,779,97
+San Antonio,Texas,Large,2025-12-31,764,92
+San Antonio,Texas,Large,2026-01-01,683,82
+San Antonio,Texas,Large,2026-02-01,707,83
+San Antonio,Texas,Large,2026-03-01,750,89
+San Antonio,Texas,Large,2026-04-01,762,89
+San Antonio,Texas,Large,2026-05-01,748,84
+San Antonio,Texas,Large,2026-06-01,755,85
+San Antonio,Texas,Large,2026-07-01,751,85
+San Antonio,Texas,Large,2026-08-01,749,84
+San Antonio,Texas,Large,2026-09-01,760,87
+San Antonio,Texas,Large,2026-10-01,753,86
+San Antonio,Texas,Large,2026-11-01,740,87
+San Antonio,Texas,Large,2026-12-01,727,86
+San Diego,California,Large,2024-01-01,483,68
+San Diego,California,Large,2024-02-01,556,82
+San Diego,California,Large,2024-03-01,563,95
+San Diego,California,Large,2024-04-01,569,96
+San Diego,California,Large,2024-05-01,570,95
+San Diego,California,Large,2024-06-01,572,96
+San Diego,California,Large,2024-07-01,566,93
+San Diego,California,Large,2024-08-01,576,98
+San Diego,California,Large,2024-09-01,593,98
+San Diego,California,Large,2024-10-01,588,99
+San Diego,California,Large,2024-11-01,591,101
+San Diego,California,Large,2024-12-01,598,102
+San Diego,California,Large,2025-01-01,585,96
+San Diego,California,Large,2025-02-01,610,97
+San Diego,California,Large,2025-03-01,591,97
+San Diego,California,Large,2025-04-01,603,98
+San Diego,California,Large,2025-05-01,606,98
+San Diego,California,Large,2025-06-01,615,97
+San Diego,California,Large,2025-07-01,603,93
+San Diego,California,Large,2025-08-01,599,90
+San Diego,California,Large,2025-09-01,608,89
+San Diego,California,Large,2025-10-01,624,89
+San Diego,California,Large,2025-11-01,617,87
+San Diego,California,Large,2025-12-31,609,84
+San Diego,California,Large,2026-01-01,592,78
+San Diego,California,Large,2026-02-01,600,78
+San Diego,California,Large,2026-03-01,604,79
+San Diego,California,Large,2026-04-01,600,79
+San Diego,California,Large,2026-05-01,589,74
+San Diego,California,Large,2026-06-01,582,72
+San Diego,California,Large,2026-07-01,581,73
+San Diego,California,Large,2026-08-01,577,71
+San Diego,California,Large,2026-09-01,582,70
+San Diego,California,Large,2026-10-01,576,69
+San Diego,California,Large,2026-11-01,565,67
+San Diego,California,Large,2026-12-01,562,66
+San Francisco,California,Medium,2024-01-01,202,22
+San Francisco,California,Medium,2024-02-01,218,22
+San Francisco,California,Medium,2024-03-01,212,24
+San Francisco,California,Medium,2024-04-01,215,23
+San Francisco,California,Medium,2024-05-01,219,24
+San Francisco,California,Medium,2024-06-01,220,23
+San Francisco,California,Medium,2024-07-01,217,22
+San Francisco,California,Medium,2024-08-01,219,21
+San Francisco,California,Medium,2024-09-01,224,25
+San Francisco,California,Medium,2024-10-01,224,25
+San Francisco,California,Medium,2024-11-01,224,24
+San Francisco,California,Medium,2024-12-01,226,25
+San Francisco,California,Medium,2025-01-01,218,23
+San Francisco,California,Medium,2025-02-01,218,22
+San Francisco,California,Medium,2025-03-01,213,23
+San Francisco,California,Medium,2025-04-01,216,23
+San Francisco,California,Medium,2025-05-01,213,23
+San Francisco,California,Medium,2025-06-01,217,23
+San Francisco,California,Medium,2025-07-01,212,21
+San Francisco,California,Medium,2025-08-01,215,21
+San Francisco,California,Medium,2025-09-01,220,21
+San Francisco,California,Medium,2025-10-01,215,19
+San Francisco,California,Medium,2025-11-01,215,17
+San Francisco,California,Medium,2025-12-31,214,15
+San Francisco,California,Medium,2026-01-01,205,11
+San Francisco,California,Medium,2026-02-01,219,15
+San Francisco,California,Medium,2026-03-01,218,16
+San Francisco,California,Medium,2026-04-01,218,16
+San Francisco,California,Medium,2026-05-01,219,16
+San Francisco,California,Medium,2026-06-01,220,16
+San Francisco,California,Medium,2026-07-01,217,16
+San Francisco,California,Medium,2026-08-01,218,16
+San Francisco,California,Medium,2026-09-01,217,16
+San Francisco,California,Medium,2026-10-01,220,17
+San Francisco,California,Medium,2026-11-01,217,17
+San Francisco,California,Medium,2026-12-01,218,17
+Savannah,Carolinas,Large,2024-01-01,367,62
+Savannah,Carolinas,Large,2024-02-01,433,73
+Savannah,Carolinas,Large,2024-03-01,452,81
+Savannah,Carolinas,Large,2024-04-01,455,82
+Savannah,Carolinas,Large,2024-05-01,450,81
+Savannah,Carolinas,Large,2024-06-01,447,79
+Savannah,Carolinas,Large,2024-07-01,445,78
+Savannah,Carolinas,Large,2024-08-01,436,76
+Savannah,Carolinas,Large,2024-09-01,431,74
+Savannah,Carolinas,Large,2024-10-01,429,74
+Savannah,Carolinas,Large,2024-11-01,431,74
+Savannah,Carolinas,Large,2024-12-01,438,74
+Savannah,Carolinas,Large,2025-01-01,427,70
+Savannah,Carolinas,Large,2025-02-01,421,72
+Savannah,Carolinas,Large,2025-03-01,417,71
+Savannah,Carolinas,Large,2025-04-01,426,73
+Savannah,Carolinas,Large,2025-05-01,423,71
+Savannah,Carolinas,Large,2025-06-01,429,71
+Savannah,Carolinas,Large,2025-07-01,429,70
+Savannah,Carolinas,Large,2025-08-01,421,69
+Savannah,Carolinas,Large,2025-09-01,419,68
+Savannah,Carolinas,Large,2025-10-01,418,68
+Savannah,Carolinas,Large,2025-11-01,422,68
+Savannah,Carolinas,Large,2025-12-31,424,68
+Savannah,Carolinas,Large,2026-01-01,398,65
+Savannah,Carolinas,Large,2026-02-01,407,68
+Savannah,Carolinas,Large,2026-03-01,403,65
+Savannah,Carolinas,Large,2026-04-01,410,65
+Savannah,Carolinas,Large,2026-05-01,402,66
+Savannah,Carolinas,Large,2026-06-01,403,66
+Savannah,Carolinas,Large,2026-07-01,402,64
+Savannah,Carolinas,Large,2026-08-01,402,65
+Savannah,Carolinas,Large,2026-09-01,397,65
+Savannah,Carolinas,Large,2026-10-01,402,65
+Savannah,Carolinas,Large,2026-11-01,407,67
+Savannah,Carolinas,Large,2026-12-01,411,67
+Scott Field,Missouri River,Medium,2024-01-01,152,17
+Scott Field,Missouri River,Medium,2024-02-01,181,22
+Scott Field,Missouri River,Medium,2024-03-01,179,24
+Scott Field,Missouri River,Medium,2024-04-01,181,24
+Scott Field,Missouri River,Medium,2024-05-01,182,24
+Scott Field,Missouri River,Medium,2024-06-01,176,23
+Scott Field,Missouri River,Medium,2024-07-01,168,23
+Scott Field,Missouri River,Medium,2024-08-01,166,22
+Scott Field,Missouri River,Medium,2024-09-01,169,23
+Scott Field,Missouri River,Medium,2024-10-01,170,23
+Scott Field,Missouri River,Medium,2024-11-01,170,23
+Scott Field,Missouri River,Medium,2024-12-01,168,23
+Scott Field,Missouri River,Medium,2025-01-01,169,23
+Scott Field,Missouri River,Medium,2025-02-01,172,24
+Scott Field,Missouri River,Medium,2025-03-01,166,24
+Scott Field,Missouri River,Medium,2025-04-01,167,24
+Scott Field,Missouri River,Medium,2025-05-01,164,23
+Scott Field,Missouri River,Medium,2025-06-01,159,22
+Scott Field,Missouri River,Medium,2025-07-01,157,22
+Scott Field,Missouri River,Medium,2025-08-01,158,23
+Scott Field,Missouri River,Medium,2025-09-01,158,24
+Scott Field,Missouri River,Medium,2025-10-01,154,24
+Scott Field,Missouri River,Medium,2025-11-01,153,24
+Scott Field,Missouri River,Medium,2025-12-31,152,23
+Scott Field,Missouri River,Medium,2026-01-01,137,21
+Scott Field,Missouri River,Medium,2026-02-01,140,22
+Scott Field,Missouri River,Medium,2026-03-01,143,23
+Scott Field,Missouri River,Medium,2026-04-01,145,23
+Scott Field,Missouri River,Medium,2026-05-01,135,22
+Scott Field,Missouri River,Medium,2026-06-01,133,22
+Scott Field,Missouri River,Medium,2026-07-01,130,22
+Scott Field,Missouri River,Medium,2026-08-01,131,22
+Scott Field,Missouri River,Medium,2026-09-01,130,21
+Scott Field,Missouri River,Medium,2026-10-01,131,21
+Scott Field,Missouri River,Medium,2026-11-01,130,20
+Scott Field,Missouri River,Medium,2026-12-01,132,21
+Seattle,Northern Tier,Large,2024-01-01,409,59
+Seattle,Northern Tier,Large,2024-02-01,443,64
+Seattle,Northern Tier,Large,2024-03-01,449,73
+Seattle,Northern Tier,Large,2024-04-01,451,73
+Seattle,Northern Tier,Large,2024-05-01,454,74
+Seattle,Northern Tier,Large,2024-06-01,456,74
+Seattle,Northern Tier,Large,2024-07-01,447,73
+Seattle,Northern Tier,Large,2024-08-01,450,72
+Seattle,Northern Tier,Large,2024-09-01,463,73
+Seattle,Northern Tier,Large,2024-10-01,474,72
+Seattle,Northern Tier,Large,2024-11-01,475,73
+Seattle,Northern Tier,Large,2024-12-01,466,71
+Seattle,Northern Tier,Large,2025-01-01,461,69
+Seattle,Northern Tier,Large,2025-02-01,458,70
+Seattle,Northern Tier,Large,2025-03-01,439,68
+Seattle,Northern Tier,Large,2025-04-01,460,71
+Seattle,Northern Tier,Large,2025-05-01,461,70
+Seattle,Northern Tier,Large,2025-06-01,467,68
+Seattle,Northern Tier,Large,2025-07-01,468,67
+Seattle,Northern Tier,Large,2025-08-01,459,66
+Seattle,Northern Tier,Large,2025-09-01,464,67
+Seattle,Northern Tier,Large,2025-10-01,469,68
+Seattle,Northern Tier,Large,2025-11-01,471,68
+Seattle,Northern Tier,Large,2025-12-31,460,64
+Seattle,Northern Tier,Large,2026-01-01,417,58
+Seattle,Northern Tier,Large,2026-02-01,446,62
+Seattle,Northern Tier,Large,2026-03-01,448,64
+Seattle,Northern Tier,Large,2026-04-01,460,64
+Seattle,Northern Tier,Large,2026-05-01,471,68
+Seattle,Northern Tier,Large,2026-06-01,472,66
+Seattle,Northern Tier,Large,2026-07-01,461,65
+Seattle,Northern Tier,Large,2026-08-01,456,63
+Seattle,Northern Tier,Large,2026-09-01,462,63
+Seattle,Northern Tier,Large,2026-10-01,464,65
+Seattle,Northern Tier,Large,2026-11-01,459,64
+Seattle,Northern Tier,Large,2026-12-01,456,64
+South Florida,Southeast,Small,2024-01-01,129,19
+South Florida,Southeast,Small,2024-02-01,146,22
+South Florida,Southeast,Small,2024-03-01,142,22
+South Florida,Southeast,Small,2024-04-01,138,22
+South Florida,Southeast,Small,2024-05-01,139,21
+South Florida,Southeast,Small,2024-06-01,132,19
+South Florida,Southeast,Small,2024-07-01,130,18
+South Florida,Southeast,Small,2024-08-01,131,18
+South Florida,Southeast,Small,2024-09-01,132,18
+South Florida,Southeast,Small,2024-10-01,134,19
+South Florida,Southeast,Small,2024-11-01,126,18
+South Florida,Southeast,Small,2024-12-01,130,19
+South Florida,Southeast,Small,2025-01-01,125,18
+South Florida,Southeast,Small,2025-02-01,127,18
+South Florida,Southeast,Small,2025-03-01,117,18
+South Florida,Southeast,Small,2025-04-01,118,19
+South Florida,Southeast,Small,2025-05-01,117,19
+South Florida,Southeast,Small,2025-06-01,119,20
+South Florida,Southeast,Small,2025-07-01,117,20
+South Florida,Southeast,Small,2025-08-01,118,20
+South Florida,Southeast,Small,2025-09-01,118,20
+South Florida,Southeast,Small,2025-10-01,117,20
+South Florida,Southeast,Small,2025-11-01,112,19
+South Florida,Southeast,Small,2025-12-31,83,11
+South Florida,Southeast,Small,2026-01-01,96,15
+South Florida,Southeast,Small,2026-02-01,106,15
+South Florida,Southeast,Small,2026-03-01,111,15
+South Florida,Southeast,Small,2026-04-01,118,15
+South Florida,Southeast,Small,2026-05-01,118,17
+South Florida,Southeast,Small,2026-06-01,119,16
+South Florida,Southeast,Small,2026-07-01,117,15
+South Florida,Southeast,Small,2026-08-01,122,14
+South Florida,Southeast,Small,2026-09-01,120,13
+South Florida,Southeast,Small,2026-10-01,127,15
+South Florida,Southeast,Small,2026-11-01,127,15
+South Florida,Southeast,Small,2026-12-01,125,15
+Southern Arizona,Southwest,Small,2024-01-01,61,5
+Southern Arizona,Southwest,Small,2024-02-01,70,7
+Southern Arizona,Southwest,Small,2024-03-01,73,9
+Southern Arizona,Southwest,Small,2024-04-01,70,9
+Southern Arizona,Southwest,Small,2024-05-01,61,8
+Southern Arizona,Southwest,Small,2024-06-01,61,8
+Southern Arizona,Southwest,Small,2024-07-01,60,8
+Southern Arizona,Southwest,Small,2024-08-01,60,8
+Southern Arizona,Southwest,Small,2024-09-01,60,8
+Southern Arizona,Southwest,Small,2024-10-01,60,8
+Southern Arizona,Southwest,Small,2024-11-01,59,8
+Southern Arizona,Southwest,Small,2024-12-01,58,8
+Southern Arizona,Southwest,Small,2025-01-01,55,8
+Southern Arizona,Southwest,Small,2025-02-01,57,8
+Southern Arizona,Southwest,Small,2025-03-01,54,8
+Southern Arizona,Southwest,Small,2025-04-01,53,8
+Southern Arizona,Southwest,Small,2025-05-01,51,8
+Southern Arizona,Southwest,Small,2025-06-01,56,8
+Southern Arizona,Southwest,Small,2025-07-01,59,8
+Southern Arizona,Southwest,Small,2025-08-01,74,9
+Southern Arizona,Southwest,Small,2025-09-01,76,9
+Southern Arizona,Southwest,Small,2025-10-01,81,9
+Southern Arizona,Southwest,Small,2025-11-01,85,11
+Southern Arizona,Southwest,Small,2025-12-31,97,9
+Southern Arizona,Southwest,Small,2026-01-01,80,10
+Southern Arizona,Southwest,Small,2026-02-01,84,11
+Southern Arizona,Southwest,Small,2026-03-01,86,11
+Southern Arizona,Southwest,Small,2026-04-01,85,11
+Southern Arizona,Southwest,Small,2026-05-01,83,10
+Southern Arizona,Southwest,Small,2026-06-01,86,11
+Southern Arizona,Southwest,Small,2026-07-01,86,11
+Southern Arizona,Southwest,Small,2026-08-01,86,11
+Southern Arizona,Southwest,Small,2026-09-01,85,11
+Southern Arizona,Southwest,Small,2026-10-01,81,11
+Southern Arizona,Southwest,Small,2026-11-01,84,11
+Southern Arizona,Southwest,Small,2026-12-01,84,11
+Space Coast,Southeast,Large,2024-01-01,291,42
+Space Coast,Southeast,Large,2024-02-01,335,50
+Space Coast,Southeast,Large,2024-03-01,341,58
+Space Coast,Southeast,Large,2024-04-01,353,60
+Space Coast,Southeast,Large,2024-05-01,363,60
+Space Coast,Southeast,Large,2024-06-01,362,59
+Space Coast,Southeast,Large,2024-07-01,362,60
+Space Coast,Southeast,Large,2024-08-01,359,59
+Space Coast,Southeast,Large,2024-09-01,361,59
+Space Coast,Southeast,Large,2024-10-01,362,60
+Space Coast,Southeast,Large,2024-11-01,364,59
+Space Coast,Southeast,Large,2024-12-01,358,57
+Space Coast,Southeast,Large,2025-01-01,342,54
+Space Coast,Southeast,Large,2025-02-01,359,57
+Space Coast,Southeast,Large,2025-03-01,358,56
+Space Coast,Southeast,Large,2025-04-01,358,57
+Space Coast,Southeast,Large,2025-05-01,354,57
+Space Coast,Southeast,Large,2025-06-01,340,54
+Space Coast,Southeast,Large,2025-07-01,334,54
+Space Coast,Southeast,Large,2025-08-01,328,54
+Space Coast,Southeast,Large,2025-09-01,329,55
+Space Coast,Southeast,Large,2025-10-01,326,54
+Space Coast,Southeast,Large,2025-11-01,337,55
+Space Coast,Southeast,Large,2025-12-31,333,53
+Space Coast,Southeast,Large,2026-01-01,305,47
+Space Coast,Southeast,Large,2026-02-01,317,48
+Space Coast,Southeast,Large,2026-03-01,339,53
+Space Coast,Southeast,Large,2026-04-01,341,53
+Space Coast,Southeast,Large,2026-05-01,332,49
+Space Coast,Southeast,Large,2026-06-01,330,48
+Space Coast,Southeast,Large,2026-07-01,323,47
+Space Coast,Southeast,Large,2026-08-01,320,48
+Space Coast,Southeast,Large,2026-09-01,319,49
+Space Coast,Southeast,Large,2026-10-01,329,52
+Space Coast,Southeast,Large,2026-11-01,331,52
+Space Coast,Southeast,Large,2026-12-01,330,52
+Spokane,Northern Tier,Small,2024-01-01,27,4
+Spokane,Northern Tier,Small,2024-02-01,35,4
+Spokane,Northern Tier,Small,2024-03-01,38,5
+Spokane,Northern Tier,Small,2024-04-01,37,5
+Spokane,Northern Tier,Small,2024-05-01,36,4
+Spokane,Northern Tier,Small,2024-06-01,38,4
+Spokane,Northern Tier,Small,2024-07-01,37,4
+Spokane,Northern Tier,Small,2024-08-01,40,5
+Spokane,Northern Tier,Small,2024-09-01,40,5
+Spokane,Northern Tier,Small,2024-10-01,41,5
+Spokane,Northern Tier,Small,2024-11-01,43,5
+Spokane,Northern Tier,Small,2024-12-01,46,5
+Spokane,Northern Tier,Small,2025-01-01,46,5
+Spokane,Northern Tier,Small,2025-02-01,45,5
+Spokane,Northern Tier,Small,2025-03-01,42,5
+Spokane,Northern Tier,Small,2025-04-01,41,6
+Spokane,Northern Tier,Small,2025-05-01,48,7
+Spokane,Northern Tier,Small,2025-06-01,48,7
+Spokane,Northern Tier,Small,2025-07-01,49,7
+Spokane,Northern Tier,Small,2025-08-01,49,7
+Spokane,Northern Tier,Small,2025-09-01,47,6
+Spokane,Northern Tier,Small,2025-10-01,52,8
+Spokane,Northern Tier,Small,2025-11-01,51,8
+Spokane,Northern Tier,Small,2025-12-31,52,9
+Spokane,Northern Tier,Small,2026-01-01,53,9
+Spokane,Northern Tier,Small,2026-02-01,50,9
+Spokane,Northern Tier,Small,2026-03-01,50,9
+Spokane,Northern Tier,Small,2026-04-01,50,9
+Spokane,Northern Tier,Small,2026-05-01,50,9
+Spokane,Northern Tier,Small,2026-06-01,46,8
+Spokane,Northern Tier,Small,2026-07-01,44,8
+Spokane,Northern Tier,Small,2026-08-01,42,8
+Spokane,Northern Tier,Small,2026-09-01,40,7
+Spokane,Northern Tier,Small,2026-10-01,40,6
+Spokane,Northern Tier,Small,2026-11-01,43,6
+Spokane,Northern Tier,Small,2026-12-01,42,6
+St. Louis,Missouri River,Medium,2024-01-01,266,35
+St. Louis,Missouri River,Medium,2024-02-01,289,39
+St. Louis,Missouri River,Medium,2024-03-01,292,46
+St. Louis,Missouri River,Medium,2024-04-01,297,47
+St. Louis,Missouri River,Medium,2024-05-01,296,47
+St. Louis,Missouri River,Medium,2024-06-01,292,46
+St. Louis,Missouri River,Medium,2024-07-01,287,46
+St. Louis,Missouri River,Medium,2024-08-01,284,45
+St. Louis,Missouri River,Medium,2024-09-01,283,46
+St. Louis,Missouri River,Medium,2024-10-01,286,47
+St. Louis,Missouri River,Medium,2024-11-01,285,46
+St. Louis,Missouri River,Medium,2024-12-01,280,45
+St. Louis,Missouri River,Medium,2025-01-01,274,43
+St. Louis,Missouri River,Medium,2025-02-01,271,41
+St. Louis,Missouri River,Medium,2025-03-01,260,39
+St. Louis,Missouri River,Medium,2025-04-01,260,38
+St. Louis,Missouri River,Medium,2025-05-01,263,39
+St. Louis,Missouri River,Medium,2025-06-01,265,38
+St. Louis,Missouri River,Medium,2025-07-01,259,38
+St. Louis,Missouri River,Medium,2025-08-01,262,38
+St. Louis,Missouri River,Medium,2025-09-01,262,37
+St. Louis,Missouri River,Medium,2025-10-01,268,38
+St. Louis,Missouri River,Medium,2025-11-01,268,38
+St. Louis,Missouri River,Medium,2025-12-31,264,36
+St. Louis,Missouri River,Medium,2026-01-01,243,33
+St. Louis,Missouri River,Medium,2026-02-01,245,32
+St. Louis,Missouri River,Medium,2026-03-01,255,33
+St. Louis,Missouri River,Medium,2026-04-01,258,33
+St. Louis,Missouri River,Medium,2026-05-01,255,35
+St. Louis,Missouri River,Medium,2026-06-01,254,35
+St. Louis,Missouri River,Medium,2026-07-01,245,35
+St. Louis,Missouri River,Medium,2026-08-01,246,34
+St. Louis,Missouri River,Medium,2026-09-01,247,33
+St. Louis,Missouri River,Medium,2026-10-01,246,33
+St. Louis,Missouri River,Medium,2026-11-01,244,33
+St. Louis,Missouri River,Medium,2026-12-01,244,33
+Tampa Bay,Southeast,Medium,2024-01-01,268,36
+Tampa Bay,Southeast,Medium,2024-02-01,291,39
+Tampa Bay,Southeast,Medium,2024-03-01,300,40
+Tampa Bay,Southeast,Medium,2024-04-01,301,40
+Tampa Bay,Southeast,Medium,2024-05-01,302,40
+Tampa Bay,Southeast,Medium,2024-06-01,297,39
+Tampa Bay,Southeast,Medium,2024-07-01,301,38
+Tampa Bay,Southeast,Medium,2024-08-01,292,37
+Tampa Bay,Southeast,Medium,2024-09-01,282,37
+Tampa Bay,Southeast,Medium,2024-10-01,288,37
+Tampa Bay,Southeast,Medium,2024-11-01,288,39
+Tampa Bay,Southeast,Medium,2024-12-01,280,37
+Tampa Bay,Southeast,Medium,2025-01-01,276,38
+Tampa Bay,Southeast,Medium,2025-02-01,284,39
+Tampa Bay,Southeast,Medium,2025-03-01,280,39
+Tampa Bay,Southeast,Medium,2025-04-01,287,40
+Tampa Bay,Southeast,Medium,2025-05-01,289,40
+Tampa Bay,Southeast,Medium,2025-06-01,286,40
+Tampa Bay,Southeast,Medium,2025-07-01,289,37
+Tampa Bay,Southeast,Medium,2025-08-01,292,38
+Tampa Bay,Southeast,Medium,2025-09-01,294,39
+Tampa Bay,Southeast,Medium,2025-10-01,296,39
+Tampa Bay,Southeast,Medium,2025-11-01,292,37
+Tampa Bay,Southeast,Medium,2025-12-31,284,33
+Tampa Bay,Southeast,Medium,2026-01-01,259,29
+Tampa Bay,Southeast,Medium,2026-02-01,275,30
+Tampa Bay,Southeast,Medium,2026-03-01,285,31
+Tampa Bay,Southeast,Medium,2026-04-01,295,31
+Tampa Bay,Southeast,Medium,2026-05-01,296,32
+Tampa Bay,Southeast,Medium,2026-06-01,295,31
+Tampa Bay,Southeast,Medium,2026-07-01,294,31
+Tampa Bay,Southeast,Medium,2026-08-01,298,32
+Tampa Bay,Southeast,Medium,2026-09-01,306,34
+Tampa Bay,Southeast,Medium,2026-10-01,306,32
+Tampa Bay,Southeast,Medium,2026-11-01,305,31
+Tampa Bay,Southeast,Medium,2026-12-01,300,30
+Tennessee Valley,Tennessee/Kentucky,Small,2024-01-01,82,14
+Tennessee Valley,Tennessee/Kentucky,Small,2024-02-01,93,13
+Tennessee Valley,Tennessee/Kentucky,Small,2024-03-01,99,16
+Tennessee Valley,Tennessee/Kentucky,Small,2024-04-01,102,17
+Tennessee Valley,Tennessee/Kentucky,Small,2024-05-01,103,17
+Tennessee Valley,Tennessee/Kentucky,Small,2024-06-01,98,15
+Tennessee Valley,Tennessee/Kentucky,Small,2024-07-01,95,15
+Tennessee Valley,Tennessee/Kentucky,Small,2024-08-01,98,16
+Tennessee Valley,Tennessee/Kentucky,Small,2024-09-01,105,17
+Tennessee Valley,Tennessee/Kentucky,Small,2024-10-01,106,17
+Tennessee Valley,Tennessee/Kentucky,Small,2024-11-01,107,18
+Tennessee Valley,Tennessee/Kentucky,Small,2024-12-01,108,18
+Tennessee Valley,Tennessee/Kentucky,Small,2025-01-01,105,18
+Tennessee Valley,Tennessee/Kentucky,Small,2025-02-01,114,17
+Tennessee Valley,Tennessee/Kentucky,Small,2025-03-01,116,17
+Tennessee Valley,Tennessee/Kentucky,Small,2025-04-01,117,17
+Tennessee Valley,Tennessee/Kentucky,Small,2025-05-01,115,16
+Tennessee Valley,Tennessee/Kentucky,Small,2025-06-01,117,16
+Tennessee Valley,Tennessee/Kentucky,Small,2025-07-01,115,16
+Tennessee Valley,Tennessee/Kentucky,Small,2025-08-01,119,16
+Tennessee Valley,Tennessee/Kentucky,Small,2025-09-01,128,17
+Tennessee Valley,Tennessee/Kentucky,Small,2025-10-01,117,14
+Tennessee Valley,Tennessee/Kentucky,Small,2025-11-01,118,14
+Tennessee Valley,Tennessee/Kentucky,Small,2025-12-31,119,11
+Tennessee Valley,Tennessee/Kentucky,Small,2026-01-01,99,9
+Tennessee Valley,Tennessee/Kentucky,Small,2026-02-01,111,11
+Tennessee Valley,Tennessee/Kentucky,Small,2026-03-01,111,12
+Tennessee Valley,Tennessee/Kentucky,Small,2026-04-01,112,12
+Tennessee Valley,Tennessee/Kentucky,Small,2026-05-01,107,11
+Tennessee Valley,Tennessee/Kentucky,Small,2026-06-01,108,12
+Tennessee Valley,Tennessee/Kentucky,Small,2026-07-01,108,12
+Tennessee Valley,Tennessee/Kentucky,Small,2026-08-01,118,13
+Tennessee Valley,Tennessee/Kentucky,Small,2026-09-01,121,13
+Tennessee Valley,Tennessee/Kentucky,Small,2026-10-01,118,13
+Tennessee Valley,Tennessee/Kentucky,Small,2026-11-01,118,12
+Tennessee Valley,Tennessee/Kentucky,Small,2026-12-01,117,12
+Tularosa Basin,Southwest,Small,2024-01-01,18,2
+Tularosa Basin,Southwest,Small,2024-02-01,18,2
+Tularosa Basin,Southwest,Small,2024-03-01,18,2
+Tularosa Basin,Southwest,Small,2024-04-01,18,2
+Tularosa Basin,Southwest,Small,2024-05-01,18,2
+Tularosa Basin,Southwest,Small,2024-06-01,16,2
+Tularosa Basin,Southwest,Small,2024-07-01,16,2
+Tularosa Basin,Southwest,Small,2024-08-01,17,2
+Tularosa Basin,Southwest,Small,2024-09-01,17,2
+Tularosa Basin,Southwest,Small,2024-10-01,16,2
+Tularosa Basin,Southwest,Small,2024-11-01,18,2
+Tularosa Basin,Southwest,Small,2024-12-01,19,2
+Tularosa Basin,Southwest,Small,2025-01-01,18,2
+Tularosa Basin,Southwest,Small,2025-02-01,18,2
+Tularosa Basin,Southwest,Small,2025-03-01,18,2
+Tularosa Basin,Southwest,Small,2025-04-01,18,2
+Tularosa Basin,Southwest,Small,2025-05-01,18,2
+Tularosa Basin,Southwest,Small,2025-06-01,18,2
+Tularosa Basin,Southwest,Small,2025-07-01,18,2
+Tularosa Basin,Southwest,Small,2025-08-01,19,2
+Tularosa Basin,Southwest,Small,2025-09-01,18,2
+Tularosa Basin,Southwest,Small,2025-10-01,18,2
+Tularosa Basin,Southwest,Small,2025-11-01,18,2
+Tularosa Basin,Southwest,Small,2025-12-31,8,1
+Tularosa Basin,Southwest,Small,2026-01-01,9,1
+Tularosa Basin,Southwest,Small,2026-02-01,10,1
+Tularosa Basin,Southwest,Small,2026-03-01,12,1
+Tularosa Basin,Southwest,Small,2026-04-01,23,1
+Tularosa Basin,Southwest,Small,2026-05-01,23,3
+Tularosa Basin,Southwest,Small,2026-06-01,23,3
+Tularosa Basin,Southwest,Small,2026-07-01,23,3
+Tulsa,Heartland,Medium,2024-01-01,306,46
+Tulsa,Heartland,Medium,2024-02-01,330,49
+Tulsa,Heartland,Medium,2024-03-01,334,58
+Tulsa,Heartland,Medium,2024-04-01,338,61
+Tulsa,Heartland,Medium,2024-05-01,334,60
+Tulsa,Heartland,Medium,2024-06-01,335,59
+Tulsa,Heartland,Medium,2024-07-01,337,59
+Tulsa,Heartland,Medium,2024-08-01,338,59
+Tulsa,Heartland,Medium,2024-09-01,347,60
+Tulsa,Heartland,Medium,2024-10-01,343,59
+Tulsa,Heartland,Medium,2024-11-01,339,59
+Tulsa,Heartland,Medium,2024-12-01,330,59
+Tulsa,Heartland,Medium,2025-01-01,328,60
+Tulsa,Heartland,Medium,2025-02-01,333,56
+Tulsa,Heartland,Medium,2025-03-01,316,52
+Tulsa,Heartland,Medium,2025-04-01,323,54
+Tulsa,Heartland,Medium,2025-05-01,313,52
+Tulsa,Heartland,Medium,2025-06-01,312,52
+Tulsa,Heartland,Medium,2025-07-01,314,51
+Tulsa,Heartland,Medium,2025-08-01,311,50
+Tulsa,Heartland,Medium,2025-09-01,316,52
+Tulsa,Heartland,Medium,2025-10-01,314,52
+Tulsa,Heartland,Medium,2025-11-01,314,53
+Tulsa,Heartland,Medium,2025-12-31,303,50
+Tulsa,Heartland,Medium,2026-01-01,288,46
+Tulsa,Heartland,Medium,2026-02-01,299,48
+Tulsa,Heartland,Medium,2026-03-01,310,50
+Tulsa,Heartland,Medium,2026-04-01,315,50
+Tulsa,Heartland,Medium,2026-05-01,311,51
+Tulsa,Heartland,Medium,2026-06-01,314,51
+Tulsa,Heartland,Medium,2026-07-01,309,51
+Tulsa,Heartland,Medium,2026-08-01,314,51
+Tulsa,Heartland,Medium,2026-09-01,316,51
+Tulsa,Heartland,Medium,2026-10-01,316,51
+Tulsa,Heartland,Medium,2026-11-01,313,54
+Tulsa,Heartland,Medium,2026-12-01,316,54
+United Kingdom,Europe,Small,2024-01-01,67,5
+United Kingdom,Europe,Small,2024-02-01,76,7
+United Kingdom,Europe,Small,2024-03-01,81,10
+United Kingdom,Europe,Small,2024-04-01,85,10
+United Kingdom,Europe,Small,2024-05-01,79,9
+United Kingdom,Europe,Small,2024-06-01,85,10
+United Kingdom,Europe,Small,2024-07-01,85,10
+United Kingdom,Europe,Small,2024-08-01,87,11
+United Kingdom,Europe,Small,2024-09-01,88,11
+United Kingdom,Europe,Small,2024-10-01,89,10
+United Kingdom,Europe,Small,2024-11-01,93,10
+United Kingdom,Europe,Small,2024-12-01,97,10
+United Kingdom,Europe,Small,2025-01-01,98,10
+United Kingdom,Europe,Small,2025-02-01,95,9
+United Kingdom,Europe,Small,2025-03-01,91,9
+United Kingdom,Europe,Small,2025-04-01,97,9
+United Kingdom,Europe,Small,2025-05-01,85,9
+United Kingdom,Europe,Small,2025-06-01,86,9
+United Kingdom,Europe,Small,2025-07-01,87,10
+United Kingdom,Europe,Small,2025-08-01,86,10
+United Kingdom,Europe,Small,2025-09-01,83,10
+United Kingdom,Europe,Small,2025-10-01,82,12
+United Kingdom,Europe,Small,2025-11-01,83,12
+United Kingdom,Europe,Small,2025-12-31,84,12
+United Kingdom,Europe,Small,2026-01-01,79,11
+United Kingdom,Europe,Small,2026-02-01,81,12
+United Kingdom,Europe,Small,2026-03-01,103,13
+United Kingdom,Europe,Small,2026-04-01,104,13
+United Kingdom,Europe,Small,2026-05-01,104,14
+United Kingdom,Europe,Small,2026-06-01,104,14
+United Kingdom,Europe,Small,2026-07-01,112,16
+United Kingdom,Europe,Small,2026-08-01,119,17
+United Kingdom,Europe,Small,2026-09-01,120,18
+United Kingdom,Europe,Small,2026-10-01,124,18
+United Kingdom,Europe,Small,2026-11-01,118,17
+United Kingdom,Europe,Small,2026-12-01,122,17
+Vicksburg,Gulf Coast,Medium,2024-01-01,209,19
+Vicksburg,Gulf Coast,Medium,2024-02-01,227,20
+Vicksburg,Gulf Coast,Medium,2024-03-01,222,21
+Vicksburg,Gulf Coast,Medium,2024-04-01,218,22
+Vicksburg,Gulf Coast,Medium,2024-05-01,218,23
+Vicksburg,Gulf Coast,Medium,2024-06-01,210,23
+Vicksburg,Gulf Coast,Medium,2024-07-01,208,22
+Vicksburg,Gulf Coast,Medium,2024-08-01,207,22
+Vicksburg,Gulf Coast,Medium,2024-09-01,210,23
+Vicksburg,Gulf Coast,Medium,2024-10-01,218,26
+Vicksburg,Gulf Coast,Medium,2024-11-01,221,25
+Vicksburg,Gulf Coast,Medium,2024-12-01,215,23
+Vicksburg,Gulf Coast,Medium,2025-01-01,205,21
+Vicksburg,Gulf Coast,Medium,2025-02-01,215,24
+Vicksburg,Gulf Coast,Medium,2025-03-01,204,24
+Vicksburg,Gulf Coast,Medium,2025-04-01,215,26
+Vicksburg,Gulf Coast,Medium,2025-05-01,210,26
+Vicksburg,Gulf Coast,Medium,2025-06-01,209,26
+Vicksburg,Gulf Coast,Medium,2025-07-01,209,25
+Vicksburg,Gulf Coast,Medium,2025-08-01,211,25
+Vicksburg,Gulf Coast,Medium,2025-09-01,211,26
+Vicksburg,Gulf Coast,Medium,2025-10-01,210,26
+Vicksburg,Gulf Coast,Medium,2025-11-01,212,26
+Vicksburg,Gulf Coast,Medium,2025-12-31,206,25
+Vicksburg,Gulf Coast,Medium,2026-01-01,200,23
+Vicksburg,Gulf Coast,Medium,2026-02-01,208,24
+Vicksburg,Gulf Coast,Medium,2026-03-01,215,25
+Vicksburg,Gulf Coast,Medium,2026-04-01,213,25
+Vicksburg,Gulf Coast,Medium,2026-05-01,209,25
+Vicksburg,Gulf Coast,Medium,2026-06-01,207,25
+Vicksburg,Gulf Coast,Medium,2026-07-01,204,25
+Vicksburg,Gulf Coast,Medium,2026-08-01,204,26
+Vicksburg,Gulf Coast,Medium,2026-09-01,205,25
+Vicksburg,Gulf Coast,Medium,2026-10-01,198,23
+Vicksburg,Gulf Coast,Medium,2026-11-01,198,23
+Vicksburg,Gulf Coast,Medium,2026-12-01,196,22
+Virginia Peninsula,Mid-Atlantic,Medium,2024-01-01,150,12
+Virginia Peninsula,Mid-Atlantic,Medium,2024-02-01,158,13
+Virginia Peninsula,Mid-Atlantic,Medium,2024-03-01,159,17
+Virginia Peninsula,Mid-Atlantic,Medium,2024-04-01,159,16
+Virginia Peninsula,Mid-Atlantic,Medium,2024-05-01,162,16
+Virginia Peninsula,Mid-Atlantic,Medium,2024-06-01,160,16
+Virginia Peninsula,Mid-Atlantic,Medium,2024-07-01,161,15
+Virginia Peninsula,Mid-Atlantic,Medium,2024-08-01,158,16
+Virginia Peninsula,Mid-Atlantic,Medium,2024-09-01,157,16
+Virginia Peninsula,Mid-Atlantic,Medium,2024-10-01,160,16
+Virginia Peninsula,Mid-Atlantic,Medium,2024-11-01,156,15
+Virginia Peninsula,Mid-Atlantic,Medium,2024-12-01,157,15
+Virginia Peninsula,Mid-Atlantic,Medium,2025-01-01,153,15
+Virginia Peninsula,Mid-Atlantic,Medium,2025-02-01,149,14
+Virginia Peninsula,Mid-Atlantic,Medium,2025-03-01,139,13
+Virginia Peninsula,Mid-Atlantic,Medium,2025-04-01,142,13
+Virginia Peninsula,Mid-Atlantic,Medium,2025-05-01,142,13
+Virginia Peninsula,Mid-Atlantic,Medium,2025-06-01,143,13
+Virginia Peninsula,Mid-Atlantic,Medium,2025-07-01,141,12
+Virginia Peninsula,Mid-Atlantic,Medium,2025-08-01,145,11
+Virginia Peninsula,Mid-Atlantic,Medium,2025-09-01,144,11
+Virginia Peninsula,Mid-Atlantic,Medium,2025-10-01,146,12
+Virginia Peninsula,Mid-Atlantic,Medium,2025-11-01,150,12
+Virginia Peninsula,Mid-Atlantic,Medium,2025-12-31,148,11
+Virginia Peninsula,Mid-Atlantic,Medium,2026-01-01,146,11
+Virginia Peninsula,Mid-Atlantic,Medium,2026-02-01,145,11
+Virginia Peninsula,Mid-Atlantic,Medium,2026-03-01,135,13
+Virginia Peninsula,Mid-Atlantic,Medium,2026-04-01,141,13
+Virginia Peninsula,Mid-Atlantic,Medium,2026-05-01,135,13
+Virginia Peninsula,Mid-Atlantic,Medium,2026-06-01,132,13
+Virginia Peninsula,Mid-Atlantic,Medium,2026-07-01,131,13
+Virginia Peninsula,Mid-Atlantic,Medium,2026-08-01,123,11
+Virginia Peninsula,Mid-Atlantic,Medium,2026-09-01,125,12
+Virginia Peninsula,Mid-Atlantic,Medium,2026-10-01,124,12
+Virginia Peninsula,Mid-Atlantic,Medium,2026-11-01,123,14
+Virginia Peninsula,Mid-Atlantic,Medium,2026-12-01,125,14
+Washington DC,Mid-Atlantic,Large,2024-01-01,1187,126
+Washington DC,Mid-Atlantic,Large,2024-02-01,1301,142
+Washington DC,Mid-Atlantic,Large,2024-03-01,1336,153
+Washington DC,Mid-Atlantic,Large,2024-04-01,1333,154
+Washington DC,Mid-Atlantic,Large,2024-05-01,1320,152
+Washington DC,Mid-Atlantic,Large,2024-06-01,1301,149
+Washington DC,Mid-Atlantic,Large,2024-07-01,1295,147
+Washington DC,Mid-Atlantic,Large,2024-08-01,1303,147
+Washington DC,Mid-Atlantic,Large,2024-09-01,1295,145
+Washington DC,Mid-Atlantic,Large,2024-10-01,1299,147
+Washington DC,Mid-Atlantic,Large,2024-11-01,1312,149
+Washington DC,Mid-Atlantic,Large,2024-12-01,1320,150
+Washington DC,Mid-Atlantic,Large,2025-01-01,1302,147
+Washington DC,Mid-Atlantic,Large,2025-02-01,1293,148
+Washington DC,Mid-Atlantic,Large,2025-03-01,1231,147
+Washington DC,Mid-Atlantic,Large,2025-04-01,1267,148
+Washington DC,Mid-Atlantic,Large,2025-05-01,1264,146
+Washington DC,Mid-Atlantic,Large,2025-06-01,1255,142
+Washington DC,Mid-Atlantic,Large,2025-07-01,1238,139
+Washington DC,Mid-Atlantic,Large,2025-08-01,1242,139
+Washington DC,Mid-Atlantic,Large,2025-09-01,1254,139
+Washington DC,Mid-Atlantic,Large,2025-10-01,1241,136
+Washington DC,Mid-Atlantic,Large,2025-11-01,1259,138
+Washington DC,Mid-Atlantic,Large,2025-12-31,1241,130
+Washington DC,Mid-Atlantic,Large,2026-01-01,1187,123
+Washington DC,Mid-Atlantic,Large,2026-02-01,1218,124
+Washington DC,Mid-Atlantic,Large,2026-03-01,1231,122
+Washington DC,Mid-Atlantic,Large,2026-04-01,1243,122
+Washington DC,Mid-Atlantic,Large,2026-05-01,1210,122
+Washington DC,Mid-Atlantic,Large,2026-06-01,1199,119
+Washington DC,Mid-Atlantic,Large,2026-07-01,1197,117
+Washington DC,Mid-Atlantic,Large,2026-08-01,1203,113
+Washington DC,Mid-Atlantic,Large,2026-09-01,1224,116
+Washington DC,Mid-Atlantic,Large,2026-10-01,1219,117
+Washington DC,Mid-Atlantic,Large,2026-11-01,1214,115
+Washington DC,Mid-Atlantic,Large,2026-12-01,1212,116
+Wichita Mountains,Heartland,Small,2024-01-01,32,3
+Wichita Mountains,Heartland,Small,2024-02-01,35,3
+Wichita Mountains,Heartland,Small,2024-03-01,32,3
+Wichita Mountains,Heartland,Small,2024-04-01,31,3
+Wichita Mountains,Heartland,Small,2024-05-01,31,3
+Wichita Mountains,Heartland,Small,2024-06-01,29,3
+Wichita Mountains,Heartland,Small,2024-07-01,27,3
+Wichita Mountains,Heartland,Small,2024-08-01,31,3
+Wichita Mountains,Heartland,Small,2024-09-01,31,3
+Wichita Mountains,Heartland,Small,2024-10-01,31,3
+Wichita Mountains,Heartland,Small,2024-11-01,30,3
+Wichita Mountains,Heartland,Small,2024-12-01,30,3
+Wichita Mountains,Heartland,Small,2025-01-01,30,3
+Wichita Mountains,Heartland,Small,2025-02-01,30,3
+Wichita Mountains,Heartland,Small,2025-03-01,29,3
+Wichita Mountains,Heartland,Small,2025-04-01,27,3
+Wichita Mountains,Heartland,Small,2025-05-01,26,3
+Wichita Mountains,Heartland,Small,2025-06-01,22,2
+Wichita Mountains,Heartland,Small,2025-07-01,27,3
+Wichita Mountains,Heartland,Small,2025-08-01,30,3
+Wichita Mountains,Heartland,Small,2025-09-01,27,3
+Wichita Mountains,Heartland,Small,2025-10-01,27,3
+Wichita Mountains,Heartland,Small,2025-11-01,31,3
+Wichita Mountains,Heartland,Small,2025-12-31,33,3
+Wichita Mountains,Heartland,Small,2026-01-01,35,3
+Wichita Mountains,Heartland,Small,2026-02-01,36,3
+Wichita Mountains,Heartland,Small,2026-03-01,34,3
+Wichita Mountains,Heartland,Small,2026-04-01,34,3
+Wichita Mountains,Heartland,Small,2026-05-01,33,3
+Wichita Mountains,Heartland,Small,2026-06-01,30,2
+Wichita Mountains,Heartland,Small,2026-07-01,30,2
+Wichita Mountains,Heartland,Small,2026-08-01,31,2
+Wichita Mountains,Heartland,Small,2026-09-01,31,2
+Wichita Mountains,Heartland,Small,2026-10-01,32,2
+Wichita Mountains,Heartland,Small,2026-11-01,30,2
+Wichita Mountains,Heartland,Small,2026-12-01,28,2
+# Source: SAME National Post Membership Stats, counts only, through 2026-12-01. SAME Post Tools (unofficial).

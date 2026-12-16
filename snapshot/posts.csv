@@ -1,0 +1,102 @@
+post,id,region,lat,lon,overseas,census_area,area_population,veterans_per_1000_adults,ae_firms,ae_employees,construction_firms,abet_programs_2h,abet_schools_2h,student_chapters,student_chapters_recent_activity,size_class,nearest_dc_headquarters
+Albuquerque,southwest-albuquerque,Southwest,35.084,-106.65,0,"Albuquerque, NM Metro Area",926303,84.9,367,5942,1985,21,3,0,0,Medium,USACE Albuquerque District
+Anchorage,pacific-anchorage,Pacific,61.218,-149.9,0,"Anchorage, AK Metro Area",407213,116.2,268,4538,1504,4,1,0,0,Medium,USACE Alaska District
+Arkansas,heartland-arkansas,Heartland,34.747,-92.29,0,"Little Rock-North Little Rock-Conway, AR Metro Area",769258,80.2,271,2314,1777,17,6,0,0,Small,USACE Little Rock District
+Atlanta,southeast-atlanta,Southeast,33.749,-84.388,0,"Atlanta-Sandy Springs-Roswell, GA Metro Area",6411149,62.3,2416,31914,14024,59,8,1,0,Large,
+Australia,unassigned-australia,Pacific,-12.46,130.84,1,,,,,,,,,0,0,Small,
+Baltimore,north-atlantic-baltimore,North Atlantic,39.29,-76.612,0,"Baltimore-Columbia-Towson, MD Metro Area",2859024,68.3,1252,26042,6799,160,31,2,1,Large,USACE Baltimore District
+Big Sky,northern-tier-big-sky,Northern Tier,47.505,-111.183,0,"Great Falls, MT Metro Area",84523,126.1,33,272,290,2,1,0,0,Small,
+Blue Ridge,mid-atlantic-blue-ridge,Mid-Atlantic,39.186,-78.163,0,"Winchester, VA-WV Metro Area",149702,84.7,41,275,386,136,28,0,0,Medium,USACE Middle East District
+Boston,northeast-boston,Northeast,42.36,-71.059,0,"Boston-Cambridge-Newton, MA-NH Metro Area",5025517,39.8,2185,44450,14628,177,36,1,0,Large,USACE New England District
+Buffalo,ohio-valley-buffalo,Ohio Valley,42.89,-78.88,0,"Buffalo-Cheektowaga, NY Metro Area",1160172,60.3,333,3647,2702,46,6,0,0,Small,USACE Buffalo District
+Cape Fear,carolinas-cape-fear,Carolinas,34.226,-77.945,0,"Wilmington, NC Metro Area",480522,85.8,220,1514,1734,6,5,0,0,Small,USACE Wilmington District
+Carolina Midlands,carolinas-carolina-midlands,Carolinas,34.001,-81.035,0,"Columbia, SC Metro Area",870193,93.3,292,3337,1641,31,11,0,0,Small,
+Central Virginia,mid-atlantic-central-virginia,Mid-Atlantic,37.247,-77.334,0,"Richmond, VA Metro Area",1370165,77.1,468,8324,3633,38,10,0,0,Small,
+Charleston,carolinas-charleston,Carolinas,32.777,-79.931,0,"Charleston-North Charleston, SC Metro Area",869940,100.8,429,5607,2367,22,8,1,1,Medium,USACE Charleston District
+Chesapeake,north-atlantic-chesapeake,North Atlantic,39.466,-76.13,0,"Baltimore-Columbia-Towson, MD Metro Area",2859024,68.3,1252,26042,6799,190,35,0,0,Small,
+Cincinnati,ohio-valley-cincinnati,Ohio Valley,39.1,-84.51,0,"Cincinnati, OH-KY-IN Metro Area",2302815,61.2,614,10424,4176,114,17,1,0,Small,
+Cleveland,ohio-valley-cleveland,Ohio Valley,41.5,-81.69,0,"Cleveland, OH Metro Area",2171877,62.4,653,8838,4200,108,23,0,0,Small,
+Coastal Carolina,carolinas-coastal-carolina,Carolinas,34.754,-77.43,0,"Jacksonville, NC Metro Area",212954,214.4,35,282,328,21,4,0,0,Medium,
+Dallas,texas-dallas,Texas,32.777,-96.797,0,"Dallas-Fort Worth-Arlington, TX Metro Area",8344032,54.5,2642,39773,15353,42,9,1,1,Medium,
+Denver,rocky-mountain-denver,Rocky Mountain,39.739,-104.99,0,"Denver-Aurora-Centennial, CO Metro Area",3052498,60.4,2111,34008,9143,68,10,1,0,Large,
+Detroit,ohio-valley-detroit,Ohio Valley,42.3314,-83.0458,0,"Detroit-Warren-Dearborn, MI Metro Area",4400578,49.5,1450,72104,8503,109,19,0,0,Medium,USACE Detroit District
+Emerald Coast,gulf-coast-emerald-coast,Gulf Coast,30.41,-86.663,0,"Crestview-Fort Walton Beach-Destin, FL Metro Area",310149,173.7,170,3193,1127,10,3,0,0,Medium,
+Fort Benning-Columbus,southeast-fort-benning-columbus,Southeast,32.461,-84.988,0,"Columbus, GA-AL Metro Area",324343,134,41,305,460,41,6,0,0,Small,
+Fort Bragg,carolinas-fort-bragg,Carolinas,35.053,-78.878,0,"Fayetteville, NC Metro Area",393812,184.1,56,847,502,45,12,0,0,Medium,
+Fort Leonard Wood,missouri-river-fort-leonard-wood,Missouri River,37.74,-92.14,0,"Fort Leonard Wood, MO Micro Area",53964,188.8,,,48,27,3,1,0,Small,
+Fort Worth,texas-fort-worth,Texas,32.755,-97.331,0,"Dallas-Fort Worth-Arlington, TX Metro Area",8344032,54.5,2642,39773,15353,39,9,1,0,Large,USACE Fort Worth District
+Frontier,rocky-mountain-frontier,Rocky Mountain,41.14,-104.82,0,"Cheyenne, WY Metro Area",101783,132.4,55,290,355,60,7,0,0,Small,
+Gem State,rocky-mountain-gem-state,Rocky Mountain,43.044,-115.866,0,"Mountain Home, ID Micro Area",29729,208.3,3,7,55,6,2,0,0,Small,
+Great Basin,rocky-mountain-great-basin,Rocky Mountain,40.761,-111.891,0,"Salt Lake City-Murray, UT Metro Area",1300762,39.8,658,8292,4290,35,6,0,0,Small,
+Greater Kansas City,missouri-river-greater-kansas-city,Missouri River,39.1,-94.58,0,"Kansas City, MO-KS Metro Area",2253579,66.6,773,23140,5392,33,7,3,1,Large,USACE Kansas City District
+Guam,pacific-guam,Pacific,13.515,144.805,0,,,,,,,1,1,1,1,Medium,NAVFAC Marianas
+Hampton Roads,mid-atlantic-hampton-roads,Mid-Atlantic,36.851,-76.286,0,"Virginia Beach-Chesapeake-Norfolk, VA-NC Metro Area",1794278,148.5,619,15180,4095,24,9,2,0,Large,NAVFAC Atlantic; USACE Norfolk District; NAVFAC Mid-Atlantic
+Honolulu,pacific-honolulu,Pacific,21.307,-157.858,0,"Urban Honolulu, HI Metro Area",998747,86.7,394,4974,1725,10,2,0,0,Large,USACE Honolulu District; NAVFAC Pacific; NAVFAC Hawaii
+Houston,texas-houston-galveston,Texas,29.759,-95.368,0,"Houston-Pasadena-The Woodlands, TX Metro Area",7796182,47.9,3232,74297,12022,51,9,3,2,Large,
+Huntington,ohio-valley-huntington,Ohio Valley,38.4192,-82.4452,0,"Huntington-Ashland, WV-KY-OH Metro Area",366920,74.1,60,686,626,20,6,1,0,Small,USACE Huntington District
+Huntsville,tennessee-kentucky-huntsville,Tennessee/Kentucky,34.73,-86.59,0,"Huntsville, AL Metro Area",542297,103.2,382,19633,849,42,10,1,0,Large,"USACE Engineering and Support Center, Huntsville"
+Illini,lakes-illini,Lakes,40.116,-88.243,0,"Champaign-Urbana, IL Metro Area",242453,46.5,69,697,427,58,8,0,0,Small,
+Inland Empire,california-inland-empire,California,33.953,-117.396,0,"Riverside-San Bernardino-Ontario, CA Metro Area",4744214,53.1,1068,9956,9892,121,26,0,0,Small,
+Jacksonville,southeast-jacksonville,Southeast,30.332,-81.656,0,"Jacksonville, FL Metro Area",1760548,109.6,673,8075,5066,29,6,2,0,Large,USACE Jacksonville District; NAVFAC Southeast
+Japan,pacific-japan,Pacific,35.69,139.692,1,,,,,,,,,0,0,Medium,USACE Japan District
+Kaiserslautern,europe-kaiserslautern,Europe,49.44,7.77,1,,,,,,,,,0,0,Medium,
+Kentuckiana,tennessee-kentucky-kentuckiana,Tennessee/Kentucky,38.253,-85.759,0,"Louisville/Jefferson County, KY-IN Metro Area",1394234,67.3,401,5784,2929,76,13,1,0,Large,USACE Louisville District
+Kittyhawk,ohio-valley-kittyhawk,Ohio Valley,39.759,-84.192,0,"Dayton-Kettering-Beavercreek, OH Metro Area",821740,87.7,245,6437,1180,109,21,0,0,Medium,
+Korea,pacific-korea,Pacific,36.992,127.113,1,,,,,,,,,0,0,Small,USACE Far East District
+Lake Michigan,lakes-lake-michigan,Lakes,43.05,-88.01,0,"Milwaukee-Waukesha, WI Metro Area",1574452,49.4,505,7249,3262,96,17,0,0,Medium,
+Las Vegas,southwest-southern-nevada,Southwest,36.17,-115.14,0,"Las Vegas-Henderson-North Las Vegas, NV Metro Area",2398871,75.3,656,8367,3588,7,2,0,0,Small,
+Los Angeles,california-los-angeles,California,34.052,-118.244,0,"Los Angeles-Long Beach-Anaheim, CA Metro Area",12927614,28.9,6024,66828,25486,117,25,0,0,Medium,USACE Los Angeles District
+Louisiana,gulf-coast-louisiana,Gulf Coast,29.957,-90.063,0,"New Orleans-Metairie, LA Metro Area",966230,50.3,478,6837,1759,27,5,0,0,Medium,USACE New Orleans District
+Memphis,heartland-memphis,Heartland,35.146,-90.052,0,"Memphis, TN-MS-AR Metro Area",1339345,62.8,213,4359,1709,31,7,0,0,Small,USACE Memphis District
+Mid-Maryland,north-atlantic-mid-maryland,North Atlantic,39.1,-76.75,0,"Baltimore-Columbia-Towson, MD Metro Area",2859024,68.3,1252,26042,6799,161,32,1,0,Medium,USACE Baltimore District; NAVFAC Washington
+Minneapolis-St Paul,lakes-minneapolis-st-paul,Lakes,44.95,-93.1,0,"Minneapolis-St. Paul-Bloomington, MN-WI Metro Area",3757952,52.6,1277,21666,10456,46,11,0,0,Medium,USACE St. Paul District
+Minot,northern-tier-minot,Northern Tier,48.233,-101.296,0,"Minot, ND Metro Area",75938,107.5,22,176,282,3,1,0,0,Small,
+Mobile,gulf-coast-mobile,Gulf Coast,30.695,-88.04,0,"Mobile, AL Metro Area",412339,76.7,158,2754,762,13,4,1,1,Large,USACE Mobile District
+Mount Tacoma,northern-tier-mount-tacoma,Northern Tier,47.253,-122.444,0,"Seattle-Tacoma-Bellevue, WA Metro Area",4145494,63.8,1867,25024,13610,39,10,1,0,Medium,USACE Seattle District
+Narragansett Bay,northeast-narragansett-bay,Northeast,41.824,-71.413,0,"Providence-Warwick, RI-MA Metro Area",1700901,51.3,554,5242,5278,200,41,1,0,Small,
+Nashville,tennessee-kentucky-nashville,Tennessee/Kentucky,36.16,-86.78,0,"Nashville-Davidson--Murfreesboro--Franklin, TN Metro Area",2150553,59.1,614,9737,4621,41,10,0,0,Medium,USACE Nashville District
+New Jersey,north-atlantic-new-jersey,North Atlantic,40.736,-74.172,0,"New York-Newark-Jersey City, NY-NJ Metro Area",19940274,26.4,6262,77037,50911,255,49,1,0,Medium,USACE New York District
+New York City,north-atlantic-new-york-city,North Atlantic,40.713,-74.006,0,"New York-Newark-Jersey City, NY-NJ Metro Area",19940274,26.4,6262,77037,50911,254,48,1,0,Large,USACE New York District
+Northern Virginia,mid-atlantic-northern-virginia,Mid-Atlantic,38.711,-77.146,0,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area",6436489,72,2868,73236,13424,130,26,2,1,Large,NAVFAC Washington
+Oklahoma City,heartland-oklahoma-city,Heartland,35.468,-97.516,0,"Oklahoma City, OK Metro Area",1497821,80.9,591,5384,3772,40,7,0,0,Medium,
+Omaha,missouri-river-omaha,Missouri River,41.26,-95.94,0,"Omaha, NE-IA Metro Area",1001010,77.6,281,5094,3254,15,2,3,1,Large,USACE Omaha District
+Orange County,california-orange-county,California,33.746,-117.868,0,"Los Angeles-Long Beach-Anaheim, CA Metro Area",12927614,28.9,6024,66828,25486,121,26,1,1,Large,
+Oxnard-Ventura,california-oxnard-ventura,California,34.198,-119.177,0,"Oxnard-Thousand Oaks-Ventura, CA Metro Area",835427,50.8,437,3443,2387,105,23,0,0,Small,NAVFAC Engineering and Expeditionary Warfare Center (EXWC)
+Panama City,gulf-coast-panama-city,Gulf Coast,30.159,-85.66,0,"Panama City-Panama City Beach, FL Metro Area",226221,130.4,106,1097,776,13,4,1,0,Medium,
+Pensacola,gulf-coast-pensacola,Gulf Coast,30.421,-87.217,0,"Pensacola-Ferry Pass-Brent, FL Metro Area",538928,147,198,1438,1327,10,3,0,0,Small,
+Philadelphia,north-atlantic-philadelphia,North Atlantic,39.953,-75.164,0,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD Metro Area",6330422,49,2036,33642,14143,258,49,0,0,Large,USACE Philadelphia District
+Phoenix,southwest-phoenix,Southwest,33.448,-112.074,0,"Phoenix-Mesa-Chandler, AZ Metro Area",5186958,69.1,1889,26762,10303,48,4,0,0,Medium,
+Pikes Peak,rocky-mountain-pikes-peak,Rocky Mountain,38.834,-104.821,0,"Colorado Springs, CO Metro Area",777634,155.8,425,6735,2129,58,9,1,0,Large,
+Piscataqua,northeast-piscataqua,Northeast,43.072,-70.763,0,"Boston-Cambridge-Newton, MA-NH Metro Area",5025517,39.8,2185,44450,14628,135,29,0,0,Medium,
+Pittsburgh,ohio-valley-pittsburgh,Ohio Valley,40.44,-80,0,"Pittsburgh, PA Metro Area",2429917,65.2,927,21157,5711,83,21,1,0,Medium,USACE Pittsburgh District
+Portland,northern-tier-portland,Northern Tier,45.515,-122.679,0,"Portland-Vancouver-Hillsboro, OR-WA Metro Area",2537904,62.1,1176,16960,8453,29,6,1,0,Medium,USACE Portland District
+Rhein-Main,europe-rhein-main,Europe,50.08,8.24,1,,,,,,,,,0,0,Medium,USACE Europe District
+Robins AFB,southeast-robins-afb,Southeast,32.613,-83.624,0,"Warner Robins, GA Metro Area",204110,151.5,60,1475,243,49,6,0,0,Small,
+Rock Island,lakes-rock-island,Lakes,41.51,-90.58,0,"Davenport-Moline-Rock Island, IA-IL Metro Area",381801,73.8,82,1423,820,37,10,0,0,Medium,USACE Rock Island District
+Sacramento,california-sacramento,California,38.582,-121.494,0,"Sacramento-Roseville-Folsom, CA Metro Area",2463127,58,921,11863,6208,84,14,0,0,Large,USACE Sacramento District
+San Antonio,texas-san-antonio,Texas,29.424,-98.494,0,"San Antonio-New Braunfels, TX Metro Area",2763006,101,828,11524,4789,31,6,4,1,Large,Air Force Civil Engineer Center (headquarters)
+San Diego,california-san-diego,California,32.716,-117.161,0,"San Diego-Chula Vista-Carlsbad, CA Metro Area",3298799,73.1,1919,28259,8325,75,16,1,1,Large,NAVFAC Southwest
+San Francisco,california-san-francisco,California,37.774,-122.419,0,"San Francisco-Oakland-Fremont, CA Metro Area",4648486,32.3,2706,36472,10836,82,14,1,0,Medium,USACE San Francisco District
+Savannah,carolinas-savannah,Carolinas,32.081,-81.091,0,"Savannah, GA Metro Area",431589,98.8,146,1442,862,16,5,1,0,Large,USACE Savannah District
+Scott Field,missouri-river-scott-field,Missouri River,38.55,-89.85,0,"St. Louis, MO-IL Metro Area",2811927,71.1,857,13208,6259,38,8,1,0,Medium,USACE St. Louis District
+Seattle,northern-tier-seattle,Northern Tier,47.606,-122.332,0,"Seattle-Tacoma-Bellevue, WA Metro Area",4145494,63.8,1867,25024,13610,39,10,1,0,Large,USACE Seattle District; NAVFAC Northwest
+South Florida,southeast-south-florida,Southeast,25.762,-80.192,0,"Miami-Fort Lauderdale-West Palm Beach, FL Metro Area",6457988,33.7,3406,28378,17761,26,4,0,0,Small,
+Southern Arizona,southwest-southern-arizona,Southwest,32.222,-110.975,0,"Tucson, AZ Metro Area",1080149,94.2,372,3296,1974,43,3,1,0,Small,
+Space Coast,southeast-space-coast,Southeast,28.32,-80.608,0,"Palm Bay-Melbourne-Titusville, FL Metro Area",658447,126.1,368,9967,1750,33,6,0,0,Large,
+Spokane,northern-tier-spokane,Northern Tier,47.659,-117.426,0,"Spokane-Spokane Valley, WA Metro Area",604962,95.9,225,2142,2085,34,5,0,0,Small,
+St. Louis,missouri-river-st-louis,Missouri River,38.63,-90.2,0,"St. Louis, MO-IL Metro Area",2811927,71.1,857,13208,6259,55,9,0,0,Medium,USACE St. Louis District
+Tampa Bay,southeast-tampa-bay,Southeast,27.951,-82.457,0,"Tampa-St. Petersburg-Clearwater, FL Metro Area",3424560,82.8,1489,16257,9077,26,4,0,0,Medium,
+Tennessee Valley,tennessee-kentucky-tennessee-valley,Tennessee/Kentucky,35.93,-84.31,0,"Knoxville, TN Metro Area",957608,74.7,326,5503,1815,30,7,0,0,Small,
+Tulsa,heartland-tulsa,Heartland,36.154,-95.993,0,"Tulsa, OK Metro Area",1059803,72.6,453,6297,2498,53,8,0,0,Medium,USACE Tulsa District
+United Kingdom,europe-united-kingdom,Europe,52.41,0.56,1,,,,,,,,,0,0,Small,
+Vicksburg,gulf-coast-vicksburg,Gulf Coast,32.353,-90.878,0,"Vicksburg, MS Micro Area",42105,74,6,28,48,14,3,1,0,Medium,USACE Vicksburg District
+Virginia Peninsula,mid-atlantic-virginia-peninsula,Mid-Atlantic,37.083,-76.36,0,"Virginia Beach-Chesapeake-Norfolk, VA-NC Metro Area",1794278,148.5,619,15180,4095,23,8,1,0,Medium,NAVFAC Mid-Atlantic; USACE Norfolk District; NAVFAC Atlantic
+Washington DC,mid-atlantic-washington,Mid-Atlantic,38.895,-77.036,0,"Washington-Arlington-Alexandria, DC-VA-MD-WV Metro Area",6436489,72,2868,73236,13424,129,26,0,0,Large,NAVFAC Washington
+Wichita Mountains,heartland-wichita-mountains,Heartland,34.604,-98.396,0,"Lawton, OK Metro Area",126899,162.1,20,125,178,24,5,0,0,Small,
+Campbell Field Chapter,unassigned-campbell-field,Tennessee/Kentucky,36.66,-87.47,0,"Clarksville, TN-KY Metro Area",345955,166.9,34,300,486,36,12,0,0,,
+Tularosa Basin Field Chapter,southwest-tularosa-basin,Southwest,32.9,-105.96,0,"Alamogordo, NM Micro Area",69711,146.2,14,169,121,32,3,0,0,Small,
+San Juan Field Chapter,caribbean-san-juan,Southeast,18.47,-66.06,0,"San Juan-Bayamon-Caguas, PR Metro Area",2052186,24.7,,,,27,5,0,0,,USACE Caribbean District
+Italy Field Chapter,unassigned-italy,Europe,40.85,14.27,1,,,,,,,,,0,0,,
+Poland Field Chapter,unassigned-poland,Europe,52.41,16.93,1,,,,,,,,,0,0,,
+Ukraine Field Chapter,unassigned-ukraine,Europe,50.45,30.52,1,,,,,,,,,0,0,,
+# Public federal and Census facts per SAME Post, as used by Post Snapshot. No membership data.
