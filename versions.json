@@ -1,19 +1,19 @@
 {
-  "hub": "0.11.3",
+  "hub": "0.11.4",
   "events": {
-    "version": "0.22.3",
+    "version": "0.22.4",
     "data": "2026-12-22"
   },
   "membership": {
-    "version": "0.13.3",
+    "version": "0.13.4",
     "data": "2026-12-01"
   },
   "roster": {
-    "version": "0.19.3",
+    "version": "0.19.4",
     "data": "no member data built in; location facts as of 2026-11-27"
   },
   "snapshot": {
-    "version": "0.12.4",
+    "version": "0.12.5",
     "data": "public federal sources; contracts fiscal years 2024 to 2026"
   }
 }
