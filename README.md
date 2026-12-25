@@ -45,9 +45,9 @@ Other tools, spreadsheets, scripts, and AI assistants are welcome to use the pub
 - **Events as a spreadsheet:** `events/events.csv`, one row per event.
 - **Membership counts:** `membership/data.csv` and `membership/data.json`, every Post's individual and organization counts for each monthly report since January 2024. Counts only, from SAME National's public monthly reports.
 - **Post Snapshot facts:** `snapshot/posts.csv`, `snapshot/offices.csv`, `snapshot/installations.csv`, `snapshot/colleges.csv`, and all of them in `snapshot/data.json`.
-- **Every file, with its date:** `data/index.json`.
+- **Every file:** `data/index.json`, with the date of the events and membership files. In most of the CSV files the last line is a note that starts with `#`, not a row of data.
 - **With an AI assistant:** Membership Numbers, Member Roster Report, and Post Snapshot each have a Download for AI analysis button: a Markdown file with notes at the top that tell the AI what the numbers mean. Roster files are counts only, with small numbers hidden where two fields are crossed. Starter prompts are in the home page Data panel.
-- **Never published:** member personal data of any kind. The roster report holds no data and its downloads are counts only.
+- **Never published:** member personal data of any kind. The roster report holds no data. Its downloads are counts only, except the two an officer picks to name members: the internal member list and the welcome block for new members.
 
 Credit SAME Post Tools and the original source, and ask before building a paid product on the data.
 

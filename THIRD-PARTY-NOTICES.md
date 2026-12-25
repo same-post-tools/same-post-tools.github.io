@@ -1,6 +1,6 @@
 # Third-party notices
 
-Everything in this repository was written for SAME Post Tools, except the items below. The pages load nothing from other servers: no scripts, fonts, styles, or images.
+Everything in this repository was written for SAME Post Tools, except the items below. The pages load no scripts, fonts, or styles from other servers. The one outside request is the anonymous visit count, a 1x1 image from GoatCounter (see SECURITY.md).
 
 | Item | Used in | Source | License |
 |---|---|---|---|

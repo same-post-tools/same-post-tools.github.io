@@ -153,7 +153,7 @@ Naval Base Coronado,Navy,10000+,major,32.700020110000025,-117.20708869899994
 Naval Base Kitsap,Navy,10000+,major,47.72339214800007,-122.71483976699994
 Naval Base Point Loma,Navy,10000+,major,32.70094210800005,-117.25067018199996
 Naval Base San Diego,Navy,10000+,major,32.675702648000026,-117.12300884299998
-Naval Base Ventura County - Point Mugu/Port  Hueneme,Navy,10000+,major,33.255655,-119.503588
+Naval Base Ventura County - Point Mugu/Port  Hueneme,Navy,10000+,major,34.12,-119.12
 Naval Construction Battalion Center Gulfport,Navy,1000-4999,major,30.387191,-89.099244
 Naval Medical Center Portsmouth,Navy,5000-9999,major,36.84612647400007,-76.30800436399994
 Naval Station Everett,Navy,5000-9999,major,47.97267335300006,-122.25970384399994
@@ -205,7 +205,7 @@ Naval Support Activity Maine,Navy,5000-9999,major,43.109963,-70.733833
 Presidio of Monterey (DLI/FLC),Army,1000-4999,major,36.60513407000008,-121.91078601899994
 "RAF Alconbury, RAF Molesworth",AirForce,1000-4999,major,52.33049,-0.18651
 "RAF Croughton, RAF Fairford",AirForce,,undetermined,52.03333,-1.15
-RAF Lakenheath,AirForce,5000-9999,major,54.75,-1.61667
+RAF Lakenheath,AirForce,5000-9999,major,52.41,0.56
 RAF Mildenhall,AirForce,1000-4999,major,52.2463,0.71111
 Ramstein AB,AirForce,,undetermined,49.44452,7.55533
 Red River Army Depot,Army,1000-4999,major,33.42513,-94.04769
