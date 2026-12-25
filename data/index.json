@@ -4,12 +4,12 @@
   {
    "path": "events/data.json",
    "what": "Upcoming events (fields: see the home page Data panel)",
-   "updated": "2026-12-22"
+   "updated": "2026-12-25"
   },
   {
    "path": "events/events.csv",
    "what": "The same events, one row per event",
-   "updated": "2026-12-22"
+   "updated": "2026-12-25"
   },
   {
    "path": "membership/data.json",
